@@ -1,0 +1,16 @@
+{
+  "source_id": "xiaomi_official_xring_o1_o3",
+  "title": "Xiaomi Official XRING O1 & XRING O3 Launch Specifications (2025–2026)",
+  "publisher": "Xiaomi Corporation",
+  "authors": ["Xiaomi"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmVgSj64Z8o4nbUyC82Yzr_d60sAu1960x_KCZZiM1-tneBu2oCcVcJnkm2n0ZJcAdz7nWZwEHiY3qQwDTpKXu95uEddFbAesOhpnB2B0c-zvLzCyB82J21qE8B7j8AjRhOpHXGsw0jA==",
+  "published_date": "2026",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official Xiaomi XRING O1 (May 2025) & XRING O3 (2026) technical specifications corroborated with Kurnal die analysis.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "xiaomi-xring-o1", "metric": "soc_specs", "value": "TSMC N3E, 19B Tr; 10-core (2x X925 @ 3.9G + 4x A725 @ 3.4G + 2x A725 @ 1.9G + 2x A520 @ 1.8G); 2M/X925 + 1M/A725 L2, 16 MB L3; Immortalis-G925 MP16; 6-core 44 TOPS NPU; 64-bit LPDDR5T-9600 (76.8 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "Xiaomi XRING O1 official launch & GSMArena/Notebookcheck"},
+    {"target_type": "chip", "target_id": "xiaomi-xring-o3", "metric": "soc_specs", "value": "TSMC N3P/N3E, 24B Tr, 138.35 mm2 (Kurnal); 10-core All-Big (2x C1-Ultra @ 4.35G + 4x C1-Prem @ 3.68G + 4x C1-Pro @ 3.15G + dual SME2); 12 MB L2 + 16 MB L3 + 16 MB SLC; Mali-G2 Ultra NX MP16; 4-core 200 INT8 TOPS NPU; 96-bit LPDDR6 (~114 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "Notebookcheck & Kurnal die analysis for Xiaomi Xring O3 (2026)"}
+  ]
+}

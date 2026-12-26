@@ -1,0 +1,329 @@
+{
+  "vendor_group": "Qualcomm",
+  "chips": [
+    {
+      "chip_id": "esqualcomm-snapdragon-sdm1000",
+      "lineage": "qualcomm_pc_arm",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a75", "core_count": 4, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"notes": "Pre-SC8180 Windows-on-Arm ES; Kurnal die inspection confirms Cortex-A75 IP (SDM845 lineage). Exact ES L3 undisclosed."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Pre-Adreno 680 ES"},
+      "memory": {"type": "LPDDR4X", "bus_width_bits": 128},
+      "notes": "Engineering Sample (15W WoA target) preceding commercial SC8180 (8cx Gen 1).",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "dieshotqualcomm-snapdragon-855sm8150",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a76", "core_count": 1, "max_clock_ghz": 2.84, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 3, "max_clock_ghz": 2.42, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 2, "slc_cache_mb": 3},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 640"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "notes": "Kryo 485 (Cortex-A76/A55 semi-custom).",
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae", "chips_and_cheese_arm_cores_deep_dives"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8cxgen1sc8180",
+      "lineage": "qualcomm_pc_arm",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 4, "max_clock_ghz": 2.84, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.90, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 2, "slc_cache_mb": 3},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 680"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 128, "bandwidth_gb_s": 68.2},
+      "notes": "Kryo 495 (also Microsoft SQ1/SQ2 / 8cx Gen 2 die).",
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-865",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a77", "core_count": 1, "max_clock_ghz": 2.84, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a77", "core_count": 3, "max_clock_ghz": 2.42, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 4, "slc_cache_mb": 3},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 650"},
+      "memory": {"type": "LPDDR5-2750 / LPDDR4X", "bus_width_bits": 64, "bandwidth_gb_s": 44.0},
+      "notes": "Kryo 585 (Cortex-A77/A55 semi-custom).",
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-778gsm7325",
+      "lineage": "qualcomm_sd7_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a78", "core_count": 1, "max_clock_ghz": 2.40, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a78", "core_count": 3, "max_clock_ghz": 2.20, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.90, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"notes": "Kryo 670 on TSMC N6."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 642L"},
+      "memory": {"type": "LPDDR5 / LPDDR4X-3200", "bus_width_bits": 64},
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8gen1sm8475",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x2", "core_count": 1, "max_clock_ghz": 3.20, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a710", "core_count": 3, "max_clock_ghz": 2.75, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a510", "core_count": 4, "max_clock_ghz": 2.00, "l2_cache_kb_shared_cluster": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 6, "slc_cache_mb": 4},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 730 (~900 MHz)"},
+      "memory": {"type": "LPDDR5-3200", "bus_width_bits": 64, "bandwidth_gb_s": 51.2},
+      "notes": "Snapdragon 8+ Gen 1 (SM8475, TSMC N4).",
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "chips_and_cheese_arm_cores_deep_dives"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8gen2sm8550",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x3", "core_count": 1, "max_clock_ghz": 3.20, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a715", "core_count": 2, "max_clock_ghz": 2.80, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "mid", "uarch_id": "arm_cortex_a710", "core_count": 2, "max_clock_ghz": 2.80, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a510", "core_count": 3, "max_clock_ghz": 2.00, "l2_cache_kb_shared_cluster": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 740 (HW RT)"},
+      "memory": {"type": "LPDDR5X-4200", "bus_width_bits": 64, "bandwidth_gb_s": 67.2},
+      "notes": "Unique 1+2+2+3 topology retaining 2x A710 for 32-bit compatibility.",
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8gen3",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x4", "core_count": 1, "max_clock_ghz": 3.30, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a720", "core_count": 5, "max_clock_ghz": 3.20, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a520", "core_count": 2, "max_clock_ghz": 2.30, "l2_cache_kb_shared_cluster": 256}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 12, "notes": "12 MB L3 (one table lists 8 MB)."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 750 (HW RT, GI)"},
+      "memory": {"type": "LPDDR5X-4800", "bus_width_bits": 64, "bandwidth_gb_s": 76.8},
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-7gen3sm7550",
+      "lineage": "qualcomm_sd7_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a715", "core_count": 1, "max_clock_ghz": 2.63, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a715", "core_count": 3, "max_clock_ghz": 2.40, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a510", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_shared_cluster": 256}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 3},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 720"},
+      "memory": {"type": "LPDDR5-3200 / LPDDR4X", "bus_width_bits": 64},
+      "notes": "Arm Cortex-A715 internal ROB is not disclosed by Arm TRM.",
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-7gen38sgen3sm7675sm8635",
+      "lineage": "qualcomm_sd7_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x4", "core_count": 1, "max_clock_ghz": 3.00, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a720", "core_count": 4, "max_clock_ghz": 2.80, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a520", "core_count": 3, "max_clock_ghz": 2.00, "l2_cache_kb_shared_cluster": 256}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8, "notes": "Shared die: SM8635 (8s Gen 3 @ 3.0 GHz, 8 MB L3) & SM7675 (7+ Gen 3 @ 2.8 GHz, 4-8 MB L3)."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 735 (8s Gen 3) / Adreno 732 (7+ Gen 3)"},
+      "memory": {"type": "LPDDR5X-4200", "bus_width_bits": 64, "bandwidth_gb_s": 67.2},
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8sgen4sm8735",
+      "lineage": "qualcomm_sd7_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x4", "core_count": 1, "max_clock_ghz": 3.21, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a720", "core_count": 7, "max_clock_ghz": 3.00, "l2_cache_kb_per_core": 512, "l2_note": "3x @ 3.0 GHz + 2x @ 2.8 GHz + 2x @ 2.02 GHz; 6 MiB total L2"}
+      ],
+      "cache_hierarchy": {"total_l2_mb_override": 6, "l3_cache_mb": 8, "slc_cache_mb": 6},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Adreno 825 (HW RT)"},
+      "memory": {"type": "LPDDR5X-4800", "bus_width_bits": 64, "bandwidth_gb_s": 76.8},
+      "notes": "All-big-core 1x X4 + 7x A720.",
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-7gen4",
+      "lineage": "qualcomm_sd7_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a720", "core_count": 1, "max_clock_ghz": 2.80, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a720", "core_count": 4, "max_clock_ghz": 2.40, "l2_cache_kb_per_core": 256},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a520", "core_count": 3, "max_clock_ghz": 1.80, "l2_cache_kb_shared_cluster": 256}
+      ],
+      "cache_hierarchy": {"total_l2_mb_override": 2.3, "l3_cache_mb": 3, "notes": "Notebookcheck aggregate L2 reported as ~2.3 MB (per-core cluster estimates sum to 1.75 MB); 3 MB L3."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 722"},
+      "memory": {"type": "LPDDR5X-4200", "bus_width_bits": 64},
+      "notes": "SM7750; Arm Cortex-A720 exact ROB is not disclosed by Arm TRM.",
+      "source_ids": ["notebookcheck_soc_database", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-x-elitex-plusx1e",
+      "lineage": "qualcomm_pc_arm",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "qualcomm_oryon_gen1", "core_count": 12, "max_clock_ghz": 4.30, "l2_cache_kb_shared_cluster": 36864, "l2_note": "3 clusters x 4 cores, 12 MB L2/cluster = 36 MB"}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 6, "notes": "42 MB total cache (36 MB L2 + 6 MB SLC) on 12c X1E."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno X1-85 (up to 4.6 TFLOPS, 1.5 GHz)"},
+      "npu_ai": {"name": "Hexagon NPU", "tops_peak": 45, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-8448", "bus_width_bits": 128, "bandwidth_gb_s": 135.0},
+      "source_ids": ["qualcomm_hotchips2024_oryon", "chips_and_cheese_qualcomm_oryon", "jiaje_qualcomm_oryon_microbenchmarks", "qualcomm_official_product_briefs"]
+    },
+    {
+      "chip_id": "esqualcomm-snapdragon-x-elitesc8380",
+      "lineage": "qualcomm_pc_arm",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "qualcomm_oryon_gen1", "core_count": 12, "max_clock_ghz": 3.80, "l2_cache_kb_shared_cluster": 36864, "l2_note": "ES of SC8380XP / Hamoa (3x 12 MB clusters)"}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 6},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno X1-85 (ES)"},
+      "memory": {"type": "LPDDR5X", "bus_width_bits": 128},
+      "notes": "Engineering Sample of Snapdragon X Elite (SC8380XP / Hamoa).",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "qualcomm_hotchips2024_oryon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8elitesm8750",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "qualcomm_oryon_gen2_prime", "core_count": 2, "max_clock_ghz": 4.32, "l2_cache_kb_shared_cluster": 12288},
+        {"cluster_role": "big", "uarch_id": "qualcomm_oryon_gen2_perf", "core_count": 6, "max_clock_ghz": 3.53, "l2_cache_kb_shared_cluster": 12288}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8, "notes": "12 MB Prime L2 + 12 MB Perf L2 = 24 MB L2 + 8 MB SLC."},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Adreno 830 (3-slice, 12 MB HPM)", "compute_units": 3, "compute_unit_label": "Slices", "max_clock_ghz": 1.1},
+      "memory": {"type": "LPDDR5X-10600", "bus_width_bits": 64, "bandwidth_gb_s": 84.8},
+      "source_ids": ["qualcomm_official_product_briefs", "jiaje_qualcomm_oryon_microbenchmarks", "geekerwan_sm8750_oryon_l1", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "qualcomm-8elite-gen5sm8850",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "qualcomm_oryon_gen3_prime", "core_count": 2, "max_clock_ghz": 4.60, "l2_cache_kb_shared_cluster": 12288},
+        {"cluster_role": "big", "uarch_id": "qualcomm_oryon_gen3_perf", "core_count": 6, "max_clock_ghz": 3.62, "l2_cache_kb_shared_cluster": 12288}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8, "notes": "24 MB L2 (12+12) + 8 MB L3/SLC."},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Adreno 840 (sliced, 18 MB HPM)", "compute_units": 3, "compute_unit_label": "Slices"},
+      "memory": {"type": "LPDDR5X-10667", "bus_width_bits": 64, "bandwidth_gb_s": 85.3},
+      "notes": "TSMC N3P (2025). Kurnal die_analysis measures Oryon M-core 1.000 mm2 excl L2, CPU block 23.36 mm2.",
+      "source_ids": ["qualcomm_official_product_briefs", "chips_and_cheese_qualcomm_oryon", "notebookcheck_soc_database", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-8gen5sm8845",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "qualcomm_oryon_gen3_prime", "core_count": 2, "max_clock_ghz": 3.80},
+        {"cluster_role": "big", "uarch_id": "qualcomm_oryon_gen3_perf", "core_count": 6, "max_clock_ghz": 3.32}
+      ],
+      "cache_hierarchy": {"notes": "Cut-down cache vs SM8850 (exact MB undisclosed)."},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Adreno 829 (sliced)"},
+      "memory": {"type": "LPDDR5X-9600", "bus_width_bits": 64, "bandwidth_gb_s": 76.8},
+      "notes": "Metadata discrepancy: Kurnal gallery tags TSMC N4 / 2024, whereas Qualcomm & Notebookcheck confirm TSMC N3P / late 2025 with 3rd-Gen Oryon.",
+      "source_ids": ["qualcomm_official_product_briefs", "chips_and_cheese_qualcomm_oryon", "notebookcheck_soc_database", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "qualcomm-8elite-extreme-gen6sm8975",
+      "lineage": "qualcomm_sd8_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "qualcomm_oryon_gen4", "core_count": 2, "max_clock_ghz": 5.01},
+        {"cluster_role": "big", "uarch_id": "qualcomm_oryon_gen4", "core_count": 3, "max_clock_ghz": 4.03},
+        {"cluster_role": "mid", "uarch_id": "qualcomm_oryon_gen4", "core_count": 3, "max_clock_ghz": 3.74}
+      ],
+      "cache_hierarchy": {"total_l2_mb_override": 16, "slc_cache_mb": 8, "notes": "16 MB total L2 across clusters + 8 MB LLC/SLC per ServeTheHome."},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Adreno Gen 6 (Neural Fusion + matrix cores, 18 MB HPM)"},
+      "memory": {"type": "LPDDR6 / LPDDR5X-10600", "bus_width_bits": 96, "bandwidth_gb_s": 127.2, "notes": "4x 24-bit 96-bit bus"},
+      "notes": "TSMC N2P (Sep 2026). Kurnal measures L-core 2.052 mm2, M-cores 1.005/0.922 mm2 excl L2. Internal Oryon Gen 4 decode/ROB undisclosed as of Dec 2026.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "qualcomm_official_product_briefs", "servethehome_qualcomm_sm8975"]
+    },
+    {
+      "chip_id": "qualcomm-auto-qam8797",
+      "lineage": "qualcomm_automotive",
+      "chip_role": "automotive_ai_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "qualcomm_oryon_gen3_prime", "core_count": 18, "l2_note": "Up to 18 automotive Oryon cores (top SA8797P Ride/Cockpit Elite tier); exact per-cluster L2 undisclosed"}
+      ],
+      "cache_hierarchy": {"notes": "Multi-MB shared Oryon L2 (exact MB undisclosed)."},
+      "gpu": {"uarch_id": "qualcomm_adreno_8xx_sliced", "marketing_name": "Automotive Adreno (HW RT, up to 16 displays)"},
+      "memory": {"type": "LPDDR5X", "bus_width_bits": 256},
+      "notes": "TSMC N3A automotive SoC (394.36 mm2). Exact automotive Oryon internal tweaks undisclosed.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "qualcomm_official_product_briefs", "siliconreport_qualcomm_qam8797"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-xr2-gen2-sxr2230p",
+      "lineage": "qualcomm_xr_wearable",
+      "chip_role": "xr_soc",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a78", "core_count": 4, "max_clock_ghz": 2.40, "l2_note": "Cortex-A78C"},
+        {"cluster_role": "mid", "uarch_id": "arm_cortex_a78", "core_count": 2, "max_clock_ghz": 2.05, "l2_note": "Cortex-A78C"}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 740 (~600–640 MHz)"},
+      "memory": {"type": "LPDDR5X / LPDDR5-6400", "bus_width_bits": 64},
+      "notes": "TSMC N4 confirmed by TechInsights & Kurnal (Meta Quest 3).",
+      "source_ids": ["techinsights_apple_c1_n1_a20_sxr2230p", "notebookcheck_soc_database", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "qualcomm-snapdragon-wear-w5gen1-w5100",
+      "lineage": "qualcomm_xr_wearable",
+      "chip_role": "wearable_soc",
+      "cpu_clusters": [
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a53", "core_count": 4, "max_clock_ghz": 1.70}
+      ],
+      "cache_hierarchy": {"notes": "Paired with 22nm QCC5100 AON co-processor (Cortex-M55 @ 250 MHz + Ethos-U55 ML + HiFi5 DSP)."},
+      "gpu": {"uarch_id": "qualcomm_adreno_6xx_7xx", "marketing_name": "Adreno 702 (2-core, 1.0 GHz)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 16, "bandwidth_gb_s": 8.53},
+      "notes": "In-order quad Cortex-A53 wearable SoC (ROB N/A for in-order).",
+      "source_ids": ["qualcomm_official_product_briefs", "notebookcheck_soc_database", "arm_trm_cortex_a53_a55_a510_a520"]
+    },
+    {
+      "chip_id": "qualcomm-modem-sdx55m",
+      "lineage": "qualcomm_5g_modems",
+      "chip_role": "modem",
+      "cpu_clusters": [],
+      "special_specs": {"3gpp_release": "Release 15", "peak_dl_gbps": 7.5, "peak_ul_gbps": 3.0, "mmwave_bw": "800 MHz (8CC, 2x2 MIMO)", "sub6_bw": "200 MHz (4x4 MIMO)", "modes": "5G NR SA/NSA + LTE Cat 22/3G/2G"},
+      "notes": "Discrete 5G baseband modem on TSMC N7.",
+      "source_ids": ["qualcomm_official_product_briefs", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "qualcomm-modem-sdx65m",
+      "lineage": "qualcomm_5g_modems",
+      "chip_role": "modem",
+      "cpu_clusters": [],
+      "special_specs": {"3gpp_release": "Release 16 (upgradable)", "peak_dl_gbps": 10.0, "peak_ul_gbps": 3.5, "mmwave_bw": "1,000 MHz (10CC)", "sub6_bw": "300 MHz (5CC) + mmWave-Sub6 CA", "features": "7th-gen Wideband ET, AI-Enhanced Signal Boost"},
+      "notes": "Discrete 5G baseband modem (TSMC N4 die in Kurnal gallery).",
+      "source_ids": ["qualcomm_official_product_briefs", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "qualcomm-modem-sdx70m",
+      "lineage": "qualcomm_5g_modems",
+      "chip_role": "modem",
+      "cpu_clusters": [],
+      "special_specs": {"3gpp_release": "Release 16 / 17", "peak_dl_gbps": 10.0, "peak_ul_gbps": 3.5, "mmwave_bw": "800–1,000 MHz (8–10CC)", "sub6_bw": "300 MHz (4x Sub-6 CA + mmWave-Sub6 CA)", "features": "First dedicated 5G AI Processor (beam mgmt, CSF, PowerSave Gen 3)"},
+      "notes": "Discrete 5G baseband modem on TSMC N4.",
+      "source_ids": ["qualcomm_official_product_briefs", "kurnal_tsmc_dieshots_gallery"]
+    }
+  ]
+}

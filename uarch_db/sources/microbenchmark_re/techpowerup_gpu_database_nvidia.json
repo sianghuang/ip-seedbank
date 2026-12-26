@@ -1,0 +1,18 @@
+{
+  "source_id": "techpowerup_gpu_database_nvidia",
+  "title": "TechPowerUp GPU Database — NVIDIA GP102, TU102, GA100, GA102, AD102, AD103, AD107, GB202, GB10",
+  "publisher": "TechPowerUp",
+  "authors": ["TechPowerUp Database"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJhdTHIOhzyyseKRXEIuQnFONJnrM2_ht4Z3DRDdNLOzLIZ8xpN5JSYeLUknVdUJE5XKlf3BWnhgtPzgGhQwVusEkfD0Ch57e8TIkaBgAAwVKp_HnSRAU_XZTfyP0dpKmJf5L6zuF40sPvE11Vpws325nEmfXx87w9k7Nja6C4aajtO4nWfLEGY4q1gQgpyaHZyilmCjsc41ARntKWgFzwbfBUfZh7HIGsg==",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "technical_encyclopedia",
+  "notes": "Cross-checked die sizes, transistor counts, product-enabled SMs, L2 caches, clocks, memory bandwidths, and TDPs across all 9 NVIDIA discrete/superchip GPUs.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "nvidia-ad1024090", "metric": "product_specs", "value": "RTX 4090: 128/144 SMs (16,384 CUDA), 72/96 MB L2, 384-bit GDDR6X 1,008 GB/s, 76.3B Tr, 2,520 MHz, 450W", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp AD102 / RTX 4090"},
+    {"target_type": "chip", "target_id": "nvidia-ad103", "metric": "product_specs", "value": "RTX 4080: 76/80 SMs (9,728 CUDA), 64 MB L2, 256-bit GDDR6X 716.8 GB/s, 45.9B Tr, 2,505 MHz, 320W", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp AD103 / RTX 4080"},
+    {"target_type": "chip", "target_id": "nvidia-ad107", "metric": "product_specs", "value": "RTX 4060: 24/24 SMs (3,072 CUDA), 24 MB L2, 128-bit GDDR6 272 GB/s, 18.9B Tr, 2,460 MHz, 115W", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp AD107 / RTX 4060"},
+    {"target_type": "chip", "target_id": "nvidia-gb2025090", "metric": "product_specs", "value": "RTX 5090: 170/192 SMs (21,760 CUDA), 96/128 MB L2, 512-bit GDDR7 1,792 GB/s, 92.2B Tr, 2,407 MHz, 575W", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp GB202 / RTX 5090"}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "source_id": "kurnal_report_apple_a19_pro",
+  "title": "Apple A19 Pro On-Chip Analyze (V1.0, 78 pages)",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/reports/apple-a19-pro-on-chip-analyze/",
+  "local_path": "reports/A19Pro-Report-analyzeV1.pdf",
+  "published_date": "2026-02-23",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical teardown, floorplan, std-cell library, IP block area, and SRAM macro density analysis of Apple A19 Pro (APL1V12) with direct comparison to A18 Pro (APL1V07).",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "cpu_p_cluster_config",
+      "value": "2x P-core @ 4.26 GHz (3.259 mm2/core), 16 MiB shared P-L2 (5.487 mm2), 8x P-AMX units (0.64 mm2)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf slides p.30, p.33-36 (via kurnal_free_reports_breakdown.json)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "cpu_e_cluster_config",
+      "value": "4x E-core @ 2.60 GHz (0.786 mm2/core), 6 MiB shared E-L2 (1.489 mm2), 2x E-AMX units (0.254 mm2)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf slides p.31, p.38-44"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "slc_cache_mb",
+      "value": 32,
+      "unit": "MiB",
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf slides p.28, p.50-51 (32 MiB SLC using SRAM IP #1 at 33.33 Mbit/mm2)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "gpu_config",
+      "value": "6-core Apple GPU @ 1.62 GHz (2.963 mm2/core, 21.215 mm2 total), 2x Neural Accelerator per GPU core",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf slides p.46-48"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "npu_config",
+      "value": "16-core ANE (5.216 mm2 total, 2112 KiB shared cache, 16 KiB L1/core)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf slides p.65-67"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "memory_interface",
+      "value": "4x 16-bit (64-bit) LPDDR5X PHY (12GB Samsung LPDDR5X PoP)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf package analysis and slides p.77-78"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a19-proapl1v12",
+      "metric": "estimated_transistors_b",
+      "value": 18.88,
+      "unit": "billion",
+      "confidence": "estimated",
+      "evidence": "A19Pro-Report-analyzeV1.pdf std-cell library breakdown slides p.22-26 (18,884.74M transistors)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a18-proapl1v07",
+      "metric": "cpu_comparison_specs",
+      "value": "2x P-core @ 4.04 GHz (3.335 mm2/core, 16 MiB P-L2), 4x E-core (0.722 mm2/core, 4 MiB E-L2), 6-core GPU @ 1.47 GHz (2.766 mm2/core)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "A19Pro-Report-analyzeV1.pdf direct comparison tables vs A18 Pro slides p.28-48"
+    }
+  ]
+}

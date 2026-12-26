@@ -1,0 +1,19 @@
+{
+  "source_id": "geekerwan_apple_m3_m4_microbenchmarks",
+  "title": "Geekerwan Apple M3 & M4 CPU Microarchitecture Deep-Dive Reviews",
+  "publisher": "Geekerwan",
+  "authors": ["Geekerwan"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4HW-U0a4j-BUevC_9VXWIyZ6x_V7Bx6eCKExebN8mpvXKhEgpve_ulbHRczvYCSLCtD40eAoeJAgAzjmzm2YHS7HapSJis_BECx6RYE9gXQ5ijy9RbMGAo4Vgnp-iaGQZ4jJKjxAohiBujYYFSgi",
+  "published_date": "2024-05",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Geekerwan hardware microbenchmark analysis confirming Apple P-core decode widening from 8 (M2) -> 9 (M3) -> 10 (M4) and expanded OoO backend.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_p", "metric": "decode_width", "value": 9, "unit": "inst/cycle", "confidence": "measured", "evidence": "Geekerwan M3/M4 comparison: M3 P-core 9-wide"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_p", "metric": "rob_entries", "value": 680, "unit": "entries", "qualifier": "~680+ traditional equivalent estimate", "confidence": "estimated", "evidence": "Geekerwan M3 P-core OoO expansion over M2"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_p", "metric": "int_alu_ports", "value": 6, "unit": "ports", "confidence": "measured", "evidence": "6+ Int ALUs"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "decode_width", "value": 10, "unit": "inst/cycle", "confidence": "measured", "evidence": "Geekerwan M4 review: 10-wide decode"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "int_alu_ports", "value": 6, "unit": "ports", "qualifier": "Expanded ALU/FPU cluster (6+ Int ALUs)", "confidence": "measured", "evidence": "Geekerwan M4 backend analysis"}
+  ]
+}

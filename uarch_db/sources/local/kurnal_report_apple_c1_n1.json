@@ -1,0 +1,51 @@
+{
+  "source_id": "kurnal_report_apple_c1_n1",
+  "title": "Apple C1+N1 Physical & SRAM IP Analysis (V1, 34 pages)",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/reports/apple-c1n1/",
+  "local_path": "reports/AppleC1+N1.pdf",
+  "published_date": "2026-02-23",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical die dimensions and TSMC N5/N7 SRAM macro measurements for Apple C1 Modem (APL1114), C1 RF (APL1088), N1 wireless chip (338S01212), and N1 PMIC.",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "apple-c1-modem-apl1114",
+      "metric": "physical_and_sram",
+      "value": "TSMC N5 Family, 39.80 mm2 (6.20 x 6.42 mm), SRAM macro density 27.47 Mbit/mm2 (bitcell 0.02403 um2/bit)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "AppleC1+N1.pdf slides p.23-25 (via kurnal_free_reports_breakdown.json)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-c1-rf-apl1088",
+      "metric": "physical_and_sram",
+      "value": "TSMC N7 Family, 40.74 mm2 (6.23 x 6.54 mm), SRAM macro density 19.6–23.8 Mbit/mm2 (bitcell 0.027465 um2/bit)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "AppleC1+N1.pdf slides p.17-22"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-n1-338s01212",
+      "metric": "physical_and_sram",
+      "value": "TSMC N7 HP, 27.80 mm2 (6.29 x 4.42 mm), SRAM macro density 20.215 Mbit/mm2 (bitcell 0.029327 um2/bit)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "AppleC1+N1.pdf slides p.32-34"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-n1-pmic-d3217b",
+      "metric": "physical_specs",
+      "value": "Renesas D3217B PMIC, 6.73 mm2 (2.02 x 3.33 mm)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "AppleC1+N1.pdf die summary"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chip-to-Microarchitecture Topology Mapping",
+  "description": "Maps each canonical chip_id to its CPU clusters, GPU block, NPU/special blocks, cache hierarchy, memory interface, and lineage, with explicit source_ids on every section.",
+  "type": "object",
+  "required": ["vendor_group", "chips"],
+  "properties": {
+    "vendor_group": { "type": "string" },
+    "chips": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["chip_id", "lineage", "chip_role", "source_ids"],
+        "properties": {
+          "chip_id": { "type": "string" },
+          "lineage": {
+            "type": "string",
+            "description": "Generational family identifier for View 4 (e.g. 'apple_a_series', 'apple_m_series', 'qualcomm_sd8_flagship', 'amd_zen_desktop_ccd', 'intel_client_tiles', 'nvidia_gaming_gpu')."
+          },
+          "chip_role": {
+            "type": "string",
+            "enum": [
+              "mobile_soc",
+              "client_soc",
+              "desktop_cpu_ccd",
+              "mobile_apu",
+              "console_soc",
+              "discrete_gpu",
+              "datacenter_gpu",
+              "ai_superchip",
+              "automotive_ai_soc",
+              "server_cpu",
+              "fpga_ai_soc",
+              "modem",
+              "wireless_rf",
+              "interconnect_switch",
+              "compute_tile",
+              "gpu_tile",
+              "soc_tile",
+              "io_tile",
+              "base_tile",
+              "full_package",
+              "wearable_soc",
+              "xr_soc",
+              "smart_tv_soc",
+              "pmic"
+            ]
+          },
+          "parent_package_chip_id": { "type": ["string", "null"] },
+          "component_tile_chip_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "cpu_clusters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["cluster_role", "uarch_id", "core_count"],
+              "properties": {
+                "cluster_role": {
+                  "type": "string",
+                  "enum": ["prime", "big", "p_core", "mid", "e_core", "little", "lp_e", "uniform", "control", "realtime"]
+                },
+                "uarch_id": { "type": "string" },
+                "core_count": { "type": "integer", "minimum": 1 },
+                "threads_per_core": { "type": "integer", "minimum": 1, "default": 1 },
+                "max_clock_ghz": { "type": ["number", "null"] },
+                "l2_cache_kb_per_core": { "type": ["number", "null"] },
+                "l2_cache_kb_shared_cluster": { "type": ["number", "null"] },
+                "l2_note": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "cache_hierarchy": {
+            "type": "object",
+            "properties": {
+              "l3_cache_mb": { "type": ["number", "null"] },
+              "slc_cache_mb": { "type": ["number", "null"] },
+              "mall_or_infinity_cache_mb": { "type": ["number", "null"] },
+              "total_l2_mb_override": { "type": ["number", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          },
+          "gpu": {
+            "type": ["object", "null"],
+            "properties": {
+              "uarch_id": { "type": ["string", "null"] },
+              "marketing_name": { "type": ["string", "null"] },
+              "compute_units": { "type": ["number", "null"] },
+              "compute_unit_label": { "type": ["string", "null"] },
+              "full_die_compute_units": { "type": ["number", "null"] },
+              "fp32_cores_total": { "type": ["number", "null"] },
+              "l2_cache_mb": { "type": ["number", "null"] },
+              "max_clock_ghz": { "type": ["number", "null"] }
+            }
+          },
+          "npu_ai": {
+            "type": ["object", "null"],
+            "properties": {
+              "name": { "type": ["string", "null"] },
+              "tops_peak": { "type": ["number", "string", "null"] },
+              "precision": { "type": ["string", "null"] },
+              "sram_mb": { "type": ["number", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          },
+          "memory": {
+            "type": ["object", "null"],
+            "properties": {
+              "type": { "type": ["string", "null"] },
+              "bus_width_bits": { "type": ["number", "null"] },
+              "bandwidth_gb_s": { "type": ["number", "null"] },
+              "notes": { "type": ["string", "null"] }
+            }
+          },
+          "special_specs": {
+            "type": ["object", "null"],
+            "description": "Domain-specific architectural parameters for modems, switches, FPGAs, IO/base tiles."
+          },
+          "transistors_billion": { "type": ["number", "null"] },
+          "notes": { "type": ["string", "null"] },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source_id": "chips_and_cheese_amd_rdna_strix",
+  "title": "Chips and Cheese: AMD RDNA 3.5 (Strix Point vs Strix Halo VGPR & 32 MB MALL Cache)",
+  "publisher": "Chips and Cheese",
+  "authors": ["Chester Lam"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLxb_SfOiKFQe5nm0A7tetJW4GnZT5ByUypbgP1w-MwIvqXphSR6DM7tVOGW8yHzYr42jkZ0OqyskZjnnPbDZT1veKvLJTZu3fsZlkUFsr4Eek8XE_urhiGb9RIPhtzGVxS7iCbPlU0fmLP7QE6dJ1q2oxQJRcwHMya8w=",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Documents Strix Point 512 KB/WGP vs Strix Halo 768 KB/WGP VGPR split, 32 MB coherent MALL cache, and parallel fan-out IFOP interconnect.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "amd_rdna3_5", "metric": "register_file_kb_per_cu", "value": 384, "unit": "KB", "qualifier": "Strix Halo gfx1151: 192 KB/SIMD = 384 KB/CU (768 KB/WGP); Strix Point gfx1150: 128 KB/SIMD = 256 KB/CU (512 KB/WGP)", "confidence": "measured", "evidence": "Chips and Cheese Strix Halo vs Strix Point RDNA 3.5 VGPR analysis"},
+    {"target_type": "chip", "target_id": "amd-strix-halo-igpu-die", "metric": "memory_bus_audit", "value": "256-bit LPDDR5X-8000 (256 GB/s) + 32 MB coherent MALL cache (corrects Kurnal note '4x 32-bit')", "unit": null, "confidence": "confirmed", "evidence": "Strix Halo 256-bit LPDDR5X & 32 MB MALL analysis"}
+  ]
+}

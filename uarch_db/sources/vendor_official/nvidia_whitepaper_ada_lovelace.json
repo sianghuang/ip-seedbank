@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_whitepaper_ada_lovelace",
+  "title": "NVIDIA Ada GPU Architecture Whitepaper (AD102 / AD103 / AD107)",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnU34TQVuXJwUzflMe_q1BLLBFwhH0zcshiQOmztQlF-qznEl9FDj865TPi6r5n-Y7M7zA34XU7zswJ_q-p1KNGv7OJvs8ZCJcY64eJFgyHfW5NWB2JKe74dGwmA7ocALwex1jA5v5llT27Kqdzromu6noopWQyr0lI9WonMOfHYoSSvsTWStmktKSMvo=",
+  "published_date": "2022-10",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA Ada Lovelace architecture whitepaper covering AD102 (144 full / 128 RTX 4090), AD103 (80 full / 76 RTX 4080), AD107 (24 SMs).",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "gpu_arch_name", "value": "NVIDIA Ada Lovelace (CC 8.9)", "unit": null, "confidence": "confirmed", "evidence": "Ada GPU Architecture Whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "Ada SM with SER, OMM, DMM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "qualifier": "64 FP32 + 64 FP32/INT32 + 2 FP64 (1:64)", "confidence": "confirmed", "evidence": "128 FP32 CUDA cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 SMSPs / warp schedulers per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "l1_shared_kb_per_cu", "value": 128, "unit": "KB", "qualifier": "128 KB unified L1/Shared (max 100 KB shared)", "confidence": "confirmed", "evidence": "128 KB unified L1/Shared per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "tensor_matrix_units_per_cu", "value": "4 Gen-4 Tensor Cores (FP8 + Transformer Engine)", "unit": "units", "confidence": "confirmed", "evidence": "4 Gen-4 Tensor Cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "rt_units_per_cu", "value": 1, "unit": "units", "confidence": "confirmed", "evidence": "1 Gen-3 RT Core/SM (OMM + DMM)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ada_lovelace", "metric": "max_threads_per_cu", "value": 1536, "unit": "threads", "confidence": "confirmed", "evidence": "48 warps / 1,536 threads per SM (CC 8.9)"}
+  ]
+}

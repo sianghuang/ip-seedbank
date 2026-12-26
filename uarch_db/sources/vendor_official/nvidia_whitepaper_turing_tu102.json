@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_whitepaper_turing_tu102",
+  "title": "NVIDIA Turing GPU Architecture Whitepaper (TU102)",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEMUJkwYziVOwbwLIsIwswhOXDC7gppK9w9WUKEcyVFpQkCVHDim9v4ej5tRdjtiCReZzz3X_aZ8qnEOx2rK0Mq9fsnZfYkVBzUkGn9ZYWyA-DvMZVl-o_mtXARD0tq2r3JK5Qmax_LxXsBBGtVrtzyPlOWT4P66FaeqLL-aMQ7JmYgKOmL1sG-Fl0cC-PCrLd3dE_qYFQXy1PKUOUMnheLX_CyGpuITBjUIc2q5BcmT2LGvGC9wf_9dBO0XSMmJxyEzDuVgW1",
+  "published_date": "2018",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA Turing TU102 whitepaper.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "gpu_arch_name", "value": "NVIDIA Turing (TU102 / CC 7.5)", "unit": null, "confidence": "confirmed", "evidence": "Turing whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "2 SMs per TPC, 72 full SMs on TU102"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "simd_width_per_cu", "value": 64, "unit": "FP32 ALUs/unit", "qualifier": "64 FP32 + 64 concurrent INT32 + 2 FP64 per SM", "confidence": "confirmed", "evidence": "4 partitions x 16 FP32 + 16 INT32"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 warp schedulers / 4 dispatch units per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file (+ Uniform RF)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "l1_shared_kb_per_cu", "value": 96, "unit": "KB", "qualifier": "96 KB unified L1/Shared (max 64 KB shared)", "confidence": "confirmed", "evidence": "96 KB unified L1/Shared Memory"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "tensor_matrix_units_per_cu", "value": "8 Gen-2 Tensor Cores", "unit": "units", "confidence": "confirmed", "evidence": "8 Gen-2 Tensor Cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "rt_units_per_cu", "value": 1, "unit": "units", "confidence": "confirmed", "evidence": "1 Gen-1 RT Core/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_turing_tu102", "metric": "max_threads_per_cu", "value": 1024, "unit": "threads", "confidence": "confirmed", "evidence": "32 warps / 1,024 threads per SM (CC 7.5)"}
+  ]
+}

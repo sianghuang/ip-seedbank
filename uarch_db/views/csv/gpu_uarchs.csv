@@ -1,0 +1,21 @@
+uarch_id,gpu_arch_name,compute_unit_type,simd_width_per_cu,warp_wave_size,schedulers_per_cu,register_file_kb_per_cu,l1_shared_kb_per_cu,tensor_matrix_units_per_cu,rt_units_per_cu,max_threads_per_cu,source_ids
+amd_rdna1,AMD RDNA 1 (GFX10.1),CU (2 CUs per WGP),64,32 (Wave64 compat),2,256,80,0,0,1280,amd_gpuopen_rdna_vega
+amd_rdna2,AMD RDNA 2 (GFX10.3),CU (2 CUs per WGP),64,32 (Wave64 compat),2,256,80,DP4a INT8,1,1024,amd_gpuopen_rdna_vega
+amd_rdna3,AMD RDNA 3 (GFX11),CU (2 CUs per WGP),64,32 (Wave64 compat),2,256,96,2 WMMA (on VALU),1,1024,amd_gpuopen_rdna_vega
+amd_rdna3_5,AMD RDNA 3.5 (GFX11.5),CU (2 CUs per WGP),64,32 (Wave64 compat),2,384,96,2 WMMA (on VALU),1,1024,amd_gpuopen_rdna_vega;chips_and_cheese_amd_rdna_strix
+amd_vega_gcn5,AMD Vega (GCN 5),CU (Compute Unit),64,64,4,256,80,0,0,2560,amd_gpuopen_rdna_vega
+apple_gpu_g13_g19,Apple GPU TBDR Family (G11P–G19 / Dynamic Caching + Neural Accelerators),Apple GPU Core,128,32,,,,,,,apple_newsroom_a19_a20_c1_n1
+arm_mali_immortalis,Arm Mali / Immortalis / Mali-G1 & G2 Ultra (Bifrost→Valhall→5th Gen),Shader Core (MP/MC),,16,,,,,,,arm_lumex_c1_c2_official
+intel_xe2_lpg,Intel Xe2-LPG (Battlemage / Lunar Lake),Xe2-Core,128,16 (SIMD16 native),8,512,192,8 XMX (2048-bit),1,1024,chips_and_cheese_intel_xe2;intel_official_xe_hpg_xe2
+intel_xe_hpg,Intel Xe-HPG (Alchemist),Xe-Core,128,8 (SIMD8 XVE),16,1024,192,16 XMX,1,1024,intel_official_xe_hpg_xe2
+intel_xe_lpg,Intel Xe-LPG (Meteor Lake / Arrow Lake-S),Xe-Core,128,8 (SIMD8 XVE),16,1024,192,0 (DP4a only),1,1024,intel_official_xe_hpg_xe2
+nvidia_ada_lovelace,NVIDIA Ada Lovelace (CC 8.9),SM (Streaming Multiprocessor),128,32,4,256,128,4 Gen-4 Tensor Cores (FP8 + Transformer Engine),1,1536,nvidia_whitepaper_ada_lovelace
+nvidia_ampere_ga100,NVIDIA Ampere Compute (GA100 / CC 8.0),SM (Streaming Multiprocessor),64,32,4,256,192,4 Gen-3 Tensor Cores (FP64/TF32/BF16/INT8 + 2:4),0,2048,nvidia_whitepaper_ampere_ga100
+nvidia_ampere_ga102,NVIDIA Ampere Graphics (GA102 / CC 8.6),SM (Streaming Multiprocessor),128,32,4,256,128,4 Gen-3 Tensor Cores (TF32/BF16 + sparsity),1,1536,nvidia_whitepaper_ampere_ga102
+nvidia_ampere_orin_ga10b,NVIDIA Ampere Embedded (GA10B / CC 8.7),SM (Streaming Multiprocessor),128,32,4,256,192,4 Gen-3 Tensor Cores,1,2048,nvidia_jetson_orin_datasheet
+nvidia_blackwell_client,NVIDIA RTX Blackwell (GB202 / GB10; CC 12.0/12.1),SM (Streaming Multiprocessor),128,32,4,256,128,4 Gen-5 Tensor Cores (FP4/FP6/FP8 + Neural Shaders),1,1536,nvidia_whitepaper_rtx_blackwell_gb202
+nvidia_blackwell_thor_sm110,NVIDIA Blackwell Automotive/Robotics (Thor / sm_110 / CC 11.0),SM (Datacenter-lineage Blackwell SM),128,32,4,256,256,Gen-5 Datacenter Tensor (tcgen05 + TMEM + TMA; FP4/FP8),,1536,nvidia_jetson_thor_sm110_docs
+nvidia_pascal_gp102,NVIDIA Pascal (GP102 / CC 6.1),SM (Streaming Multiprocessor),128,32,4,256,144,0,0,2048,nvidia_whitepaper_pascal_gp102
+nvidia_turing_tu102,NVIDIA Turing (TU102 / CC 7.5),SM (Streaming Multiprocessor),64,32,4,256,96,8 Gen-2 Tensor Cores,1,1024,nvidia_whitepaper_turing_tu102
+qualcomm_adreno_6xx_7xx,Qualcomm Adreno 600 / 700 Series (TBDR),Adreno Shader Processor (SP),,,,,,,,,qualcomm_official_product_briefs
+qualcomm_adreno_8xx_sliced,Qualcomm Adreno 800 Series (Sliced Architecture),Adreno Slice,,,,,,,,,qualcomm_official_product_briefs

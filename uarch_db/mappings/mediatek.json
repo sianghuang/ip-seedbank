@@ -1,0 +1,126 @@
+{
+  "vendor_group": "MediaTek",
+  "chips": [
+    {
+      "chip_id": "mediatek-dimensity-9000-mt6983",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x2", "core_count": 1, "max_clock_ghz": 3.05, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a710", "core_count": 3, "max_clock_ghz": 2.85, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a510", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_shared_cluster": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8, "slc_cache_mb": 6},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G710 MC10", "compute_units": 10, "compute_unit_label": "Cores", "max_clock_ghz": 0.848},
+      "npu_ai": {"name": "MediaTek APU 590"},
+      "memory": {"type": "LPDDR5X-7500", "bus_width_bits": 64, "bandwidth_gb_s": 60.0},
+      "source_ids": ["mediatek_official_dimensity_specs", "chips_and_cheese_arm_cores_deep_dives", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-8200-mt6896",
+      "lineage": "mediatek_dimensity_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a78", "core_count": 1, "max_clock_ghz": 3.10, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a78", "core_count": 3, "max_clock_ghz": 3.00, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 2.00, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 4},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G610 MC6", "compute_units": 6, "compute_unit_label": "Cores", "max_clock_ghz": 0.95},
+      "npu_ai": {"name": "MediaTek APU 580"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 64, "bandwidth_gb_s": 51.2},
+      "source_ids": ["mediatek_official_dimensity_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-9200-mt6985",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x3", "core_count": 1, "max_clock_ghz": 3.05, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a715", "core_count": 3, "max_clock_ghz": 2.85, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a510", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_shared_cluster": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8, "slc_cache_mb": 6},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Immortalis-G715 MP11 (HW RT)", "compute_units": 11, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "MediaTek APU 690"},
+      "memory": {"type": "LPDDR5X-8533", "bus_width_bits": 64, "bandwidth_gb_s": 68.3},
+      "source_ids": ["mediatek_official_dimensity_specs", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-9300-mt6989",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x4", "core_count": 1, "max_clock_ghz": 3.25, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_x4", "core_count": 3, "max_clock_ghz": 2.85, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "mid", "uarch_id": "arm_cortex_a720", "core_count": 4, "max_clock_ghz": 2.00, "l2_cache_kb_per_core": 256}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8, "slc_cache_mb": 10, "notes": "18 MB L3+SLC (8+10)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Immortalis-G720 MP12", "compute_units": 12, "compute_unit_label": "Cores", "max_clock_ghz": 1.30},
+      "npu_ai": {"name": "MediaTek APU 790", "notes": "Model name 790 (not 790 TOPS; est. ~33–40+ TOPS)"},
+      "memory": {"type": "LPDDR5T-9600", "bus_width_bits": 64, "bandwidth_gb_s": 76.8},
+      "transistors_billion": 22.7,
+      "notes": "First All-Big-Core flagship (4x X4 + 4x A720).",
+      "source_ids": ["mediatek_official_dimensity_specs", "kurnal_report_dimensity_9500", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-9400-mt6991",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x925", "core_count": 1, "max_clock_ghz": 3.62, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_x4", "core_count": 3, "max_clock_ghz": 3.30, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "arm_cortex_a720", "core_count": 4, "max_clock_ghz": 2.40, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 12, "slc_cache_mb": 10, "notes": "7 MiB total L2 confirmed by Kurnal report & MediaTek."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Immortalis-G925 MP12", "compute_units": 12, "compute_unit_label": "Cores", "max_clock_ghz": 1.612},
+      "npu_ai": {"name": "MediaTek NPU 890", "tops_peak": 50, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-10667", "bus_width_bits": 64, "bandwidth_gb_s": 85.3},
+      "transistors_billion": 29.1,
+      "notes": "TSMC N3E; Kurnal D9500 report measures X925 core+2MiB L2 = 3.335 mm2.",
+      "source_ids": ["mediatek_official_dimensity_specs", "kurnal_report_dimensity_9500", "arm_trm_cortex_a710_a725_x1_x925"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-9500-mt6993",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_c1_ultra", "core_count": 1, "max_clock_ghz": 4.21, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "big", "uarch_id": "arm_c1_premium", "core_count": 3, "max_clock_ghz": 3.50, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "arm_c1_pro", "core_count": 4, "max_clock_ghz": 2.70, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16, "slc_cache_mb": 10, "notes": "7 MiB total L2 + 16 MiB L3 + 10 MiB SLC + 4x suspected SME blocks (640 KiB cache)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G1 Ultra MP12", "compute_units": 12, "compute_unit_label": "Cores", "l2_cache_mb": 2, "max_clock_ghz": 1.70},
+      "npu_ai": {"name": "MediaTek NPU 990 (4x MDLA + 2x MVPU)", "tops_peak": 100, "precision": "INT8", "sram_mb": 4},
+      "memory": {"type": "LPDDR5X-10667", "bus_width_bits": 64, "bandwidth_gb_s": 85.3},
+      "transistors_billion": 30.0,
+      "notes": "TSMC N3P (2025). Kurnal die_analysis measures C1-Ultra+L2 = 3.225 mm2 (PDF report p.25 measures 3.259 mm2 incl. 2MiB L2). Exact Arm C1-Ultra ROB count undisclosed by Arm (+25% OoO window vs X925, ~2,000 in-flight).",
+      "source_ids": ["kurnal_report_dimensity_9500", "arm_lumex_c1_c2_official", "mediatek_official_dimensity_specs"]
+    },
+    {
+      "chip_id": "mediatek-dimensity-9600-pro-mt6995",
+      "lineage": "mediatek_dimensity_flagship",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_c2_ultra", "core_count": 2, "max_clock_ghz": 4.55, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "big", "uarch_id": "arm_c2_pro", "core_count": 3, "max_clock_ghz": 4.35, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "arm_c2_pro", "core_count": 3, "max_clock_ghz": 3.10, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16, "slc_cache_mb": 10, "notes": "7.5 MB L2 + 16 MB L3 + 10 MB SLC (34.5 MB total incl. 1 MB aux)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G2 Ultra NX MP12", "compute_units": 12, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "MediaTek NPU 1090 + Super Efficient NPU 2.0", "notes": "2x INT4 compute vs NPU 990; exact TOPS undisclosed"},
+      "memory": {"type": "LPDDR6 / LPDDR5X-10667", "bus_width_bits": 96, "bandwidth_gb_s": 128.0, "notes": "4x 24-bit 96-bit LPDDR6"},
+      "notes": "TSMC N2P (launched 2026-09-15). Kurnal measures C2-Ultra+L2 = 3.02 mm2. Public Arm C2-Ultra/C2-Pro TRMs & ROB not yet published as of Dec 2026.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "mediatek_official_dimensity_specs", "arm_lumex_c1_c2_official", "hwcooling_arm_c2_ultra_a715"]
+    },
+    {
+      "chip_id": "mediatek-mt9802",
+      "lineage": "mediatek_smart_tv",
+      "chip_role": "smart_tv_soc",
+      "cpu_clusters": [],
+      "special_specs": {"category": "B2B Smart TV & Mini-LED 4K/320Hz Monitor Scaler SoC", "foundry": "TSMC N6 / N7 (93.96 mm2)", "cpu_gpu_status": "Multi-core Arm Cortex + Mali + MiraVision AI-PQ (exact core models/counts NDA / undisclosed)"},
+      "notes": "Commercial B2B display scaler SoC (used e.g. in KTC M27P6S); internal CPU/GPU core specs remain NDA/undisclosed.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery"]
+    }
+  ]
+}

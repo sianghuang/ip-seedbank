@@ -1,0 +1,182 @@
+{
+  "vendor_group": "AMD",
+  "chips": [
+    {
+      "chip_id": "amd-zen4-cpu-die",
+      "lineage": "amd_zen_ccd",
+      "chip_role": "desktop_cpu_ccd",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen4", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 32},
+      "memory": {"type": "DDR5 (via separate TSMC N6 cIOD)", "bus_width_bits": 128},
+      "notes": "Raphael / Genoa 8-core Zen 4 CCD (TSMC N5, 69.52 mm2); connects via IFoP/GMI3 to cIOD.",
+      "source_ids": ["chips_and_cheese_amd_zen4", "amd_hotchips_zen4_avx512", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-zen5-cpu-die",
+      "lineage": "amd_zen_ccd",
+      "chip_role": "desktop_cpu_ccd",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen5", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 32},
+      "memory": {"type": "DDR5 (via separate TSMC N6 cIOD)", "bus_width_bits": 128},
+      "notes": "Granite Ridge 8-core Zen 5 CCD (TSMC N4P, 70.23 mm2) with native 512-bit AVX-512.",
+      "source_ids": ["amd_hotchips2024_zen5", "chips_and_cheese_amd_zen5", "servethehome_zen5_ldq_stq", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-cezanne",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "mobile_apu",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen3", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16},
+      "gpu": {"uarch_id": "amd_vega_gcn5", "marketing_name": "Radeon Vega 8 iGPU", "compute_units": 8, "compute_unit_label": "CUs", "fp32_cores_total": 512},
+      "memory": {"type": "DDR4-3200 / LPDDR4X-4266", "bus_width_bits": 128},
+      "source_ids": ["chips_and_cheese_amd_zen3", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-rembrandt-r",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "mobile_apu",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen3", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16},
+      "gpu": {"uarch_id": "amd_rdna2", "marketing_name": "Radeon 680M (RDNA 2)", "compute_units": 12, "compute_unit_label": "CUs", "fp32_cores_total": 768, "l2_cache_mb": 2},
+      "memory": {"type": "DDR5-4800 / LPDDR5-6400", "bus_width_bits": 128},
+      "notes": "Zen 3+ on TSMC N6 (same core pipeline as Zen 3).",
+      "source_ids": ["chips_and_cheese_amd_zen3", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-phoenix1",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "mobile_apu",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen4", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16},
+      "gpu": {"uarch_id": "amd_rdna3", "marketing_name": "Radeon 780M (RDNA 3)", "compute_units": 12, "compute_unit_label": "CUs", "fp32_cores_total": 768, "l2_cache_mb": 2},
+      "npu_ai": {"name": "AMD Ryzen AI XDNA", "tops_peak": 10, "precision": "INT8", "notes": "16 TOPS on Hawk Point refresh"},
+      "memory": {"type": "DDR5-5600 / LPDDR5X-7500", "bus_width_bits": 128},
+      "source_ids": ["chips_and_cheese_amd_zen4", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-phoenix2",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "mobile_apu",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "amd_zen4", "core_count": 2, "threads_per_core": 2, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "amd_zen4", "core_count": 4, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "l2_note": "4x dense Zen 4c (identical uarch, smaller area)"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16},
+      "gpu": {"uarch_id": "amd_rdna3", "marketing_name": "Radeon 740M (RDNA 3)", "compute_units": 4, "compute_unit_label": "CUs", "fp32_cores_total": 256},
+      "memory": {"type": "DDR5-5600 / LPDDR5X-7500", "bus_width_bits": 128},
+      "notes": "Hybrid 2x Zen 4 + 4x Zen 4c monolithic APU; XDNA NPU omitted.",
+      "source_ids": ["chips_and_cheese_amd_zen4", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-strix-point",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "mobile_apu",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "amd_zen5_mobile", "core_count": 4, "threads_per_core": 2, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "amd_zen5_mobile", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "l2_note": "8x dense Zen 5c (~25% smaller area)"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 24, "notes": "16 MB L3 (4x Zen 5) + 8 MB L3 (8x Zen 5c) = 24 MB."},
+      "gpu": {"uarch_id": "amd_rdna3_5", "marketing_name": "Radeon 890M (RDNA 3.5)", "compute_units": 16, "compute_unit_label": "CUs", "fp32_cores_total": 1024, "l2_cache_mb": 2},
+      "npu_ai": {"name": "AMD XDNA 2", "tops_peak": 50, "precision": "INT8"},
+      "memory": {"type": "DDR5 / LPDDR5X-8000", "bus_width_bits": 128},
+      "notes": "Strix Point uses 256-bit double-pumped AVX-512 (vs native 512-bit on Strix Halo & Granite Ridge).",
+      "source_ids": ["amd_hotchips2024_zen5", "chips_and_cheese_amd_zen5", "numberworld_amd_zen5_mobile_avx512", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-strix-halo-full-package",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "full_package",
+      "component_tile_chip_ids": ["amd-strix-halo-zen5-cpu-die", "amd-strix-halo-igpu-die"],
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen5", "core_count": 16, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "l2_note": "2x 8-core Zen 5 CCDs (full 512-bit AVX-512)"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 64, "mall_or_infinity_cache_mb": 32, "notes": "2x 32 MB L3 on CCDs + 32 MB coherent MALL cache on SoC die."},
+      "gpu": {"uarch_id": "amd_rdna3_5", "marketing_name": "Radeon 8060S (RDNA 3.5, 20 WGP)", "compute_units": 40, "compute_unit_label": "CUs", "fp32_cores_total": 2560, "l2_cache_mb": 2},
+      "npu_ai": {"name": "AMD XDNA 2", "tops_peak": 50, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-8000", "bus_width_bits": 256, "bandwidth_gb_s": 256.0},
+      "notes": "3-chiplet MCM linked via stateless parallel fan-out IFOP ('sea of wires').",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "amd_hotchips2024_zen5", "chips_and_cheese_amd_rdna_strix", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-strix-halo-zen5-cpu-die",
+      "lineage": "amd_zen_ccd",
+      "chip_role": "desktop_cpu_ccd",
+      "parent_package_chip_id": "amd-strix-halo-full-package",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen5", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 32},
+      "notes": "Compact Zen 5 CCD (67.08 mm2, 3.15 mm2 smaller than Granite Ridge CCD via parallel fan-out IFOP PHY) with native 512-bit AVX-512.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "amd_hotchips2024_zen5", "chips_and_cheese_amd_rdna_strix", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-strix-halo-igpu-die",
+      "lineage": "amd_mobile_apu",
+      "chip_role": "gpu_tile",
+      "parent_package_chip_id": "amd-strix-halo-full-package",
+      "cpu_clusters": [],
+      "cache_hierarchy": {"mall_or_infinity_cache_mb": 32},
+      "gpu": {"uarch_id": "amd_rdna3_5", "marketing_name": "Radeon 8060S iGPU Die (20 WGP, 768 KB VGPR/WGP)", "compute_units": 40, "compute_unit_label": "CUs", "fp32_cores_total": 2560, "l2_cache_mb": 2},
+      "npu_ai": {"name": "AMD XDNA 2", "tops_peak": 50, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-8000", "bus_width_bits": 256, "bandwidth_gb_s": 256.0},
+      "special_specs": {"interconnect": "Parallel fan-out IFOP w/ TSV to 1–2 Zen 5 CCDs", "io": "PCIe 4.0 x16, USB4 PHY, Dual Media Engine, Display Engine", "bus_audit_note": "256-bit LPDDR5X (corrects Kurnal note '4x 32-bit')"},
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "chips_and_cheese_amd_rdna_strix", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-xbox-series-x",
+      "lineage": "amd_console_soc",
+      "chip_role": "console_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen2", "core_count": 8, "threads_per_core": 2, "max_clock_ghz": 3.80, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8, "notes": "2x 4 MB CCX L3 = 8 MB CPU L3 + 5 MB GPU L2 (no Infinity Cache)."},
+      "gpu": {"uarch_id": "amd_rdna2", "marketing_name": "Custom RDNA 2 (12.15 TFLOPS)", "compute_units": 52, "full_die_compute_units": 56, "compute_unit_label": "CUs", "fp32_cores_total": 3328, "l2_cache_mb": 5, "max_clock_ghz": 1.825},
+      "memory": {"type": "GDDR6", "bus_width_bits": 320, "bandwidth_gb_s": 560.0, "notes": "16 GB split: 10 GB @ 560 GB/s + 6 GB @ 336 GB/s"},
+      "transistors_billion": 15.3,
+      "source_ids": ["microsoft_xbox_hotchips2020_specs", "seven_cpu_amd_zen2", "amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-xbox-series-s-",
+      "lineage": "amd_console_soc",
+      "chip_role": "console_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "amd_zen2", "core_count": 8, "threads_per_core": 2, "max_clock_ghz": 3.60, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 8},
+      "gpu": {"uarch_id": "amd_rdna2", "marketing_name": "Custom RDNA 2 Lockhart (4.0 TFLOPS)", "compute_units": 20, "compute_unit_label": "CUs", "fp32_cores_total": 1280, "l2_cache_mb": 2, "max_clock_ghz": 1.565},
+      "memory": {"type": "GDDR6", "bus_width_bits": 128, "bandwidth_gb_s": 224.0, "notes": "10 GB split: 8 GB @ 224 GB/s + 2 GB @ 56 GB/s"},
+      "source_ids": ["microsoft_xbox_hotchips2020_specs", "seven_cpu_amd_zen2", "amd_gpuopen_rdna_vega"]
+    },
+    {
+      "chip_id": "amd-gpu-navi10",
+      "lineage": "amd_rdna_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "amd_rdna1", "marketing_name": "Radeon RX 5700 XT (Navi 10)", "compute_units": 40, "compute_unit_label": "CUs", "fp32_cores_total": 2560, "l2_cache_mb": 4},
+      "memory": {"type": "GDDR6 (14 Gbps)", "bus_width_bits": 256, "bandwidth_gb_s": 448.0},
+      "transistors_billion": 10.3,
+      "source_ids": ["amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "amd-gpu-navi21",
+      "lineage": "amd_rdna_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "cache_hierarchy": {"mall_or_infinity_cache_mb": 128},
+      "gpu": {"uarch_id": "amd_rdna2", "marketing_name": "Radeon RX 6900/6950 XT (Navi 21)", "compute_units": 80, "compute_unit_label": "CUs", "fp32_cores_total": 5120, "l2_cache_mb": 4},
+      "memory": {"type": "GDDR6 (16–18 Gbps)", "bus_width_bits": 256, "bandwidth_gb_s": 576.0, "notes": "512 GB/s (6900 XT) / 576 GB/s (6950 XT) + 128 MB Infinity Cache"},
+      "transistors_billion": 26.8,
+      "source_ids": ["amd_gpuopen_rdna_vega", "techpowerup_gpu_cpu_database_amd_intel"]
+    }
+  ]
+}

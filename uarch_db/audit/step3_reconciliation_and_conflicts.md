@@ -1,0 +1,30 @@
+# Step 3 Audit: Multi-Source Claim Reconciliation & Conflict Log
+
+- **Generated at (UTC)**: `2026-12-26T10:39:19.427703+00:00`
+- **Reconciled CPU uArchs**: `60`
+- **Reconciled GPU uArchs**: `20`
+- **Reconciled Special uArchs**: `0`
+- **Enriched Chips Mapped**: `106` / `106` (100% coverage)
+- **Multi-Source Conflicts Detected & Preserved**: `11`
+
+## Precedence Policy
+1. Default: `tier1_official` > `tier2_microbenchmark_re` > `tier3_tech_reference` > `tier4_prerelease_leak`
+2. OoO buffer & latency metrics (`microbenchmark_preferred_metrics` in `metric_dictionary.json`): exact `tier1_official` (`confirmed`) still wins, while exact `tier2_microbenchmark_re` (`measured`) outranks approximate `tier1_official` lower bounds (`estimated`, e.g. marketing `>650 ROB` vs empirically measured `680 ROB`).
+3. Within same precedence tier: `confirmed` > `measured` > `estimated` > `rumored` (tie-break: alphabetical `source_id`).
+4. Every dissenting source claim is retained in `step3_reconciled_uarchs.json` and listed below.
+
+## Detected Source Conflicts & Variant Differences
+
+| Target Type | Target ID | Metric | Selected Value | Winning Source (Tier) | All Reported Values & Sources |
+|-------------|-----------|--------|----------------|-----------------------|-------------------------------|
+| `chip` | `apple-m2-apl1109` | `slc_cache_mb` | `8` | `notebookcheck_soc_database` (`tier3_tech_reference`) | `8` via `notebookcheck_soc_database` (tier3_tech_reference, Hardware-verified 8 MB SLC on base M2 (conflicts with 16 MB wiki table)); `16` via `wikipedia_apple_silicon` (tier3_tech_reference, Wikipedia summary lists 16 MB (Notebookcheck/hardware tests report 8 MB)) |
+| `chip` | `nvidia-ga100` | `package_hbm_config` | `5 active HBM2/2e stacks (5,120-bit, 1,555–2,039 GB/s; 6 full die sites; conflicts with Kurnal shot tag '4 active + 2 dummy')` | `nvidia_whitepaper_ampere_ga100` (`tier1_official`) | `5 active HBM2/2e stacks (5,120-bit, 1,555–2,039 GB/s; 6 full die sites; conflicts with Kurnal shot tag '4 active + 2 dummy')` via `nvidia_whitepaper_ampere_ga100` (tier1_official); `CoWoS-S package with 6 HBM2e sites (5 active in 80GB/40GB A100 or 4 active + 2 dummy on specific SKU shot)` via `kurnal_tsmc_dieshots_gallery` (tier2_microbenchmark_re) |
+| `chip` | `nvidia-thor` | `cpu_gpu_physical_config` | `14x Arm Neoverse V3AE @ 2.6 GHz (1 MB L2/core, 16 MB L3) + 20 enabled SMs (2,560 CUDA, 32 MiB GPU L2, 2,070 TFLOPS FP4 sparse); conflicts w/ Kurnal physical 11 TPC (22 SM) die count` | `nvidia_jetson_thor_sm110_docs` (`tier1_official`) | `14x Arm Neoverse V3AE @ 2.6 GHz (1 MB L2/core, 16 MB L3) + 20 enabled SMs (2,560 CUDA, 32 MiB GPU L2, 2,070 TFLOPS FP4 sparse); conflicts w/ Kurnal physical 11 TPC (22 SM) die count` via `nvidia_jetson_thor_sm110_docs` (tier1_official); `14-core Arm Neoverse V3AE + Blackwell GPU 3 GPC (4+4+3 = 11 TPC, 97.1 mm2 total; SM 2.959 mm2 with enlarged SMSP 2.01 mm2 and L1 0.72 mm2)` via `kurnal_report_nvidia_gpu_sm` (tier2_microbenchmark_re) |
+| `cpu_uarch` | `amd_zen5` | `ldq_entries` | `64` | `servethehome_zen5_ldq_stq` (`tier2_microbenchmark_re`) | `64` via `servethehome_zen5_ldq_stq` (tier2_microbenchmark_re, Documented 64-entry LDQ (cf. 124 outstanding L1 misses in C&C)); `124` via `chips_and_cheese_amd_zen5` (tier2_microbenchmark_re, Up to 124 outstanding L1 misses tracked (cf. ServeTheHome 64-entry documented LDQ)) |
+| `cpu_uarch` | `apple_firestorm_p` | `fp_vec_pipes` | `4` | `apple_silicon_cpu_optimization_guide` (`tier1_official`) | `4` via `apple_silicon_cpu_optimization_guide` (tier1_official); `6` via `dougallj_apple_m1_applecpu` (tier2_microbenchmark_re, 6 numbered FP/SIMD unit slots (Units 11–16; 4 primary FMA pipes + 2 specialized fdiv/sqrt/sha)) |
+| `cpu_uarch` | `apple_firestorm_p` | `rob_entries` | `630` | `anandtech_apple_a12_a16` (`tier2_microbenchmark_re`) | `630` via `anandtech_apple_a12_a16` (tier2_microbenchmark_re, AnandTech/Veedrac rename window ~630 (cf. DougallJ 623 PRRT / 330 coalesced groups)); `623` via `dougallj_apple_m1_applecpu` (tier2_microbenchmark_re, ~623 rename retire queue (PRRT); ~330 coalesced retire groups (<=7 uops/grp -> >1000 inst / >2200 NOPs)) |
+| `cpu_uarch` | `arm_cortex_a76` | `ldq_entries` | `64` | `chips_and_cheese_arm_cores_deep_dives` (`tier2_microbenchmark_re`) | `64` via `chips_and_cheese_arm_cores_deep_dives` (tier2_microbenchmark_re); `32` via `nsf_academic_arm_a76_model` (tier3_tech_reference, NSF academic model (conflicts w/ Chips and Cheese 64 LDQ)) |
+| `cpu_uarch` | `arm_cortex_a76` | `stq_entries` | `36` | `chips_and_cheese_arm_cores_deep_dives` (`tier2_microbenchmark_re`) | `36` via `chips_and_cheese_arm_cores_deep_dives` (tier2_microbenchmark_re); `32` via `nsf_academic_arm_a76_model` (tier3_tech_reference, NSF academic model (conflicts w/ Chips and Cheese 36 STQ)) |
+| `cpu_uarch` | `arm_cortex_x925` | `rob_entries` | `768` | `arm_trm_cortex_a710_a725_x1_x925` (`tier1_official`) | `768` via `arm_trm_cortex_a710_a725_x1_x925` (tier1_official, 2x X4 (~756–768 ROB window per Arm TCS24; ~525 practical active est.)); `525` via `nanoreview_arm_x925_active_window` (tier3_tech_reference, Practical active in-flight window estimate (conflicts w/ Arm TCS24 2x X4 = ~768 ROB)) |
+| `cpu_uarch` | `qualcomm_oryon_gen1` | `rob_entries` | `680` | `chips_and_cheese_qualcomm_oryon` (`tier2_microbenchmark_re`) | `680` via `chips_and_cheese_qualcomm_oryon` (tier2_microbenchmark_re, Empirically measured 680 non-coalesced ROB entries (Hot Chips quotes >650)); `650` via `qualcomm_hotchips2024_oryon` (tier1_official, Official slide states lower bound '>650 entries' (exact 680 measured by C&C)) |
+| `gpu_uarch` | `intel_xe2_lpg` | `l1_shared_kb_per_cu` | `192` | `intel_official_xe_hpg_xe2` (`tier1_official`) | `192` via `intel_official_xe_hpg_xe2` (tier1_official, 192 KB Lunar Lake official spec (256 KB physical block measured by C&C)); `256` via `chips_and_cheese_intel_xe2` (tier2_microbenchmark_re, 256 KB physical L1/SLM block measured on Xe2/Battlemage by C&C (cf. 192 KB Lunar Lake spec)) |

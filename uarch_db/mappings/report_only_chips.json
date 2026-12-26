@@ -1,0 +1,86 @@
+{
+  "vendor_group": "Report_Only_Additional_Chips",
+  "chips": [
+    {
+      "chip_id": "apple-c1-modem-apl1114",
+      "lineage": "apple_connectivity",
+      "chip_role": "modem",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC 4nm (N4 / N5 Family, 16 metal layers, 39.80 mm2)", "3gpp_release": "Release 15 (+ select Rel 16 elements)", "spectrum": "Sub-6 GHz 5G only (NO mmWave), <=160 MHz BW, 4x4 MIMO, 3x–4x DL CA", "peak_dl_est": "~4 Gbps est. (official undisclosed)", "sram_measured": "64 KiB SRAM macro @ 27.47 Mbit/mm2 (0.02403 um2 bitcell)"},
+      "notes": "From local AppleC1+N1.pdf report (not in 98 dieshot gallery).",
+      "source_ids": ["kurnal_report_apple_c1_n1", "techinsights_apple_c1_n1_a20_sxr2230p", "apple_newsroom_a19_a20_c1_n1"]
+    },
+    {
+      "chip_id": "apple-c1-rf-apl1088",
+      "lineage": "apple_connectivity",
+      "chip_role": "wireless_rf",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC N7 Family (40.74 mm2, tapeout 2022/2023)", "role": "Sub-6 GHz 5G/4G RF Transceiver paired with C1 Baseband APL1114", "sram_measured": "64 KiB SRAM macros @ 19.6–23.8 Mbit/mm2 (0.027465 um2 bitcell)"},
+      "source_ids": ["kurnal_report_apple_c1_n1", "techinsights_apple_c1_n1_a20_sxr2230p"]
+    },
+    {
+      "chip_id": "apple-n1-338s01212",
+      "lineage": "apple_connectivity",
+      "chip_role": "wireless_rf",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC N7 HP (27.80 mm2, tapeout 2024)", "standards": "Wi-Fi 7 (802.11be, 2x2 MIMO), Bluetooth 6.0, Thread", "role": "Apple custom wireless combo SoC replacing Broadcom", "sram_measured": "64 KiB SRAM macro @ 20.215 Mbit/mm2 (0.029327 um2 bitcell)"},
+      "source_ids": ["kurnal_report_apple_c1_n1", "apple_newsroom_a19_a20_c1_n1", "techinsights_apple_c1_n1_a20_sxr2230p"]
+    },
+    {
+      "chip_id": "apple-n1-pmic-d3217b",
+      "lineage": "apple_connectivity",
+      "chip_role": "pmic",
+      "cpu_clusters": [],
+      "special_specs": {"vendor": "Renesas D3217B", "die_area": "6.73 mm2 (2.02 x 3.33 mm)", "role": "Companion Power Management IC for Apple N1"},
+      "source_ids": ["kurnal_report_apple_c1_n1"]
+    },
+    {
+      "chip_id": "nvidia-gp102",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_pascal_gp102", "marketing_name": "GeForce GTX 1080 Ti (GP102)", "compute_units": 28, "full_die_compute_units": 30, "compute_unit_label": "SMs", "fp32_cores_total": 3584, "l2_cache_mb": 2.75, "max_clock_ghz": 1.582},
+      "memory": {"type": "GDDR5X (11 Gbps)", "bus_width_bits": 352, "bandwidth_gb_s": 484.0, "notes": "352-bit enabled (384-bit full die); 2,816 KB L2 enabled (3,072 KB full)"},
+      "transistors_billion": 11.8,
+      "notes": "From local NVIDIAGPUSM.pdf report (TSMC 16FF, 481.28 mm2 Kurnal / 471 mm2 official).",
+      "source_ids": ["nvidia_whitepaper_pascal_gp102", "techpowerup_gpu_database_nvidia", "kurnal_report_nvidia_gpu_sm"]
+    },
+    {
+      "chip_id": "nvidia-tu102",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_turing_tu102", "marketing_name": "GeForce RTX 2080 Ti (TU102)", "compute_units": 68, "full_die_compute_units": 72, "compute_unit_label": "SMs", "fp32_cores_total": 4352, "l2_cache_mb": 5.5, "max_clock_ghz": 1.635},
+      "memory": {"type": "GDDR6 (14 Gbps)", "bus_width_bits": 352, "bandwidth_gb_s": 616.0, "notes": "5,632 KB L2 enabled (6,144 KB full)"},
+      "transistors_billion": 18.6,
+      "notes": "From local NVIDIAGPUSM.pdf report (TSMC 12FFN, 764.34 mm2 Kurnal / 754 mm2 official).",
+      "source_ids": ["nvidia_whitepaper_turing_tu102", "techpowerup_gpu_database_nvidia", "kurnal_report_nvidia_gpu_sm"]
+    },
+    {
+      "chip_id": "nvidia-ga102",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_ampere_ga102", "marketing_name": "GeForce RTX 3090 (GA102)", "compute_units": 82, "full_die_compute_units": 84, "compute_unit_label": "SMs", "fp32_cores_total": 10496, "l2_cache_mb": 6, "max_clock_ghz": 1.695},
+      "memory": {"type": "GDDR6X PAM4 (19.5 Gbps)", "bus_width_bits": 384, "bandwidth_gb_s": 936.2},
+      "transistors_billion": 28.3,
+      "notes": "From local NVIDIAGPUSM.pdf report (Samsung 8N, 642.27 mm2 Kurnal / 628 mm2 official; SM 2.594 mm2).",
+      "source_ids": ["nvidia_whitepaper_ampere_ga102", "techpowerup_gpu_database_nvidia", "kurnal_report_nvidia_gpu_sm"]
+    },
+    {
+      "chip_id": "nvidia-orin-x",
+      "lineage": "nvidia_datacenter_ai",
+      "chip_role": "automotive_ai_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "arm_cortex_a78", "core_count": 12, "max_clock_ghz": 2.20, "l2_cache_kb_per_core": 256, "l2_note": "12x Cortex-A78AE (3 clusters x 4 cores)"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 6, "notes": "3 clusters x 2 MB L3 = 6 MB CPU L3 + 4 MB GPU L2."},
+      "gpu": {"uarch_id": "nvidia_ampere_orin_ga10b", "marketing_name": "NVIDIA Ampere GA10B (Orin, CC 8.7)", "compute_units": 16, "full_die_compute_units": 16, "compute_unit_label": "SMs", "fp32_cores_total": 2048, "l2_cache_mb": 4, "max_clock_ghz": 1.30},
+      "npu_ai": {"name": "2x NVDLA v2.0 + PVA v2.0 + Ampere Tensor Cores", "tops_peak": 275, "precision": "INT8 sparse"},
+      "memory": {"type": "LPDDR5 (up to 64 GB)", "bus_width_bits": 256, "bandwidth_gb_s": 204.8},
+      "transistors_billion": 17.0,
+      "notes": "From local NVIDIAGPUSM.pdf report (Samsung 8N, 447.75 mm2; SM 3.450 mm2).",
+      "source_ids": ["nvidia_jetson_orin_datasheet", "kurnal_report_nvidia_gpu_sm", "arm_trm_cortex_a72_a78ae"]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "source_id": "kurnal_report_dimensity_9500",
+  "title": "MediaTek Dimensity 9500 On-Chip Analysis (V1, 55 pages)",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/reports/mediatek-dimensity-9500-/",
+  "local_path": "reports/D9500-V1.pdf",
+  "published_date": "2026-02-23",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical teardown and IP/core area + cache breakdown of MediaTek Dimensity 9500 (MT6993, TSMC N3P) with direct comparison to Dimensity 9400 (MT6991).",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9500-mt6993",
+      "metric": "cpu_cluster_config",
+      "value": "1x C1-Ultra @ 4.21 GHz (2 MiB L2, 3.259 mm2) + 3x C1-Premium @ 3.50 GHz (1 MiB L2, 1.91 mm2) + 4x C1-Pro @ 2.70 GHz (512 KiB L2, 1.131 mm2); 4x suspected SME blocks (2.91 mm2, 640 KiB cache)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf slides p.20-39 (via kurnal_free_reports_breakdown.json)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9500-mt6993",
+      "metric": "l3_slc_cache",
+      "value": "16 MiB L3 + 10 MiB SLC",
+      "unit": "MiB",
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf CPU cluster breakdown slides p.20-39"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9500-mt6993",
+      "metric": "gpu_config",
+      "value": "Mali G1-Ultra MP12 (12 cores @ 1.7 GHz, 2 MiB GPU L2, 1.55 mm2/core, 24.232 mm2 total)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf slides p.41-46"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9500-mt6993",
+      "metric": "npu_config",
+      "value": "NPU 990 (12.595 mm2, 4 MiB NPU L2, 4x MDLA with 6 vector CUs + 2x MVPU)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf slides p.49-55"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9500-mt6993",
+      "metric": "transistors_b",
+      "value": 30.0,
+      "unit": "billion",
+      "qualifier": "Claimed 30.0B (std-cell estimate 27.3B)",
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf slides p.15-18 (claimed 30.0B vs D9400 29.1B vs D9300 22.7B)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9400-mt6991",
+      "metric": "cpu_comparison_specs",
+      "value": "1x Cortex-X925 (2 MiB L2, 3.335 mm2) + 3x Cortex-X4 (1 MiB L2, 1.687 mm2) + 4x Cortex-A720 (512 KiB L2, 0.976 mm2); 29.1B transistors",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "D9500-V1.pdf comparison slides vs Dimensity 9400"
+    }
+  ]
+}

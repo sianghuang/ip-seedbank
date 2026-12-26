@@ -1,0 +1,15 @@
+{
+  "source_id": "ampere_altra_datasheet",
+  "title": "Ampere Altra Rev A1 64-Bit Multi-Core Processor Datasheet & Product Brief",
+  "publisher": "Ampere Computing",
+  "authors": ["Ampere Computing"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl0ob_Tp3ebTLLm09ensRIP7w_vhO5KZ3ACUBPip9YkVYoKKkMq1aIoC3PmcuEKpJeu398JEr-PcwCN0y26VoFyxucyGM7-r9IsexiqEdMGFbV-mCyEBPCWJGIIV8r0kTtx5Qr24xJqX5A9uK89n0NlUN7weZ_CsTyZbQflQ==",
+  "published_date": "2020",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official Ampere Altra 80C server SoC datasheet: 80x Arm Neoverse N1, 1 MB private L2/core (80 MB), 32 MB distributed SLC, Arm CMN-600 mesh, 8-ch DDR4-3200 ECC, 128 lanes PCIe Gen4.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "ampere-altra-80c", "metric": "server_soc_specs", "value": "TSMC N7, 574.0 mm2; 80x single-threaded Arm Neoverse N1 up to 3.0–3.3 GHz (210–250W TDP); 64KB L1I + 64KB L1D + 1 MB private L2/core (80 MB) + 32 MB SLC; Arm CMN-600 coherent mesh; 8-ch DDR4-3200 ECC (512-bit data); 128 lanes PCIe Gen4", "unit": null, "confidence": "confirmed", "evidence": "Ampere Altra Rev A1 datasheet"}
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "vendor_group": "Apple",
+  "chips": [
+    {
+      "chip_id": "apple-a12-apl1w81",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_vortex_p", "core_count": 2, "max_clock_ghz": 2.49, "l2_cache_kb_shared_cluster": 8192},
+        {"cluster_role": "e_core", "uarch_id": "apple_tempest_e", "core_count": 4, "max_clock_ghz": 1.59, "l2_cache_kb_shared_cluster": 2048}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G11P", "compute_units": 4, "compute_unit_label": "GPU Cores"},
+      "npu_ai": {"name": "Apple Neural Engine (8-core)", "tops_peak": 5, "precision": "FP16/INT8"},
+      "memory": {"type": "LPDDR4X", "bus_width_bits": 64},
+      "transistors_billion": 6.9,
+      "source_ids": ["anandtech_apple_a12_a16", "wikipedia_apple_silicon", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "apple-a13-apl1w85",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_lightning_p", "core_count": 2, "max_clock_ghz": 2.65, "l2_cache_kb_shared_cluster": 8192},
+        {"cluster_role": "e_core", "uarch_id": "apple_thunder_e", "core_count": 4, "max_clock_ghz": 1.73, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 16},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G12P", "compute_units": 4, "compute_unit_label": "GPU Cores"},
+      "npu_ai": {"name": "Apple Neural Engine (8-core) + AMX", "tops_peak": 6, "precision": "FP16"},
+      "memory": {"type": "LPDDR4X", "bus_width_bits": 64},
+      "transistors_billion": 8.5,
+      "source_ids": ["anandtech_apple_a12_a16", "wikipedia_apple_silicon", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "apple-a14-apl1w01",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_firestorm_p", "core_count": 2, "max_clock_ghz": 3.0, "l2_cache_kb_shared_cluster": 8192},
+        {"cluster_role": "e_core", "uarch_id": "apple_icestorm_e", "core_count": 4, "max_clock_ghz": 1.82, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 16},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G13P", "compute_units": 4, "compute_unit_label": "GPU Cores", "fp32_cores_total": 512},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 11, "precision": "FP16"},
+      "memory": {"type": "LPDDR4X", "bus_width_bits": 64},
+      "transistors_billion": 11.8,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "dougallj_apple_m1_applecpu", "anandtech_apple_a12_a16", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a15-apl1w07",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_avalanche_p", "core_count": 2, "max_clock_ghz": 3.24, "l2_cache_kb_shared_cluster": 12288},
+        {"cluster_role": "e_core", "uarch_id": "apple_blizzard_e", "core_count": 4, "max_clock_ghz": 2.01, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 32},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G14P", "compute_units": 5, "compute_unit_label": "GPU Cores", "fp32_cores_total": 640},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 15.8, "precision": "FP16"},
+      "memory": {"type": "LPDDR4X", "bus_width_bits": 64},
+      "transistors_billion": 15.0,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a16-apl1w10",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_everest_p", "core_count": 2, "max_clock_ghz": 3.46, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_sawtooth_e", "core_count": 4, "max_clock_ghz": 2.02, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 24},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G15P", "compute_units": 5, "compute_unit_label": "GPU Cores", "fp32_cores_total": 640, "max_clock_ghz": 1.398},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 17, "precision": "FP16"},
+      "memory": {"type": "LPDDR5", "bus_width_bits": 64, "bandwidth_gb_s": 51.2},
+      "transistors_billion": 16.0,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "anandtech_apple_a12_a16", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a17pro-apl1v02",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m3_a17_p", "core_count": 2, "max_clock_ghz": 3.78, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_m3_a17_e", "core_count": 4, "max_clock_ghz": 2.11, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 24},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G16P (HW RT, Mesh, Dyn Caching)", "compute_units": 6, "compute_unit_label": "GPU Cores", "fp32_cores_total": 768},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 35, "precision": "INT8/FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 64, "bandwidth_gb_s": 51.2},
+      "transistors_billion": 19.0,
+      "notes": "Internal codename Coll (T8130), TSMC N3B.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "geekerwan_apple_m3_m4_microbenchmarks", "phoronix_apple_m4_armv9_sme", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a18-apl1v08",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m4_a18_p", "core_count": 2, "max_clock_ghz": 4.04, "l2_cache_kb_shared_cluster": 8192},
+        {"cluster_role": "e_core", "uarch_id": "apple_m4_a18_e", "core_count": 4, "max_clock_ghz": 2.42, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 12},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G17P (5-core)", "compute_units": 5, "compute_unit_label": "GPU Cores", "fp32_cores_total": 640},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 35, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-7500", "bus_width_bits": 64, "bandwidth_gb_s": 60.0},
+      "notes": "Internal codename Tupai (T8140a), TSMC N3E.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "geekerwan_apple_m3_m4_microbenchmarks", "phoronix_apple_m4_armv9_sme", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a18-proapl1v07",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m4_a18_p", "core_count": 2, "max_clock_ghz": 4.04, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_m4_a18_e", "core_count": 4, "max_clock_ghz": 2.42, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 24},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G17P (6-core)", "compute_units": 6, "compute_unit_label": "GPU Cores", "fp32_cores_total": 768, "max_clock_ghz": 1.47},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 35, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-7500", "bus_width_bits": 64, "bandwidth_gb_s": 60.0},
+      "notes": "Internal codename Tahiti (T8140), TSMC N3E. P-core measured 3.335 mm2 excl L2 in Kurnal A19 Pro report.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "geekerwan_apple_m3_m4_microbenchmarks", "phoronix_apple_m4_armv9_sme", "wikipedia_apple_silicon", "kurnal_report_apple_a19_pro"]
+    },
+    {
+      "chip_id": "apple-a19-proapl1v12",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_a19_p", "core_count": 2, "max_clock_ghz": 4.26, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_a19_e", "core_count": 4, "max_clock_ghz": 2.60, "l2_cache_kb_shared_cluster": 6144}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 32, "notes": "Kurnal report p.50 confirms 32 MiB SLC + 16 MiB P-L2 + 6 MiB E-L2 = 54 MiB SRAM IP #1; ISP also houses 2x LP-E cores w/ 512 KiB shared L2."},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple A19 Pro GPU (+2 Neural Accel/core)", "compute_units": 6, "compute_unit_label": "GPU Cores", "fp32_cores_total": 768, "max_clock_ghz": 1.62},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "sram_mb": 2.31, "notes": "2,112 KiB shared + 16x16 KiB L1 per Kurnal report p.66"},
+      "memory": {"type": "LPDDR5X-9600", "bus_width_bits": 64, "bandwidth_gb_s": 76.8, "notes": "4x 16-bit LPDDR5X PHY (12 GB PoP)"},
+      "transistors_billion": 18.88,
+      "notes": "TSMC N3P (2025). Exact P/E internal decode width & ROB not independently microbenchmarked yet (rejected low-quality blog rumors).",
+      "source_ids": ["kurnal_report_apple_a19_pro", "apple_newsroom_a19_a20_c1_n1", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-a20-pro",
+      "lineage": "apple_a_series",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_a20_p", "core_count": 2, "max_clock_ghz": 4.93, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_a20_e", "core_count": 4, "max_clock_ghz": null, "l2_cache_kb_shared_cluster": 8192}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 36, "notes": "36 MB SLC (9.89 mm2 block in Kurnal die_analysis)"},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple A20 Pro 7-core GPU (+FP8 Neural Accel/core)", "compute_units": 7, "compute_unit_label": "GPU Cores"},
+      "npu_ai": {"name": "Apple Dual 16-core (32-core) Neural Engine"},
+      "memory": {"type": "LPDDR5X (WMCM side-by-side)", "bus_width_bits": 96, "bandwidth_gb_s": 115.0, "notes": "12 GB 96-bit (+50% BW vs A19 Pro)"},
+      "notes": "TSMC N2 GAA (launched 2026-09-13). P-core 2.497 mm2 excl L2, E-core 0.789 mm2 excl L2 per Kurnal. Internal decode/ROB undisclosed as of Dec 2026.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "apple_newsroom_a19_a20_c1_n1", "techinsights_apple_c1_n1_a20_sxr2230p", "wikipedia_apple_silicon"]
+    },
+    {
+      "chip_id": "apple-m1-apl1102",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_firestorm_p", "core_count": 4, "max_clock_ghz": 3.2, "l2_cache_kb_shared_cluster": 12288},
+        {"cluster_role": "e_core", "uarch_id": "apple_icestorm_e", "core_count": 4, "max_clock_ghz": 2.06, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G13G (8-core)", "compute_units": 8, "compute_unit_label": "GPU Cores", "fp32_cores_total": 1024},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 11, "precision": "FP16"},
+      "memory": {"type": "LPDDR4X-4266", "bus_width_bits": 128, "bandwidth_gb_s": 68.25},
+      "transistors_billion": 16.0,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "dougallj_apple_m1_applecpu", "jiaje_apple_m1_m4_microbenchmarks", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m1proapl1103",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_firestorm_p", "core_count": 8, "max_clock_ghz": 3.23, "l2_cache_kb_shared_cluster": 24576, "l2_note": "2 clusters x 12 MiB shared"},
+        {"cluster_role": "e_core", "uarch_id": "apple_icestorm_e", "core_count": 2, "max_clock_ghz": 2.06, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 24},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G13S (16-core)", "compute_units": 16, "compute_unit_label": "GPU Cores", "fp32_cores_total": 2048},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 11, "precision": "FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 256, "bandwidth_gb_s": 204.8},
+      "transistors_billion": 33.7,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "dougallj_apple_m1_applecpu", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m2-apl1109",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_avalanche_p", "core_count": 4, "max_clock_ghz": 3.49, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_blizzard_e", "core_count": 4, "max_clock_ghz": 2.42, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8, "notes": "Hardware tests report 8 MB SLC (one wiki summary lists 16 MB; conflict logged)."},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G14G (10-core)", "compute_units": 10, "compute_unit_label": "GPU Cores", "fp32_cores_total": 1280},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 15.8, "precision": "FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 128, "bandwidth_gb_s": 102.4},
+      "transistors_billion": 20.0,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m2pro-apl1113",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_avalanche_p", "core_count": 8, "max_clock_ghz": 3.68, "l2_cache_kb_shared_cluster": 32768, "l2_note": "2 clusters x 16 MiB shared"},
+        {"cluster_role": "e_core", "uarch_id": "apple_blizzard_e", "core_count": 4, "max_clock_ghz": 2.42, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 24},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G14S (19-core)", "compute_units": 19, "compute_unit_label": "GPU Cores", "fp32_cores_total": 2432},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 15.8, "precision": "FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 256, "bandwidth_gb_s": 204.8},
+      "transistors_billion": 40.0,
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m3-apl1201",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m3_a17_p", "core_count": 4, "max_clock_ghz": 4.05, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_m3_a17_e", "core_count": 4, "max_clock_ghz": 2.75, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G16G (10-core, Dyn Cache + HW RT)", "compute_units": 10, "compute_unit_label": "GPU Cores", "fp32_cores_total": 1280},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 18, "precision": "FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 128, "bandwidth_gb_s": 102.4},
+      "transistors_billion": 25.0,
+      "notes": "Internal codename Ibiza (T8122), TSMC N3B.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "geekerwan_apple_m3_m4_microbenchmarks", "phoronix_apple_m4_armv9_sme", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m3pro-apl1203",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m3_a17_p", "core_count": 6, "max_clock_ghz": 4.05, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_m3_a17_e", "core_count": 6, "max_clock_ghz": 2.75, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 12, "notes": "Scaled down with 192-bit memory bus (vs 24 MB on 256-bit M1/M2 Pro)."},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G16S (18-core)", "compute_units": 18, "compute_unit_label": "GPU Cores", "fp32_cores_total": 2304},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 18, "precision": "FP16"},
+      "memory": {"type": "LPDDR5-6400", "bus_width_bits": 192, "bandwidth_gb_s": 153.6},
+      "transistors_billion": 37.0,
+      "notes": "Internal codename Lobos (T6030), TSMC N3B.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    },
+    {
+      "chip_id": "apple-m4-apl1206",
+      "lineage": "apple_m_series",
+      "chip_role": "client_soc",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "apple_m4_a18_p", "core_count": 4, "max_clock_ghz": 4.41, "l2_cache_kb_shared_cluster": 16384},
+        {"cluster_role": "e_core", "uarch_id": "apple_m4_a18_e", "core_count": 6, "max_clock_ghz": 2.85, "l2_cache_kb_shared_cluster": 4096}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8},
+      "gpu": {"uarch_id": "apple_gpu_g13_g19", "marketing_name": "Apple G17G (10-core)", "compute_units": 10, "compute_unit_label": "GPU Cores", "fp32_cores_total": 1280},
+      "npu_ai": {"name": "Apple Neural Engine (16-core)", "tops_peak": 38, "precision": "INT8"},
+      "memory": {"type": "LPDDR5X-7500", "bus_width_bits": 128, "bandwidth_gb_s": 120.0},
+      "transistors_billion": 28.0,
+      "notes": "Internal codename Donan (T8132), TSMC N3E; 10-wide ARMv9.2-A + SME/SME2.",
+      "source_ids": ["apple_silicon_cpu_optimization_guide", "jiaje_apple_m1_m4_microbenchmarks", "geekerwan_apple_m3_m4_microbenchmarks", "phoronix_apple_m4_armv9_sme", "wikipedia_apple_silicon", "notebookcheck_soc_database"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source_id": "servethehome_zen5_ldq_stq",
+  "title": "ServeTheHome: AMD Zen 5 Load Queue (64) & Store Queue (104) Analysis",
+  "publisher": "ServeTheHome",
+  "authors": ["ServeTheHome"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdMJYIxt2-EJLtbjtMghiM-I9_1bSGperYK6oGeeWVHbpBm6110N3m5m-TLj6jH_wOb2IihJ2-47bfL6HaBRf0epCSRH02ywDuTryd2wHZcveZQarz6NX65_uLO_fBK-k1fcHKlNqonj--ATVZQxrsItPNAFXgePuDSDvRS1ADHQ6gVzyk5fuielSsa-8-g276CTy9G_LeIKyf",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "press_analysis",
+  "notes": "Reports documented Zen 5 Load Queue = 64 entries and Store Queue = 104 entries.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "ldq_entries", "value": 64, "unit": "entries", "qualifier": "Documented 64-entry LDQ (cf. 124 outstanding L1 misses in C&C)", "confidence": "confirmed", "evidence": "ServeTheHome Zen 5 vs Zen 6 comparison: Zen 5 LDQ = 64 entries"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "stq_entries", "value": 104, "unit": "entries", "confidence": "confirmed", "evidence": "Zen 5 STQ = 104 entries"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "ldq_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "Same Zen 5 LDQ"}
+  ]
+}

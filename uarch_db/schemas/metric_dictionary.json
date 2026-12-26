@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "description": "Canonical microarchitecture metric dictionary with units, definitions, and reconciliation precedence overrides.",
+  "reconciliation_policy": {
+    "default_tier_order": [
+      "tier1_official",
+      "tier2_microbenchmark_re",
+      "tier3_tech_reference",
+      "tier4_prerelease_leak"
+    ],
+    "microbenchmark_preferred_metrics": [
+      "rob_entries",
+      "prf_int_entries",
+      "prf_fp_vec_entries",
+      "ldq_entries",
+      "stq_entries",
+      "scheduler_int_entries",
+      "scheduler_fp_entries",
+      "l1d_latency_cycles",
+      "l2_latency_cycles"
+    ],
+    "microbenchmark_policy_note": "When vendors omit exact internal OoO buffer sizes (or report only approximate marketing numbers), Tier 1 official disclosures still take top priority when exact; when Tier 1 is absent, Tier 2 microbenchmark measurements take precedence over Tier 3 reference sites. Conflicts across tiers or within the same tier are ALWAYS preserved in the audit log."
+  },
+  "cpu_uarch_metrics": {
+    "isa": { "unit": null, "type": "string", "desc": "Instruction Set Architecture and notable extensions (e.g. ARMv9.2-A + SME, x86-64 AVX-512)." },
+    "execution_model": { "unit": null, "type": "string", "desc": "Out-of-Order (OoO) or In-Order." },
+    "fetch_width": { "unit": "bytes/cycle or inst/cycle", "type": "number_or_string", "desc": "Instruction fetch bandwidth per cycle." },
+    "decode_width": { "unit": "inst/cycle", "type": "number", "desc": "Peak instructions decoded per cycle (canonical primary decode width)." },
+    "decode_topology": { "unit": null, "type": "string", "desc": "Decoder structure (e.g., '2x4-wide dual-cluster', '3x3-wide clustered', '10-wide unified')." },
+    "uop_cache_entries": { "unit": "entries", "type": "number_or_string", "desc": "Decoded uop/MOP cache capacity (0 or 'None' if absent)." },
+    "rename_dispatch_width": { "unit": "uops/cycle", "type": "number", "desc": "Peak micro-ops renamed/dispatched/allocated into OoO backend per cycle." },
+    "rob_entries": { "unit": "entries", "type": "number", "desc": "Reorder Buffer (ROB) capacity (in entries / ops; counting conventions noted in qualifier)." },
+    "retire_width": { "unit": "uops/cycle", "type": "number", "desc": "Peak instructions/uops retired/committed per cycle." },
+    "scheduler_int_entries": { "unit": "entries", "type": "number_or_string", "desc": "Integer issue queue / reservation station entries." },
+    "scheduler_fp_entries": { "unit": "entries", "type": "number_or_string", "desc": "FP / Vector / SIMD issue queue entries." },
+    "prf_int_entries": { "unit": "entries", "type": "number", "desc": "Integer Physical Register File entries." },
+    "prf_fp_vec_entries": { "unit": "entries", "type": "number", "desc": "FP / Vector Physical Register File entries." },
+    "ldq_entries": { "unit": "entries", "type": "number", "desc": "Load Queue capacity." },
+    "stq_entries": { "unit": "entries", "type": "number", "desc": "Store Queue capacity." },
+    "int_alu_ports": { "unit": "ports", "type": "number", "desc": "Number of integer ALU execution pipelines/ports." },
+    "fp_vec_pipes": { "unit": "pipes", "type": "number", "desc": "Number of FP/SIMD/Vector execution pipelines." },
+    "simd_width_bits": { "unit": "bits", "type": "number", "desc": "Native vector/SIMD execution datapath width in bits (e.g., 128, 256, 512)." },
+    "load_store_ports": { "unit": "ports", "type": "string", "desc": "Load/Store AGU topology (e.g., '3 Load + 2 Store' or '3 AGU')." },
+    "l1i_cache_kb": { "unit": "KB", "type": "number", "desc": "L1 Instruction Cache size per core (KiB)." },
+    "l1i_ways": { "unit": "ways", "type": "number", "desc": "L1I set associativity." },
+    "l1d_cache_kb": { "unit": "KB", "type": "number", "desc": "L1 Data Cache size per core (KiB)." },
+    "l1d_ways": { "unit": "ways", "type": "number", "desc": "L1D set associativity." },
+    "l1d_latency_cycles": { "unit": "cycles", "type": "number", "desc": "L1D load-to-use latency in clock cycles." },
+    "l2_cache_typical_kb": { "unit": "KB", "type": "number_or_string", "desc": "Typical private/cluster L2 cache size (KiB); exact chip-level L2 is in chip mapping." },
+    "l2_sharing": { "unit": null, "type": "string", "desc": "'private' per core or 'shared_cluster' across cluster." },
+    "l1d_tlb_entries": { "unit": "entries", "type": "number", "desc": "L1 Data TLB entries." },
+    "l2_tlb_entries": { "unit": "entries", "type": "number", "desc": "L2 unified TLB entries." },
+    "pipeline_depth": { "unit": "stages", "type": "number_or_string", "desc": "Minimum integer pipeline stages / branch mispredict penalty." }
+  },
+  "gpu_uarch_metrics": {
+    "gpu_arch_name": { "unit": null, "type": "string", "desc": "GPU microarchitecture generation name." },
+    "compute_unit_type": { "unit": null, "type": "string", "desc": "SM (NVIDIA), CU/WGP (AMD), Xe-Core (Intel), Shader Core (Arm/Apple/Adreno)." },
+    "simd_width_per_cu": { "unit": "FP32 ALUs/unit", "type": "number", "desc": "FP32 ALUs (CUDA cores / Stream Processors / FP32 lanes) per SM/CU/Xe-Core." },
+    "warp_wave_size": { "unit": "threads", "type": "number_or_string", "desc": "Native Warp / Wavefront / Subgroup size." },
+    "schedulers_per_cu": { "unit": "schedulers", "type": "number", "desc": "Warp/Wavefront issue schedulers per SM/CU/Xe-Core." },
+    "register_file_kb_per_cu": { "unit": "KB", "type": "number", "desc": "Vector/General Register File size per SM/CU/Xe-Core." },
+    "l1_shared_kb_per_cu": { "unit": "KB", "type": "number", "desc": "L1 Data Cache + Shared Memory / LDS per SM/CU/Xe-Core." },
+    "tensor_matrix_units_per_cu": { "unit": "units", "type": "number_or_string", "desc": "Tensor Cores / WMMA / XMX / Neural Accelerators per SM/CU." },
+    "rt_units_per_cu": { "unit": "units", "type": "number", "desc": "Ray Tracing accelerator units per SM/CU/Xe-Core." },
+    "max_threads_per_cu": { "unit": "threads", "type": "number", "desc": "Maximum resident threads per SM/CU." }
+  }
+}

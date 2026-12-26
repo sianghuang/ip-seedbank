@@ -1,0 +1,19 @@
+{
+  "source_id": "notebookcheck_soc_database",
+  "title": "Notebookcheck Mobile & Client SoC Database (Apple M-Series SLC & Qualcomm Snapdragon Specs)",
+  "publisher": "Notebookcheck",
+  "authors": ["Notebookcheck"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECRWz5GdTdc4dB7V9_WwO5gs_ak-sPZZvf3ds1U4sA8X-ygtsR_e_X3H8Avfe-u1ItuJoP0-YTNx4a1EuczdzRAH_71GFIA7RY607xALjnELnHIvWkAxP4svpziMRBVHxWMIlBz_CfQFm582tWTQvCDh9bicdzFXXgJLWo5dd1Sri4enM-XdXnFyAJiwsc1ehtkv3r3ShL-72JmmmMii5nAooXGz2sIR_f2QLyNcnbnOhPKbQ=",
+  "published_date": "2026-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "notes": "Notebookcheck hardware-verified per-chip clocks, L2/L3/SLC caches, GPU specs, and memory buses for Qualcomm Snapdragon chips and Apple M-series SLC.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "apple-m2-apl1109", "metric": "slc_cache_mb", "value": 8, "unit": "MB", "qualifier": "Hardware-verified 8 MB SLC on base M2 (conflicts with 16 MB wiki table)", "confidence": "confirmed", "evidence": "Notebookcheck M-series SLC verification"},
+    {"target_type": "chip", "target_id": "qualcomm-snapdragon-8gen3", "metric": "l3_cache_mb", "value": 12, "unit": "MB", "qualifier": "12 MB L3 (one table lists 8 MB conflated with 8s Gen 3)", "confidence": "confirmed", "evidence": "Notebookcheck Snapdragon 8 Gen 3 (SM8650) L3 cache spec"},
+    {"target_type": "chip", "target_id": "qualcomm-7gen4", "metric": "cache_specs", "value": "2.3 MB aggregate L2 + 3 MB L3 (1x A720 @ 2.8 GHz + 4x A720 @ 2.4 GHz + 3x A520 @ 1.8 GHz)", "unit": null, "confidence": "confirmed", "evidence": "Notebookcheck Snapdragon 7 Gen 4 (SM7750-AB) specifications"},
+    {"target_type": "chip", "target_id": "qualcomm-snapdragon-xr2-gen2-sxr2230p", "metric": "cpu_gpu_config", "value": "4x Cortex-A78C @ 2.36-2.4 GHz + 2x Cortex-A78C @ 2.0-2.05 GHz; 8 MB system cache; Adreno 740 @ ~600 MHz; 64-bit LPDDR5X", "unit": null, "confidence": "confirmed", "evidence": "Notebookcheck SXR2230P specifications"},
+    {"target_type": "chip", "target_id": "qualcomm-snapdragon-wear-w5gen1-w5100", "metric": "cpu_gpu_config", "value": "4x Cortex-A53 @ 1.7 GHz (TSMC 4nm) + QCC5100 22nm Cortex-M55 AON; Adreno 702; 16-bit LPDDR4X-2133", "unit": null, "confidence": "confirmed", "evidence": "Notebookcheck Snapdragon W5+ Gen 1 specifications"}
+  ]
+}

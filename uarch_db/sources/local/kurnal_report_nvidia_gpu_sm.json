@@ -1,0 +1,87 @@
+{
+  "source_id": "kurnal_report_nvidia_gpu_sm",
+  "title": "NVIDIA GPU SM DATA (V0 TEST, 33 pages)",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/reports/not-completed-nvidia-gpu-sm-data/",
+  "local_path": "reports/NVIDIAGPUSM.pdf",
+  "published_date": "2026-03-25",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical GPC/TPC/SM sub-block area analysis across GP102, TU102, GA102, AD102, GB202, Orin X, Thor, and GB10.",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-ad1024090",
+      "metric": "sm_physical_area",
+      "value": "SM 1.186 mm2 (SMSP 0.549 mm2, RT Core 0.228 mm2, L1D+Tex 0.418 mm2 = 35.24% of SM); TPC 3.80 mm2; GPC 25.733 mm2",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.14-17"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-gb2025090",
+      "metric": "sm_physical_area",
+      "value": "SM 1.161 mm2 (SMSP 0.484 mm2, RT Core 0.210 mm2, L1D+Tex 0.463 mm2 = 39.88% of SM); TPC 3.54 mm2; GPC 32.272 mm2",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.18-21"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-thor",
+      "metric": "cpu_gpu_physical_config",
+      "value": "14-core Arm Neoverse V3AE + Blackwell GPU 3 GPC (4+4+3 = 11 TPC, 97.1 mm2 total; SM 2.959 mm2 with enlarged SMSP 2.01 mm2 and L1 0.72 mm2)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.26-30"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-gb10",
+      "metric": "sm_physical_area",
+      "value": "GPU die 173.64 mm2; GPC 28.356 mm2; TPC 4.055 mm2; derived SM 1.3233 mm2 (SMSP 0.504 mm2, RT Core 0.223 mm2, L1D+Tex 0.5963 mm2 = 45.06%)",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.31-33"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-orin-x",
+      "metric": "cpu_gpu_physical_config",
+      "value": "12-core Arm Cortex-A78AE + Ampere GPU (121.0 mm2 total; SM 3.45 mm2; gross die 447.75 mm2 on Samsung 8N)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.22-25"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-ga102",
+      "metric": "sm_physical_area",
+      "value": "SM 2.594 mm2 (SMSP 1.184 mm2, RT 0.536 mm2, L1D+Tex 0.874 mm2); gross die 642.27 mm2 on Samsung 8N",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.10-13"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-tu102",
+      "metric": "sm_physical_area",
+      "value": "TPC 7.869 mm2 (SM1 1.88 mm2, SM2 1.90 mm2, RT 2x 1.70 mm2, L1D+Tex 2.394 mm2); gross die 764.34 mm2 on TSMC 12FFN",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.6-9"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-gp102",
+      "metric": "sm_physical_area",
+      "value": "GPC 40.353 mm2; TPC 4.159 mm2; gross die 481.28 mm2 on TSMC 16FF",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "NVIDIAGPUSM.pdf slides p.2-5"
+    }
+  ]
+}

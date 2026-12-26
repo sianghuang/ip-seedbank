@@ -1,0 +1,15 @@
+{
+  "source_id": "nvidia_nvlink3_lr10_docs",
+  "title": "NVIDIA NVLink 3.0 & Second-Generation NVSwitch (LR10 Limerock) Architecture Documentation",
+  "publisher": "NVIDIA Corporation (Hot Chips)",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbl0Wl3BAvgPvBMKa1H0jtXmsDoc6zC1T9V68aCEVj2hQ_lP7lIItctfF1leLKd9USvGimBiy6FrE3KixgnTUZj_0hiW9kWOY8l2aeQ2TQElIvC0TzN8zlFHViABp5MC1Nwwe9tuUckxX_Qegus-9PPOPCxWt_7Ubz0T4rQNc7FGZ3bg==",
+  "published_date": "2020",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA NVSwitch Gen 2 (LR10 Limerock) specs: 36 NVLink 3.0 ports x 50 GB/s bidir = 1.8 TB/s aggregate; non-blocking crossbar w/ SHARP & multicast; clarifies 25.1B transistors belongs to Gen-3 LS10, NOT LR10.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "nvidia-nvlink3-lr10", "metric": "switch_specs", "value": "NVSwitch Gen 2 (LR10 Limerock), TSMC N7, 157.33 mm2; 36 NVLink 3.0 ports x 50 GB/s bidir = 1.8 TB/s aggregate; non-blocking crossbar + hardware multicast + SHARP; 6x LR10 per DGX/HGX A100 (600 GB/s/GPU); transistor count officially undisclosed (25.1B is Hopper LS10)", "unit": null, "confidence": "confirmed", "evidence": "NVIDIA DGX A100 / NVSwitch Gen 2 architecture documentation"}
+  ]
+}

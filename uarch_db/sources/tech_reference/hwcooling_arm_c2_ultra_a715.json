@@ -1,0 +1,16 @@
+{
+  "source_id": "hwcooling_arm_c2_ultra_a715",
+  "title": "HWCooling Technical Coverage — Arm C2-Ultra (40 B/cy Fetch, 10-Wide Decode) & Cortex-A715",
+  "publisher": "HWCooling",
+  "authors": ["HWCooling"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOiODdTa7H3W6HJnf6Aw2L29rvvBeEbU9r4rbaVk41ED17dcgSw3_nmFYw06Dt5Di_3-dkKIdk-KHkvzJ31PvPNljzt9E62WQt_DykVMf-csVcVRgh-Y0h_IA2KYq35sphAzxTKPMV_-NhYj85eaDptxMX013-Hv66PzoKA7dKFL6QwyPrG3Uoh482mnpoXMUM",
+  "published_date": "2026",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Reports Arm C2-Ultra 40 bytes/cycle fetch & 10-wide decode (exact ROB remains undisclosed as of Dec 2026).",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "fetch_width", "value": "40 B/cycle (10 inst/cycle)", "unit": "bytes/cycle", "confidence": "confirmed", "evidence": "HWCooling Arm C2-Ultra coverage: 40 B/cycle fetch"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "decode_width", "value": 10, "unit": "inst/cycle", "confidence": "confirmed", "evidence": "HWCooling Arm C2-Ultra coverage: 10-wide decode"}
+  ]
+}

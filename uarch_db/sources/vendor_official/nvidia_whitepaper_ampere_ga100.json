@@ -1,0 +1,25 @@
+{
+  "source_id": "nvidia_whitepaper_ampere_ga100",
+  "title": "NVIDIA A100 Tensor Core GPU Architecture Whitepaper (GA100)",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGblhYGC28u8PQyMDGpyOldaLO5ZCWu3jnI5zw0csT3-R2RjPonuNCs5wGBsSRLy6EiHvq1yFiddZ1fEq_TCCR5VxbgZePuA90vFoxGVEqM5EhzqiW6rDa8kFKKqaYelET1hxIKiibuj1uvo5kW4gBUZx9UFOLCuC0ivrHXranvTNfubBsSoAsdH0skM5ulPlCH4I5Hi24dvMHxMbJkuw==",
+  "published_date": "2020-05",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA GA100 / A100 compute architecture whitepaper (54.2B transistors, 826 mm2, 108/128 SMs, 40 MB L2, 5120-bit HBM2/2e).",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "gpu_arch_name", "value": "NVIDIA Ampere Compute (GA100 / CC 8.0)", "unit": null, "confidence": "confirmed", "evidence": "A100 whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "Full 128 SMs / A100 enabled 108 SMs"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "simd_width_per_cu", "value": 64, "unit": "FP32 ALUs/unit", "qualifier": "64 FP32 + 64 concurrent INT32 + 32 FP64 (1:2) per SM", "confidence": "confirmed", "evidence": "64 FP32, 64 INT32, 32 FP64 per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 warp schedulers / 4 dispatch units"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "l1_shared_kb_per_cu", "value": 192, "unit": "KB", "qualifier": "192 KB unified L1/Shared (max 164 KB shared)", "confidence": "confirmed", "evidence": "192 KB unified L1/Shared per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "tensor_matrix_units_per_cu", "value": "4 Gen-3 Tensor Cores (FP64/TF32/BF16/INT8 + 2:4)", "unit": "units", "confidence": "confirmed", "evidence": "4 Gen-3 Tensor Cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "rt_units_per_cu", "value": 0, "unit": "units", "confidence": "confirmed", "evidence": "No RT Cores on compute GA100"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga100", "metric": "max_threads_per_cu", "value": 2048, "unit": "threads", "confidence": "confirmed", "evidence": "64 warps / 2,048 threads per SM (CC 8.0)"},
+    {"target_type": "chip", "target_id": "nvidia-ga100", "metric": "package_hbm_config", "value": "5 active HBM2/2e stacks (5,120-bit, 1,555–2,039 GB/s; 6 full die sites; conflicts with Kurnal shot tag '4 active + 2 dummy')", "unit": null, "confidence": "confirmed", "evidence": "NVIDIA A100 40GB/80GB datasheet"}
+  ]
+}

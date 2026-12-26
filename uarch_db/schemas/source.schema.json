@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent Microarchitecture Data Source",
+  "description": "Schema for each standalone, independent provenance source file under uarch_db/sources/.",
+  "type": "object",
+  "required": [
+    "source_id",
+    "title",
+    "publisher",
+    "source_tier",
+    "methodology",
+    "accessed_date",
+    "extracted_claims"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]{2,80}$",
+      "description": "Globally unique snake_case identifier matching the filename (without .json)."
+    },
+    "title": { "type": "string", "minLength": 3 },
+    "publisher": { "type": "string", "minLength": 2 },
+    "authors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "url": {
+      "type": ["string", "null"],
+      "description": "Canonical or verified web URL for external sources; null only for local repo sources."
+    },
+    "search_redirect_url": {
+      "type": ["string", "null"],
+      "description": "Optional grounding redirect URL returned by search tool if canonical URL was resolved separately."
+    },
+    "local_path": {
+      "type": ["string", "null"],
+      "description": "Relative path from repo root for local sources (e.g., reports/A19Pro-Report-analyzeV1.pdf)."
+    },
+    "published_date": {
+      "type": ["string", "null"],
+      "description": "ISO date YYYY-MM-DD, YYYY-MM, or YYYY if known."
+    },
+    "accessed_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "source_tier": {
+      "type": "string",
+      "enum": [
+        "tier1_official",
+        "tier2_microbenchmark_re",
+        "tier3_tech_reference",
+        "tier4_prerelease_leak"
+      ],
+      "description": "Precedence hierarchy for deterministic reconciliation."
+    },
+    "methodology": {
+      "type": "string",
+      "enum": [
+        "official_vendor_spec",
+        "official_trm_opt_manual",
+        "official_whitepaper_hotchips",
+        "microbenchmark_measurement",
+        "die_shot_physical_analysis",
+        "technical_encyclopedia",
+        "press_analysis",
+        "prerelease_report"
+      ]
+    },
+    "notes": { "type": ["string", "null"] },
+    "extracted_claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["target_type", "target_id", "metric", "value", "evidence"],
+        "properties": {
+          "target_type": {
+            "type": "string",
+            "enum": ["cpu_uarch", "gpu_uarch", "special_uarch", "chip"]
+          },
+          "target_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]{1,80}$"
+          },
+          "metric": { "type": "string", "minLength": 2 },
+          "value": {},
+          "unit": { "type": ["string", "null"] },
+          "qualifier": {
+            "type": ["string", "null"],
+            "description": "Optional variant/scope qualifier, e.g. 'Lunar Lake variant', 'uops vs macro-ops', 'full die vs enabled'."
+          },
+          "confidence": {
+            "type": "string",
+            "enum": ["confirmed", "measured", "estimated", "rumored"],
+            "default": "confirmed"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Exact excerpt, slide/page number, or concise factual basis from THIS source."
+          }
+        }
+      }
+    }
+  }
+}

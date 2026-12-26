@@ -1,0 +1,28 @@
+{
+  "source_id": "sifive_x280_product_brief",
+  "title": "SiFive Intelligence X280 Core Complex Product Brief & Manual",
+  "publisher": "SiFive, Inc.",
+  "authors": ["SiFive"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMFN_ssaocQatz-yFGT9osowB2NvtZ59uDY9vPYuRq949KvCYJdBlisgT02I5SP9aI6kwGxLAzp6wFqGhbQcIFO33qdGpV9udG6JrHnxniGWXi_ofzcWPkJSosBTYQTbZAGveIqU5wjMBHmZl6f5hCZzLwOsgjPkDtV_e3uV8=",
+  "published_date": "2023",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official SiFive X280 RISC-V vector processor specs (used as 4x CCB control cores inside Li Auto M100-Ultra).",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "isa", "value": "RV64GCV (RVV v1.0 + SiFive Intelligence Extensions, RVA22, Sv48)", "unit": null, "confidence": "confirmed", "evidence": "SiFive X280 Product Brief"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "execution_model", "value": "In-Order (Dual-Issue Scalar + Decoupled Vector)", "unit": null, "confidence": "confirmed", "evidence": "8-stage dual-issue in-order U7-series scalar pipeline decoupled from vector engine"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "decode_width", "value": 2, "unit": "inst/cycle", "confidence": "confirmed", "evidence": "Dual-issue in-order pipeline"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "rename_dispatch_width", "value": 2, "unit": "uops/cycle", "confidence": "confirmed", "evidence": "Dual-issue scalar + decoupled vector issue"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "retire_width", "value": 2, "unit": "uops/cycle", "confidence": "confirmed", "evidence": "Dual-issue in-order retire"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "uop_cache_entries", "value": 0, "unit": "entries", "confidence": "confirmed", "evidence": "In-order RISC-V pipeline without uop cache"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "int_alu_ports", "value": 2, "unit": "ports", "confidence": "confirmed", "evidence": "Dual-issue scalar ALU pipeline"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "fp_vec_pipes", "value": 1, "unit": "pipes", "qualifier": "Decoupled VLEN=512 / DLEN=256 vector engine + VCIX", "confidence": "confirmed", "evidence": "VLEN=512-bit (32 regs), DLEN=256-bit VALU/LSU"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "simd_width_bits", "value": 256, "unit": "bits", "qualifier": "DLEN=256-bit datapath, VLEN=512-bit registers (LMUL=8 up to 4096-bit)", "confidence": "confirmed", "evidence": "VLEN=512 / DLEN=256 RVV v1.0"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l1i_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "32 KB L1I ECC typical"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l1d_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "32 KB L1D ECC typical"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l2_cache_typical_kb", "value": 512, "unit": "KB", "qualifier": "Configurable 256 KB–1 MB+ private L2", "confidence": "confirmed", "evidence": "Configurable 256 KB–1 MB+ L2"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l2_sharing", "value": "private", "unit": null, "confidence": "confirmed", "evidence": "Private L2 per core (+ optional shared L3)"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "pipeline_depth", "value": 8, "unit": "stages", "confidence": "confirmed", "evidence": "8-stage dual-issue scalar pipeline"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source_id": "nvidia_hotchips2025_gb10",
+  "title": "NVIDIA GB10 Grace Blackwell Superchip (DGX Spark) — Hot Chips 2025 Official Presentation",
+  "publisher": "NVIDIA Corporation (Hot Chips 2025)",
+  "authors": ["NVIDIA", "MediaTek"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDD7mPhcbpJ7i579mdt3QJCON5iiIUaPKVe84lOn0LcnIQehWyGWP3tWAMeYsklBW0uvChnQqRDr-mArBggEKMWmkkFsLX24TwflHPoBNhNS_5DxncUA0nITFYnVfWDnke53Xl1XoANBUIiQut_nUXPGyhK590YvnRaZOi5-FjaGvO2UmGxQLnc9ObmXlY1VnwZIkYvW3",
+  "published_date": "2025-08",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Hot Chips 2025 GB10 co-design disclosure + Chips and Cheese CPU memory subsystem verification (10x X925 + 10x A725, asymmetric 8+16 MB L3, 16 MB SLC, 48 Blackwell SMs, 24 MB GPU L2, 600 GB/s NVLink-C2C).",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "nvidia-gb10", "metric": "full_architecture", "value": "2-die 2.5D TSMC N3: MediaTek S-dielet (10x Cortex-X925 @ ~3.9-4.0 GHz w/ 2 MB L2 + 10x Cortex-A725 @ ~2.8 GHz w/ 512 KB L2; asymmetric 8+16=24 MB L3 + 16 MB SLC) + NVIDIA G-dielet (48 Blackwell SMs / 6,144 CUDA, 24 MB GPU L2, 1 PFLOPS FP4 sparse); 600 GB/s coherent NVLink-C2C; 128 GB 256-bit LPDDR5X (273 GB/s official)", "unit": null, "confidence": "confirmed", "evidence": "Hot Chips 2025 GB10 presentation & Chips and Cheese GB10 memory subsystem review"}
+  ]
+}

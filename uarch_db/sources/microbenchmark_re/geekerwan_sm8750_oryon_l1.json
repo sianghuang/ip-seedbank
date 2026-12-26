@@ -1,0 +1,22 @@
+{
+  "source_id": "geekerwan_sm8750_oryon_l1",
+  "title": "Geekerwan Snapdragon 8 Elite (SM8750) Oryon Gen 2 L1 Cache Split & Microarchitecture Analysis",
+  "publisher": "Geekerwan",
+  "authors": ["Geekerwan"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPWmeIbsZZuF3wW6G7RuGN_uDjpyV-7GT8fhBAiHAfmr3wKMrGqGcvxIY8APDWD_uX0M5Y89vCVR6EgV5p4Jfirdfrzggsh_mToOJpzDpq0pKyuS7D0lM_EeGGai7RdvNoHb35en9Ly4y3ngDrV9sBamM=",
+  "published_date": "2024-11",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Confirms SM8750 Oryon Gen 2 asymmetric L1 cache sizes between Prime (192KB I / 96KB D) and Performance (128KB I / 64KB D) cores.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l1i_cache_kb", "value": 192, "unit": "KB", "confidence": "measured", "evidence": "SM8750 Oryon Gen 2 Prime core 192 KB 6-way L1I"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l1d_cache_kb", "value": 96, "unit": "KB", "qualifier": "Matches Gen 1 & Gen 3 (secondary site lists 128 KB)", "confidence": "measured", "evidence": "SM8750 Oryon Gen 2 Prime core 96 KB L1D"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "isa", "value": "ARMv8.7-A / ARMv9 baseline (128-bit NEON)", "unit": null, "confidence": "confirmed", "evidence": "SM8750 Oryon Gen 2 Performance (M) core"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Narrower OoO M-core"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l1i_cache_kb", "value": 128, "unit": "KB", "confidence": "measured", "evidence": "SM8750 Oryon Gen 2 Perf core 128 KB L1I"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l1d_cache_kb", "value": 64, "unit": "KB", "confidence": "measured", "evidence": "SM8750 Oryon Gen 2 Perf core 64 KB L1D"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l2_cache_typical_kb", "value": 12288, "unit": "KB", "confidence": "confirmed", "evidence": "12 MB shared 6-core Perf cluster L2"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "confirmed", "evidence": "Cluster-shared L2"}
+  ]
+}

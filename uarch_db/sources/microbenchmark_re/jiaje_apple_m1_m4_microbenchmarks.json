@@ -1,0 +1,31 @@
+{
+  "source_id": "jiaje_apple_m1_m4_microbenchmarks",
+  "title": "Apple M1/M2/M3/M4 CPU Microarchitecture Benchmarks (jia.je/cpu)",
+  "publisher": "Jiajie Chen (jiegec)",
+  "authors": ["Jiajie Chen"],
+  "url": "https://jia.je/cpu/",
+  "search_redirect_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGtG9NI8U7DfL_gcOpT-mxfGfChCJtcWVdTmV1G5V2wjfSnmuE1ljsMixHA6qQk_E6ckRITcuYIXno0t1HRdjvwthBiGy5B94ltzJ-2LE6B9bRPCu8F_MbzqS8HWsCVDIo",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Empirical microbenchmarks across M1, M2, M3, and M4 P-cores and E-cores measuring fetch width, decode width, coalesced ROB groups, PRF expansion, and branch history.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "jia.je/cpu: 16 instructions/cycle fetch width across M1–M4 P-cores"},
+    {"target_type": "cpu_uarch", "target_id": "apple_avalanche_p", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle fetch width (+extra BTB level vs Firestorm)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_avalanche_p", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Coalesced retire groups empirically measured"},
+    {"target_type": "cpu_uarch", "target_id": "apple_avalanche_p", "metric": "rob_entries", "value": 650, "unit": "entries", "qualifier": "~650 trad. equivalent; ~289–292 coalesced groups x 7 = ~2,022 uops total", "confidence": "measured", "evidence": "jia.je/cpu M2 Avalanche coalesced ROB measurement (~289–292 groups x 7)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_everest_p", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle fetch width"},
+    {"target_type": "cpu_uarch", "target_id": "apple_everest_p", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Everest P-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_p", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle fetch width; 148-bit PHR"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_p", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "M3 P-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle fetch width; 148-bit PHR"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "M4 P-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "rob_entries", "value": 700, "unit": "entries", "qualifier": "~313 coalesced groups x 10 = ~3,184 total uops in flight (fsqrt+fill); ~700+ PRRT-equivalent", "confidence": "estimated", "evidence": "jia.je/cpu M4 empirical measurement: ~313 coalesced groups x 10 inst/group (~3,184 uops)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "prf_int_entries", "value": 480, "unit": "entries", "qualifier": "~21% Int PRF expansion (~360–720 split 32b/64b speculative views)", "confidence": "measured", "evidence": "jia.je/cpu M4 Int PRF ~21% larger than M1/M2 (~360–720 depending on 32/64-bit view)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_blizzard_e", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Blizzard E-core OoO with expanded integer execution over Icestorm"},
+    {"target_type": "cpu_uarch", "target_id": "apple_sawtooth_e", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Sawtooth E-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m3_a17_e", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "M3/A17 E-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_e", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "M4/A18 E-core OoO"}
+  ]
+}

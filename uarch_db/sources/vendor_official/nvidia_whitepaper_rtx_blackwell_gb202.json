@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_whitepaper_rtx_blackwell_gb202",
+  "title": "NVIDIA RTX Blackwell GPU Architecture Whitepaper & CUDA 12.x/13.x Tuning Guide (GB202 / CC 12.0)",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnqn2DGt-sKEhyWSb1eknW1OfcijFMM0-5-mcPfwPrz1XY8qTAd2LkjzfEeyXSFAySH6z6XWl0-fGtaC1iIM6bLKIJRcS5AafKCHoIm0aJ-uXDGe9b-FUxh1AWyjNZUGUUI956NoiDA4d7pjylL9eowOs5En-e1Um3MNUN36eDL6Fr8KzgVMmuu7q2BdS9P2q6lyM1zqFeQyUVRUA=",
+  "published_date": "2025-01",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA RTX Blackwell whitepaper (GB202: 92.2B transistors, 750 mm2, 192 full / 170 RTX 5090 SMs, unified 128 FP32/INT32 cores/SM, Gen-5 Tensor FP4, Gen-4 RT, 512-bit GDDR7).",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "gpu_arch_name", "value": "NVIDIA RTX Blackwell (GB202 / GB10; CC 12.0/12.1)", "unit": null, "confidence": "confirmed", "evidence": "RTX Blackwell whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "Blackwell client SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "qualifier": "All 128 cores unified FP32/INT32 (2x peak INT32 vs Ada); 2 FP64 (1:64)", "confidence": "confirmed", "evidence": "128 unified FP32/INT32 CUDA cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 warp schedulers / 4 dispatch units"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM (64K 32-bit regs)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "l1_shared_kb_per_cu", "value": 128, "unit": "KB", "qualifier": "128 KB unified L1/Shared (max 100 KB shared, 99 KB/block)", "confidence": "confirmed", "evidence": "128 KB unified L1/Shared per SM (CC 12.0)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "tensor_matrix_units_per_cu", "value": "4 Gen-5 Tensor Cores (FP4/FP6/FP8 + Neural Shaders)", "unit": "units", "confidence": "confirmed", "evidence": "4 Gen-5 Tensor Cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "rt_units_per_cu", "value": 1, "unit": "units", "confidence": "confirmed", "evidence": "1 Gen-4 RT Core/SM (Mega Geometry / Cluster Intersection)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_client", "metric": "max_threads_per_cu", "value": 1536, "unit": "threads", "confidence": "confirmed", "evidence": "48 warps / 1,536 threads per SM (CC 12.0)"}
+  ]
+}

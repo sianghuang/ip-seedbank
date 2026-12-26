@@ -1,0 +1,26 @@
+{
+  "source_id": "qualcomm_official_product_briefs",
+  "title": "Qualcomm Official Product Briefs (Snapdragon X Elite, 8 Elite/Gen 5/Gen 6, Ride/Cockpit Elite, 8/7/XR2/W5 Series, X55/X65/X70 Modems)",
+  "publisher": "Qualcomm Technologies, Inc.",
+  "authors": ["Qualcomm Technologies, Inc."],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlsj1KNGsqLOAn-ET6pRaeUCBnJcZ-qGO0NIvZ4_DVx1dbMGMOQmhLzqc55Oc6FzLMlGfWHQfXY8VNYPW_4F42ro011L0cjENexPnZpLqf4IgcDPqL6pEV9uDDsAt-26Dkenf3lr33OKepXhYH5HqigQgJy95_RrJ4IybaJuglx2qOer2Z",
+  "published_date": "2026-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official Qualcomm specifications covering Snapdragon SoCs, Oryon Gen 4 (SM8975), Adreno GPUs, and X55/X65/X70 5G modems.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen4", "metric": "isa", "value": "ARMv9.2-A+ + SME (exact rev undisclosed)", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 official brief (2026); internal ROB/decode undisclosed"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen4", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "4th-gen custom Oryon OoO cores"},
+    {"target_type": "gpu_uarch", "target_id": "qualcomm_adreno_6xx_7xx", "metric": "gpu_arch_name", "value": "Qualcomm Adreno 600 / 700 Series (TBDR)", "unit": null, "confidence": "confirmed", "evidence": "Adreno 640/650/680/720/730/740/750 mobile/PC GPU family"},
+    {"target_type": "gpu_uarch", "target_id": "qualcomm_adreno_6xx_7xx", "metric": "compute_unit_type", "value": "Adreno Shader Processor (SP)", "unit": null, "confidence": "confirmed", "evidence": "Adreno SP architecture with GMEM on-chip tile memory"},
+    {"target_type": "gpu_uarch", "target_id": "qualcomm_adreno_8xx_sliced", "metric": "gpu_arch_name", "value": "Qualcomm Adreno 800 Series (Sliced Architecture)", "unit": null, "confidence": "confirmed", "evidence": "Adreno 830 / 840 / 829 / 825 / Gen6 sliced architecture with dedicated HPM/GMEM (12–18 MB)"},
+    {"target_type": "gpu_uarch", "target_id": "qualcomm_adreno_8xx_sliced", "metric": "compute_unit_type", "value": "Adreno Slice", "unit": null, "confidence": "confirmed", "evidence": "3-slice architecture on Adreno 830/840 with independent slice clocks & 12–18 MB HPM"},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-gen5sm8850", "metric": "official_config", "value": "2x Oryon Prime up to 4.6-4.74 GHz + 6x Perf up to 3.62-3.63 GHz; Adreno 840 (18 MB HPM); LPDDR5X-5300", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm Snapdragon 8 Elite Gen 5 official product brief"},
+    {"target_type": "chip", "target_id": "qualcomm-snapdragon-8gen5sm8845", "metric": "official_config", "value": "TSMC N3P (conflicts with Kurnal N4/2024 tag); 2x Oryon Gen 3 Prime @ 3.8 GHz + 6x Perf @ 3.32 GHz; Adreno 829; LPDDR5X-4800", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm Snapdragon 8 Gen 5 official product brief (late 2025)"},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "official_config", "value": "TSMC N2P; 8-core Oryon Gen 4 (2L @ 5.01 GHz + 3M @ 4.03 GHz + 3M @ 3.74 GHz); 96-bit LPDDR6/LPDDR5X", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm SM8975 official brief & ServeTheHome coverage (Sep 2026)"},
+    {"target_type": "chip", "target_id": "qualcomm-modem-sdx55m", "metric": "modem_specs", "value": "3GPP Rel 15; 7.5 Gbps DL / 3.0 Gbps UL; 800 MHz mmWave (8CC) + 200 MHz Sub-6 (4x4 MIMO)", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm Snapdragon X55 5G Modem official specs"},
+    {"target_type": "chip", "target_id": "qualcomm-modem-sdx65m", "metric": "modem_specs", "value": "3GPP Rel 16 upgradable; 10 Gbps DL / 3.5 Gbps UL; 1000 MHz mmWave (10CC) + 300 MHz Sub-6 + mmWave/Sub-6 CA", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm Snapdragon X65 5G Modem official specs"},
+    {"target_type": "chip", "target_id": "qualcomm-modem-sdx70m", "metric": "modem_specs", "value": "3GPP Rel 16/17; 10 Gbps DL / 3.5 Gbps UL; first dedicated 5G AI Processor; 4x Sub-6 CA + mmWave-Sub-6 CA", "unit": null, "confidence": "confirmed", "evidence": "Qualcomm Snapdragon X70 5G Modem official specs"}
+  ]
+}

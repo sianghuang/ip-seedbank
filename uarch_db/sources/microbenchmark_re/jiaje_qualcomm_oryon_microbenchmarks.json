@@ -1,0 +1,36 @@
+{
+  "source_id": "jiaje_qualcomm_oryon_microbenchmarks",
+  "title": "Qualcomm Oryon Microarchitecture Empirical Benchmarks (Gen 1 & Gen 2)",
+  "publisher": "Jiajie Chen (jia.je)",
+  "authors": ["Jiajie Chen"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEthcA1bo6Ria3M0y9RaIWnm4sd4H_HyVQBZS-DfKXlumGm6Mo6lKqcTT7wbVHpuCHN3XNtW2oAAFWqIe_IIgEymgSajkecZ2daIm6byEkArM79b8nVlpJ7n1INF3vZjEUvR1WBHCHNiw==",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Direct microbenchmarks verifying Oryon Gen 1/2 16-inst fetch, 676–680 non-coalesced ROB, 3-cycle L1D latency, 56-entry STQ, and 32,768-page compressed L2 TLB.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle instruction fetch"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1d_latency_cycles", "value": 3, "unit": "cycles", "confidence": "measured", "evidence": "3-cycle pointer-chase L1D load-to-use latency"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_tlb_entries", "value": 8192, "unit": "entries", "qualifier": "32,768 pages via 4 contiguous pages compressed per entry", "confidence": "measured", "evidence": "32,768-page L2 Unified TLB (4 pages/entry)"},
+
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "isa", "value": "ARMv8.7-A / ARMv9 baseline (128-bit NEON)", "unit": null, "confidence": "confirmed", "evidence": "Oryon Gen 2 Prime core (SM8750)"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "8-wide OoO Prime core"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle fetch inherited from Gen 1"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "decode_width", "value": 8, "unit": "inst/cycle", "confidence": "measured", "evidence": "8-wide decode/rename/retire"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "rename_dispatch_width", "value": 8, "unit": "uops/cycle", "confidence": "measured", "evidence": "8-wide rename"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "retire_width", "value": 8, "unit": "uops/cycle", "confidence": "measured", "evidence": "8-wide retire"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "uop_cache_entries", "value": 0, "unit": "entries", "confidence": "confirmed", "evidence": "No uop cache; 192 KB L1I"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "rob_entries", "value": 680, "unit": "entries", "qualifier": "~676–680 entries (650+)", "confidence": "measured", "evidence": "Oryon Gen 2 Prime ~676–680 ROB"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "prf_int_entries", "value": 416, "unit": "entries", "qualifier": ">400 (~360+ spec)", "confidence": "measured", "evidence": ">400 Int PRF"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "prf_fp_vec_entries", "value": 416, "unit": "entries", "qualifier": ">400 (~360+ spec)", "confidence": "measured", "evidence": ">400 FP/Vec PRF"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "ldq_entries", "value": 192, "unit": "entries", "confidence": "measured", "evidence": "192-entry LDQ"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "stq_entries", "value": 56, "unit": "entries", "confidence": "measured", "evidence": "56-entry STQ"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "int_alu_ports", "value": 6, "unit": "ports", "confidence": "measured", "evidence": "6 Int ALUs (2 branch, 2 mul/MLA)"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "fp_vec_pipes", "value": 4, "unit": "pipes", "confidence": "measured", "evidence": "4× 128-bit NEON/FP pipes"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "simd_width_bits", "value": 128, "unit": "bits", "confidence": "confirmed", "evidence": "128-bit NEON"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "load_store_ports", "value": "4 Load/Store pipes (128b)", "unit": "ports", "confidence": "measured", "evidence": "4 LSU pipes"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l2_cache_typical_kb", "value": 12288, "unit": "KB", "confidence": "confirmed", "evidence": "12 MB shared 2-core Prime cluster L2"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "confirmed", "evidence": "Cluster-shared L2"}
+  ]
+}

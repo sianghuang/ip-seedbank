@@ -1,0 +1,721 @@
+{
+  "generated_at": "2026-12-26T10:05:35.087541+00:00",
+  "original_scope": [
+    "kurnal_tsmc_dieshots.json",
+    "kurnal_free_reports_breakdown.json",
+    "reports",
+    "images"
+  ],
+  "total_files": 177,
+  "total_bytes": 931850669,
+  "files": {
+    "images/amd-cezanne/Cezanne-12.91x13.91.jpg": {
+      "size_bytes": 3161295,
+      "sha256": "a9677687655dbbcdf3f5d1884e6605228d262b008b9c70bbb38c619e9a79e9f1"
+    },
+    "images/amd-gpu-navi10/Navi10.jpg": {
+      "size_bytes": 6168817,
+      "sha256": "fbd54b7894774860f8e02adfde7aa182ed00dc6c805bdd4fa457948a8d03b8b7"
+    },
+    "images/amd-gpu-navi21/Navi21.jpg": {
+      "size_bytes": 5061191,
+      "sha256": "3520b0bc6f7103a2c19b3b0b2a7ab4edd42ef6c1ea451e5af1f471feccf8d7ff"
+    },
+    "images/amd-phoenix1/zen4-Phoenix1-15.91x11.11x0.35mm.jpg": {
+      "size_bytes": 2779318,
+      "sha256": "a63f6150aa2c8cd0cb7f80a4c3fe2481afc834a3f4dafa2ca40c9ec0cf756e89"
+    },
+    "images/amd-phoenix2/Phoenix2-9.06x15.01.jpg": {
+      "size_bytes": 5228697,
+      "sha256": "b5f98145896e1307864240716015269ae0eaef634bde93b2de6897d4c1885d51"
+    },
+    "images/amd-rembrandt-r/Rembrandt-R-12.84x16.25.jpg": {
+      "size_bytes": 1861213,
+      "sha256": "53891e6158ce6200b857879fdd75ee417e5eb3f516348d99e053cea7f6fe9ba5"
+    },
+    "images/amd-strix-halo-full-package/Strix-Halo-All-16.02x19.20.jpg": {
+      "size_bytes": 12752922,
+      "sha256": "551e79d04846b8cbdb4fba69656e5dae3d86ac6746cd03fa409525edc5a5d85f"
+    },
+    "images/amd-strix-halo-igpu-die/Strix-Halo-iGPU-16.02x19.20.jpg": {
+      "size_bytes": 10243705,
+      "sha256": "37b23a311be8cda674c724674149b9f033ef2b5a0c1408d8659c2cfa97a44153"
+    },
+    "images/amd-strix-halo-zen5-cpu-die/LYHalo-CPU-Die.jpg": {
+      "size_bytes": 5974745,
+      "sha256": "61a0feb837508b9e8a48f060ff586a569e911e7492e6841ec2c3447ebb68fdab"
+    },
+    "images/amd-strix-point/Strix-Point-12.06x18.71mm.jpg": {
+      "size_bytes": 5285363,
+      "sha256": "e3bd7f71d74d8c75010ea2dc32a266414192a711e4e50477afe63178a2fb3b8e"
+    },
+    "images/amd-xbox-series-s-/XSS.jpg": {
+      "size_bytes": 2749440,
+      "sha256": "50b78e7e468f123c0a54b9319aa15e8b95a70d505a762c3e8055b883896df938"
+    },
+    "images/amd-xbox-series-s-/extras/Xbox-Series-S-12.11x16.21x0.83mm.jpg": {
+      "size_bytes": 4119639,
+      "sha256": "7d9399c84a6e7bd6cdbf23c85b9d0ffd806496b6ed259525071cb5395c6a6056"
+    },
+    "images/amd-xbox-series-x/XSX.jpg": {
+      "size_bytes": 5702023,
+      "sha256": "ca34ed68cd0a070b39f19fa23f17f56773d94fef30902d591a435c28aefd37a9"
+    },
+    "images/amd-zen4-cpu-die/Zen4-cpu-die.jpg": {
+      "size_bytes": 3865937,
+      "sha256": "aa384cf9f05a87ca4abfa3b91ccf01223024635648c7364b97fe7539ba80dd88"
+    },
+    "images/amd-zen5-cpu-die/9900XCPU.jpg": {
+      "size_bytes": 3185521,
+      "sha256": "fe9150a3f3d8f3e45621783052126099cff77e68459bcd7f943928b26321ea0f"
+    },
+    "images/ampere-altra-80c/Ampere80C.jpg": {
+      "size_bytes": 6106513,
+      "sha256": "3d014dc996ede90f99ae4360b60146e0dddf6725d27dde2d06992d086a6563e1"
+    },
+    "images/apple-a12-apl1w81/A12-8.49x10.04.jpg": {
+      "size_bytes": 19819295,
+      "sha256": "919ede299376ae3e379920d4c52b86aab04da7a6539bb29ab172bfe4240e2b0c"
+    },
+    "images/apple-a13-apl1w85/A13-9.28x10.89.jpg": {
+      "size_bytes": 23747322,
+      "sha256": "f1b112aa9e6a10e36cada2911b8f5c58799a4258806a810b0377d4e628b3ddd0"
+    },
+    "images/apple-a14-apl1w01/a14.jpg": {
+      "size_bytes": 3114293,
+      "sha256": "feb183c4151f56ffaabcc87307cf0eede3e9e7dbea6674da35e38363c2db6614"
+    },
+    "images/apple-a15-apl1w07/a15.jpg": {
+      "size_bytes": 4651747,
+      "sha256": "3b0f8ce5d1b4cad1761ae00ba7687e1467e3e365bc917a4c5b212376bc661be4"
+    },
+    "images/apple-a16-apl1w10/a16-hd.jpg": {
+      "size_bytes": 11428866,
+      "sha256": "b613710320937f879e68c1973eb22f6eb676242778d9f5f48c47369dd8ee1fd8"
+    },
+    "images/apple-a17pro-apl1v02/a17pro.jpg": {
+      "size_bytes": 12970163,
+      "sha256": "7e1f7ab3115e807003f60962d0069ce3ad0d90806f6f8131e6cdc244348863be"
+    },
+    "images/apple-a18-apl1v08/A18.jpg": {
+      "size_bytes": 10592893,
+      "sha256": "976b4edd221d202295a0f99f91d878b4534dd1e49e5db45cdcc46f9f878aabd4"
+    },
+    "images/apple-a18-proapl1v07/A18P.jpg": {
+      "size_bytes": 9560759,
+      "sha256": "ca7023e5fd377a60527feecd29f54d6880cd2d9c779e918ee80667aabeb04e45"
+    },
+    "images/apple-a18-proapl1v07/extras/A18-Pro-8.44x13.00mm-dieshot.jpg": {
+      "size_bytes": 20536552,
+      "sha256": "93dfa0603b725cab56616adba90ef005e4b19c50738605e9ece359365a0ee488"
+    },
+    "images/apple-a19-proapl1v12/A19 Pro8.03x12.29x0.23mmdieshot.jpg": {
+      "size_bytes": 20034752,
+      "sha256": "0310ce5cf35b118d3b14c70ed55249e49e2c65f9132633bd2856e631cf768f99"
+    },
+    "images/apple-a19-proapl1v12/extras/A19Pro8.03x12.29x0.23mm.jpg": {
+      "size_bytes": 10304398,
+      "sha256": "526b68778e3879846289d90fe2c9c86282e168aaf6976939cc65af8d76b15ef3"
+    },
+    "images/apple-a20-pro/A20Pro-8.00x12.35x0.67.jpg": {
+      "size_bytes": 11236282,
+      "sha256": "ed192ed562c1b774e758a1561812484c8d8a1ff6e64d69bfceaa7a605791736d"
+    },
+    "images/apple-a20-pro/analysis/cores/apple-a20-pro-CPU-big-hi.webp": {
+      "size_bytes": 595298,
+      "sha256": "2e4757d14ef6e0e24fe902a2cd622f982d235e4af372fdeba69eb3162fa6c2cf"
+    },
+    "images/apple-a20-pro/analysis/cores/apple-a20-pro-CPU-little-hi.webp": {
+      "size_bytes": 184110,
+      "sha256": "1d5078dfb690a0a6b72225fd384d65d3fcd97ac5771609587ebf55d59d2e0f12"
+    },
+    "images/apple-a20-pro/analysis/cores/apple-a20-pro-GPU-core-hi.webp": {
+      "size_bytes": 573288,
+      "sha256": "cd9c188ebdbfb3de3df1734f63f1d8f75ad59f704cc80f16ec8903fe32dd27e4"
+    },
+    "images/apple-a20-pro/analysis/cores/apple-a20-pro-NPU-core-hi.webp": {
+      "size_bytes": 48518,
+      "sha256": "ec00741bd438bb546a12cbb75e90f03287131184fb1663e73102488900dfc5fd"
+    },
+    "images/apple-a20-pro/analysis/die-hi.webp": {
+      "size_bytes": 2525490,
+      "sha256": "3c899955548f8bb78f49fec2f2b2f7ff6d6216d6ee679ce72abe4d337eea243a"
+    },
+    "images/apple-a20-pro/analysis/mask-cpu-e-cluster-hi.png": {
+      "size_bytes": 16295,
+      "sha256": "8ab65ab3ac41c0a8f8bb1d68e461c961e43e0e6426af10f05978cdc99bebceff"
+    },
+    "images/apple-a20-pro/analysis/mask-cpu-hi.png": {
+      "size_bytes": 16398,
+      "sha256": "caf7a9cf6f84ebd98937ed599258abc83d179419e68042ccf01f0f42304666db"
+    },
+    "images/apple-a20-pro/analysis/mask-ddr-phy-hi.png": {
+      "size_bytes": 16224,
+      "sha256": "aef2d2a928a260d36dfb3a7b1363975972268fb5bc6fd63b3f7832890057b755"
+    },
+    "images/apple-a20-pro/analysis/mask-gpu-hi.png": {
+      "size_bytes": 16511,
+      "sha256": "4d2012ce21f34f0fd777001388b1ac0cfbec816998df39b5c7b27963452327e5"
+    },
+    "images/apple-a20-pro/analysis/mask-npu-hi.png": {
+      "size_bytes": 16288,
+      "sha256": "251caf62ea32174bf8bb60ba69c4c1ef828c5ee5f102950d77507721f5b1a99f"
+    },
+    "images/apple-a20-pro/analysis/mask-slc-hi.png": {
+      "size_bytes": 16413,
+      "sha256": "8bd739cdf2912642c4085b53d883b071d0f9ee22c76bccd6f779e9f5f6d13af9"
+    },
+    "images/apple-m1-apl1102/M1.jpg": {
+      "size_bytes": 9402972,
+      "sha256": "1f50d7a25ada74183f85d05b68cdafe79fcaaf0eae152df65e6342eb685f6557"
+    },
+    "images/apple-m1proapl1103/M1Pro.jpg": {
+      "size_bytes": 11374579,
+      "sha256": "52c4ed6890b709cf5d8d028e5ae9447a223501706feab915d9b9aac3c3e38315"
+    },
+    "images/apple-m2-apl1109/M2.jpg": {
+      "size_bytes": 7023172,
+      "sha256": "441d64d13b118e738bc2d113fd7cf8748bdc8ff451a39add684f8b5f301f0333"
+    },
+    "images/apple-m2pro-apl1113/M2Pro.jpg": {
+      "size_bytes": 8949769,
+      "sha256": "50ce65c8b3edd673bebe20e2951b0a029b394e82ece7d88cde9d78369d11e0e5"
+    },
+    "images/apple-m3-apl1201/M3.jpg": {
+      "size_bytes": 9154217,
+      "sha256": "f5db947edd67a7570f77baf4ae1f5d8d99e27c753824eebfe1955084ccf28991"
+    },
+    "images/apple-m3pro-apl1203/M3Pro.jpg": {
+      "size_bytes": 4256491,
+      "sha256": "07cc6a4e4e28fe38a10fd9876a006684274678438b6fa2ef173d1dc8cdb38019"
+    },
+    "images/apple-m4-apl1206/M4.jpg": {
+      "size_bytes": 6561015,
+      "sha256": "19fe5efaa9ebf4ad43267142c5d56aab8e620cfcbde7a755e5d22adb4682c04f"
+    },
+    "images/apple-m4-apl1206/extras/M4-Layout.jpg": {
+      "size_bytes": 6165354,
+      "sha256": "5eeadca3bf62cea3ad088d926c3a80d53d7bd542c409f227a8f3b897beffedff"
+    },
+    "images/dieshotqualcomm-snapdragon-855sm8150/855 sm8150.jpg": {
+      "size_bytes": 6570038,
+      "sha256": "046e7f6c9d7240cf23d616edfc9405c24d27fe1d13c23c58c5c79f63eca134e9"
+    },
+    "images/eshisilicon-hi36a0v010-kirin-9000-x1/K9000X1.jpg": {
+      "size_bytes": 12353267,
+      "sha256": "b0c85462808d18086e7d1a17e6084a4691e6bb30de61fa4733da0be4bc26db76"
+    },
+    "images/eshisilicon-hi6285kirin-815-es/hi6285.jpg": {
+      "size_bytes": 6216021,
+      "sha256": "7120e75407f52cc832004d990bf9adbd41a06b3460d6f3ec337dea5f7d3134cc"
+    },
+    "images/esqualcomm-snapdragon-sdm1000/SDM1000.jpg": {
+      "size_bytes": 5263574,
+      "sha256": "6387c2e731ff8cb59074af0d1a7a2d1bae595426c1f4bf009ee84afe27bbf609"
+    },
+    "images/esqualcomm-snapdragon-x-elitesc8380/sc8380.jpg": {
+      "size_bytes": 11949968,
+      "sha256": "ec8e432515d2fbf77a6107961d75a0dbb4bb7f0b3169ccbea061e97ed8eb694f"
+    },
+    "images/hisilicon-hi3680-kirin-980/Hi3680.jpg": {
+      "size_bytes": 3234634,
+      "sha256": "3e19466f335f90d9c2d14801407a16da647a981954ab08873ce7ab58569a6def"
+    },
+    "images/hisilicon-hi3690v100-kirin-990-4g/Hi3690v100.jpg": {
+      "size_bytes": 2238605,
+      "sha256": "6f4b8d969a85099ea6823789c2d5ad441238b0aea99eb64f283e7f6504a0cc1b"
+    },
+    "images/hisilicon-hi3690v200-kirin-990-5g/Hi3690V200.jpg": {
+      "size_bytes": 1811589,
+      "sha256": "94ee9cd1a4be61f628f1842ee47df950447335a6bea71759d3a0ef2d6b2298b6"
+    },
+    "images/hisilicon-hi36a0v100-kirin-9000/Hi36a0.jpg": {
+      "size_bytes": 10406401,
+      "sha256": "56aac1b3080f76f68e345f440a323e4e196d328a3742dee46cb92437606a4ab2"
+    },
+    "images/hisilicon-hi6280kirin-810/Hi6280.jpg": {
+      "size_bytes": 4979976,
+      "sha256": "9c2351bdb05024f4cec897392deeb26bad80d6a06f40147edd75af134db53b5f"
+    },
+    "images/hisilicon-hi6290kirin-985kirin-820/Hi6290.jpg": {
+      "size_bytes": 8519748,
+      "sha256": "a250de5850f268d43d8849ac24c1bc7ae1da9805815205e63a781abcb2ec1afd"
+    },
+    "images/intel-arrow-lake-compute-tile/arrow-lake-cpu-die-7.82x15.01mm.jpg": {
+      "size_bytes": 2155998,
+      "sha256": "a98d40fb0e8fd6ac0546d375ab383b816baeb27073faa1e2f42f9adb8381f8e3"
+    },
+    "images/intel-arrow-lake-gpu-tile/arrow-lake-GPU-die-2.28x10.15mm.jpg": {
+      "size_bytes": 4085966,
+      "sha256": "2feea3b8ff9e38b814e5ab9a0d15668f45b3cb2bfb8bc623923202104af764cc"
+    },
+    "images/intel-arrow-lake-io-tile/arrow-lake-io-die-2.73x9.04mm.jpg": {
+      "size_bytes": 6587954,
+      "sha256": "13c379574aefcd95e50b0d2b36d95e48a5ad5d7aeed67e10190d7cb79cac6f6e"
+    },
+    "images/intel-arrow-lake-package/arrow-lake.jpg": {
+      "size_bytes": 9254403,
+      "sha256": "9f42ce564569292ae49fbba6c7eee9d59d6ab1ab433c7aab2b2b80fbecb43e46"
+    },
+    "images/intel-arrow-lake-soc-tile/arrow-lake-soc-die-7.98x10.85mm.jpg": {
+      "size_bytes": 20465539,
+      "sha256": "06a130e51da01329988e0acae68e73074045bf720da6cf39703a0bd31d7879c6"
+    },
+    "images/intel-dg2-128-acm-g11/DG2-128-12.18x12.79x0.47mm.jpg": {
+      "size_bytes": 1964493,
+      "sha256": "f932bb63822ea6524cb09bb50a61f58557d2c7f9c7899d28e932b6ae10e0e768"
+    },
+    "images/intel-lunar-lake-base-tile/lunar-lake-base-13.10x16.77.jpg": {
+      "size_bytes": 4819844,
+      "sha256": "58f5f6f01449719beb5e8f422fe3216dadf240ad986d2ba204ac4b5b13a23f33"
+    },
+    "images/intel-lunar-lake-compute-tile/lunar-lake-8.58x16.27.jpg": {
+      "size_bytes": 4417546,
+      "sha256": "8019259e4626610765dfb36c8683416b33d2a8a12cc51935d88a5b79717de5bd"
+    },
+    "images/intel-lunar-lake-platform-tile/lunar-lake-io-3.97x11.51.jpg": {
+      "size_bytes": 2060295,
+      "sha256": "8b70feffdae4466c392c37364af78f81bcc627845253072b99bb2566767ed3e3"
+    },
+    "images/intel-meteor-lake-compute-tile/Meteor-Lake-compute-die-7.93x8.59.jpg": {
+      "size_bytes": 4242826,
+      "sha256": "bc39f27efd49d8231a6673d87833339e9cc93f328c50f89270028dbd219848e6"
+    },
+    "images/intel-meteor-lake-gpu-tile/Meteor-Lake-GPU-die4.20x9.97.jpg": {
+      "size_bytes": 1755617,
+      "sha256": "b76af0cefb81428c1a1510014f1621fc992dfecbac83e9454a5468dcf0bb539e"
+    },
+    "images/intel-meteor-lake-io-tile/Meteor-Lake-io-die2.73x9.04.jpg": {
+      "size_bytes": 1219826,
+      "sha256": "42dae6fc0a144a569a7ff8989999b75070459563710effcdfb7d34451033a71f"
+    },
+    "images/intel-meteor-lake-package/Meteor-Lake.jpg": {
+      "size_bytes": 1653774,
+      "sha256": "ea11d73c3d9a250da37f6867ecc05744e216172698489d1637d343fa81abbfae"
+    },
+    "images/intel-meteor-lake-soc-tile/Meteor-Lake-soc-die9.07x10.67.jpg": {
+      "size_bytes": 19679417,
+      "sha256": "86b3a3b52b7588a3f65c4197847a67445c00f1d1a5f38a182e68601e98c67974"
+    },
+    "images/liauto-m100-ultra/M100U25.51x16.11x0.78mm-shuiying.jpg": {
+      "size_bytes": 10059645,
+      "sha256": "60ae6278c4b1eb087af28d2fca648afb59c761f1553a3ebbe0a9c417c7e32354"
+    },
+    "images/mediatek-dimensity-8200-mt6896/D8200-mt6896z-10.27x8.27x0.09mm.jpg": {
+      "size_bytes": 4813370,
+      "sha256": "250d99b52dd7665d9995f90551849b021c147dc662c0bdb185315a2bc12bb6e5"
+    },
+    "images/mediatek-dimensity-9000-mt6983/D9000-mt6983.jpg": {
+      "size_bytes": 7693444,
+      "sha256": "84222bd34d64899d5d1b71cdb102e95406917af2dcbca67ba98b54c1313a2433"
+    },
+    "images/mediatek-dimensity-9200-mt6985/D9200-mt6985.jpg": {
+      "size_bytes": 9922124,
+      "sha256": "7ac309c450b902dd4ca38468ab7706b162ee30bcafbeadaf2a9034b993fc1dad"
+    },
+    "images/mediatek-dimensity-9300-mt6989/D9300-mt6989.jpg": {
+      "size_bytes": 10058929,
+      "sha256": "8ce41894fef105d6c9264777d8ffa8c52f9b4e0dce84f039e2f3dd1f0f7c6371"
+    },
+    "images/mediatek-dimensity-9400-mt6991/MT6991-mt6991.jpg": {
+      "size_bytes": 11186175,
+      "sha256": "a01386af05e3de0bd47357a2328af6206710f84b90cd0158af4730102be2f52a"
+    },
+    "images/mediatek-dimensity-9500-mt6993/D9500-Dieshot.jpg": {
+      "size_bytes": 14492597,
+      "sha256": "81d2ce5ebdf908ffcf36cef2f3cab443a0b5a22788a3157494995d158b8a3387"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/cores/mediatek-dimensity-9500-mt6993-CPU-big-hi.webp": {
+      "size_bytes": 306912,
+      "sha256": "f9497583b582275484044e154b40f3c3f808f3c7093bb489c42a4aae89c38d08"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/cores/mediatek-dimensity-9500-mt6993-CPU-little-hi.webp": {
+      "size_bytes": 282394,
+      "sha256": "38c88abfe322450768ad78686abb39d21addd292e00e7263053937b238b43fb6"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/cores/mediatek-dimensity-9500-mt6993-CPU-mid-hi.webp": {
+      "size_bytes": 234580,
+      "sha256": "786decb9684303a1dbcff9ac7a9136aa6bde68a7c7c3506c7b54e3f25e394f77"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/cores/mediatek-dimensity-9500-mt6993-GPU-core-hi.webp": {
+      "size_bytes": 312926,
+      "sha256": "774ea70f3b02b8e3c2520a2d3c80904338136c32bf876311041f1bdd62743ace"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/die-hi.webp": {
+      "size_bytes": 5568630,
+      "sha256": "6076a7fda668a01c938de58de8800e84de5453cff73d41763f320d2ac4f8fd74"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-cpu-hi.png": {
+      "size_bytes": 5733,
+      "sha256": "e5d3e1082dfe05df19cb4e3ea694223c0038595ded539c2711b65b19ff45a0b3"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-ddr-phy-hi.png": {
+      "size_bytes": 5645,
+      "sha256": "8729292431d6edebbc540dcb099b55559d5b0af9429c5c2e737f0d210670f0d1"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-gpu-hi.png": {
+      "size_bytes": 5651,
+      "sha256": "6f6eb398a59487579a736e887dfe7da7b339c5fa1e7baf00fd90e38d4361198b"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-isp-hi.png": {
+      "size_bytes": 5693,
+      "sha256": "23f2a1e69596edb09a752574eaae40a12b5615c6a8e417688716447b379cae28"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-modem-hi.png": {
+      "size_bytes": 5527,
+      "sha256": "58f9b3e4adf38fdea12815432f058330d29ac0bb05df7638ad271728dde206b8"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-npu-hi.png": {
+      "size_bytes": 5800,
+      "sha256": "bf7ec57938f80170776947853fb4d48f678538e413292de913482aa36375b197"
+    },
+    "images/mediatek-dimensity-9500-mt6993/analysis/mask-slc-hi.png": {
+      "size_bytes": 5583,
+      "sha256": "8c11bae99ab433787134138d47f1509246246940a03ca75c4a95f4257399e039"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/D9600-Pro-MT6995Z-10.47x12.80x0.15mm.jpg": {
+      "size_bytes": 9519648,
+      "sha256": "2fe1f498262f8a19301afbfb4876ed3f390508a694f494694987389f5315b07c"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/cores/mediatek-dimensity-9600-pro-mt6995-CPU-big-hi.webp": {
+      "size_bytes": 389768,
+      "sha256": "dbbd44a1f5199b919d30b2d610297acd456e47c1352cc44f0f68b70cc6d7e452"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/cores/mediatek-dimensity-9600-pro-mt6995-CPU-little-hi.webp": {
+      "size_bytes": 142834,
+      "sha256": "b9d71aa14bb94f7cf4afdde8394509aba540fdd7295eae7927a2b814542dc54b"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/cores/mediatek-dimensity-9600-pro-mt6995-CPU-mid-hi.webp": {
+      "size_bytes": 160446,
+      "sha256": "b39d08329fc35d1d8fad7f38b06d8dc9c74f56dac44d861e055259d48959bf5e"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/cores/mediatek-dimensity-9600-pro-mt6995-GPU-core-hi.webp": {
+      "size_bytes": 201532,
+      "sha256": "b0f2afc5090ad28149b0eb892ed4a436709178f21e5e7fc856214c16457e1cb5"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/die-hi.webp": {
+      "size_bytes": 3624946,
+      "sha256": "0c8c2b1fa10a22d0cb360b83b253c33c0bbbde264969fa3e2940daf5472138ce"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-cpu-hi.png": {
+      "size_bytes": 17389,
+      "sha256": "0ea34f5e559f2a6ba1dec4d04218745b45c610be98964a43f0314c33898be4a4"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-ddr-phy-hi.png": {
+      "size_bytes": 17628,
+      "sha256": "bf18ae78f60305b6f1cffd68535d815c9d2cc4a22f12c7f7d34aa1ed71e27f17"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-gpu-hi.png": {
+      "size_bytes": 17721,
+      "sha256": "2b498ee8952d9fc6953de1f9d687fb7ea876692b5c75c7e6cec4c33fc2e75c03"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-isp-hi.png": {
+      "size_bytes": 17398,
+      "sha256": "577462ce723864418c629db1cae93299c7a0b6b81dc7652e51d10f52206a1460"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-modem-hi.png": {
+      "size_bytes": 17516,
+      "sha256": "4d341a728bd3da44cde89bad7586f56faf5db913721b72835efe3cd29bb34385"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-npu-hi.png": {
+      "size_bytes": 17352,
+      "sha256": "8570625ca8d1eaca4fbe27c0b1a2e72dc14838d77ea7ab0c0ad4e40c3eeb30b5"
+    },
+    "images/mediatek-dimensity-9600-pro-mt6995/analysis/mask-slc-hi.png": {
+      "size_bytes": 17563,
+      "sha256": "ebcbb2f140f82c93c07c2448cd54bd39ba48d4c0b2cb67ecb080c255a8676e1e"
+    },
+    "images/mediatek-mt9802/mt9802-13.05x7.20x0.16mm.jpg": {
+      "size_bytes": 3801728,
+      "sha256": "a657472579eff7b14c034dde2ef611a1dbe6b1a253181d5aaa985efc5ac7b582"
+    },
+    "images/nvidia-ad1024090/AD102.jpg": {
+      "size_bytes": 7561312,
+      "sha256": "0d9a81f572b3bd640c6223e21f7a06608fbd1bd04e35c3d871f7fd1815499026"
+    },
+    "images/nvidia-ad103/AD103-15.59x24.76.jpg": {
+      "size_bytes": 7966859,
+      "sha256": "b9babb32374007971fe204701d827ad1a115600c32d3ae8933ca38c17a2d1efd"
+    },
+    "images/nvidia-ad103/extras/Dieshot-AD103-15.59x24.76.jpg": {
+      "size_bytes": 11971433,
+      "sha256": "9fb9cbbc3140f616c54cbc4151fb6a83c0f9237c09017ec71e9a4a9016fc1236"
+    },
+    "images/nvidia-ad107/AD107-12.66x12.85x0.74mm.jpg": {
+      "size_bytes": 15745452,
+      "sha256": "92e3a38bc3ae41d69cef84ea532687f9f9620b296859781359716a8d205c0ad0"
+    },
+    "images/nvidia-ga100/GA100.jpg": {
+      "size_bytes": 4336540,
+      "sha256": "140e491049055637807833d8863eb966dddd1194fc7ae5efcc7a89699f5ee107"
+    },
+    "images/nvidia-ga100/extras/CoWoS-interposer.jpg": {
+      "size_bytes": 4633993,
+      "sha256": "e34717286c75748eebafec698e88281b47523ffac8c67cd7b2ccbc92eee3e96d"
+    },
+    "images/nvidia-ga100/extras/HBM-dram-die.jpg": {
+      "size_bytes": 2744089,
+      "sha256": "887b4caae77515dbee961e80cd7b29abd56378973fc09ec122aa8f4f986c98f7"
+    },
+    "images/nvidia-ga100/extras/HBM-dummy-die.jpg": {
+      "size_bytes": 4580389,
+      "sha256": "074854a87ab52d34690e85ac6696dbbcd2cb4e467cbdc6549527c846f88a56be"
+    },
+    "images/nvidia-ga100/extras/HBM-logic-base-die.jpg": {
+      "size_bytes": 3084329,
+      "sha256": "53b6a0f7d143c8c2d4f71607b7e95471b086ba2ac1091f35ab7ebb4668413795"
+    },
+    "images/nvidia-gb10/GB102in1.jpg": {
+      "size_bytes": 7560864,
+      "sha256": "411ad45d779c5bf88812f19d2917df946342e509e2c8ec58c2b461908b4c3078"
+    },
+    "images/nvidia-gb10/extras/GB10GPU.jpg": {
+      "size_bytes": 5669120,
+      "sha256": "132595b0072c69bee2a744a432464921f5814cb66861a314564a8f05bb0c8494"
+    },
+    "images/nvidia-gb10/extras/gb10socshuiying.jpg": {
+      "size_bytes": 8965560,
+      "sha256": "137e876ef42fabdfea0ddea524c846b158c9a0c0f49056b43919aeeac08af380"
+    },
+    "images/nvidia-gb2025090/GB202.jpg": {
+      "size_bytes": 10527526,
+      "sha256": "398cb64e88bf1cfd76af9abf63a81918135a729d01001b524c128c50f6e57931"
+    },
+    "images/nvidia-nvlink3-lr10/NVLink3-LR10.jpg": {
+      "size_bytes": 2405127,
+      "sha256": "a83530cfc3cc4477da9e2f98bd14c7c55ef57bc8025b427c823b02ba235cd346"
+    },
+    "images/nvidia-thor/Thor.jpg": {
+      "size_bytes": 4808087,
+      "sha256": "bb4a27edd1c4b7d2a7e3be01b3c6dd0fd211d346e977a807bcf7f88f4d775aa0"
+    },
+    "images/qualcomm-7gen4/7gen4-sm7750-8.60x8.18.jpg": {
+      "size_bytes": 1960210,
+      "sha256": "eee1030dfc7b50f7a8702143a9b2e274ff3854a164b02bf9ebdd7bca8ea664e9"
+    },
+    "images/qualcomm-8elite-extreme-gen6sm8975/SM8975.jpg": {
+      "size_bytes": 11075755,
+      "sha256": "aacd3f8dd75a77e44760f2e27ade2da4331ea1d9bdcd8365d914096caf74a55c"
+    },
+    "images/qualcomm-8elite-extreme-gen6sm8975/analysis/cores/qualcomm-8elite-extreme-gen6sm8975-CPU-big-hi.webp": {
+      "size_bytes": 474878,
+      "sha256": "ba5500fd89dabfbf8731447b5db8ac562be8097f12ce1d265c5686847448e56e"
+    },
+    "images/qualcomm-8elite-extreme-gen6sm8975/analysis/cores/qualcomm-8elite-extreme-gen6sm8975-CPU-little-hi.webp": {
+      "size_bytes": 297176,
+      "sha256": "90e7db68cdc4ecc82ef155c1c56e66b878ebfbeabf09e5517f5ef0f13603d2c3"
+    },
+    "images/qualcomm-8elite-extreme-gen6sm8975/analysis/cores/qualcomm-8elite-extreme-gen6sm8975-CPU-mid-hi.webp": {
+      "size_bytes": 259574,
+      "sha256": "e5c87a6b24095bc0cdb88d6a50dd32556a239a666ca2d70107be20486527d0db"
+    },
+    "images/qualcomm-8elite-gen5sm8850/8EliteG5 Dieshot.jpg": {
+      "size_bytes": 9664433,
+      "sha256": "f9400eebe7e2682fc7e1b8b8c83ff5abae796772cdb8b943d4548c5ace9a58f1"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/cores/qualcomm-8elite-gen5sm8850-CPU-mid-hi.webp": {
+      "size_bytes": 207722,
+      "sha256": "ad135ca98d39b6874281fbe2e705e1edc14e9dfa7e342fd28e254a8e3f9d532a"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/die-hi.webp": {
+      "size_bytes": 4301846,
+      "sha256": "dfca22240f210c1073a8b95f832baf9ef4aea4ecaa20b73ba6b47eb88286bd52"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/mask-cpu-hi.png": {
+      "size_bytes": 17248,
+      "sha256": "48577b65a42031d78eeb8095d7ebf5859990dc17b2c66ec0161a93aae78f2f4f"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/mask-gpu-hi.png": {
+      "size_bytes": 17333,
+      "sha256": "e0e42c682e820942a23b0d0b15c5039719a136796cc211e5027ce2c23ff0fcc0"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/mask-isp-hi.png": {
+      "size_bytes": 17434,
+      "sha256": "99f78ddee41b50b1ada206c22bab4937de2e01640c0d5642c8cdab930ca56edb"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/mask-modem-hi.png": {
+      "size_bytes": 17424,
+      "sha256": "e36b9605b719e516b3640067043f56c2443e027e042fec5b2bcfda6dc9eb10da"
+    },
+    "images/qualcomm-8elite-gen5sm8850/analysis/mask-npu-hi.png": {
+      "size_bytes": 17599,
+      "sha256": "c95993949bc96b4322949c4ccc11212e8f72767c99a5d07e5f8f767ad09bb02e"
+    },
+    "images/qualcomm-auto-qam8797/QAM8797-16.35x24.12mm.jpg": {
+      "size_bytes": 9210076,
+      "sha256": "3404b76e26533b795b87d3b2614f8d376f80b89f732dc8c579f571323729a1cc"
+    },
+    "images/qualcomm-modem-sdx55m/SDX55M.jpg": {
+      "size_bytes": 9609830,
+      "sha256": "ddaafa3f1fe51c537d474c334f7cf87f85ebcb08c64083c728371133df3d2050"
+    },
+    "images/qualcomm-modem-sdx65m/SDX65M.jpg": {
+      "size_bytes": 7227759,
+      "sha256": "d5ed8bba30cec80e80ba2eb9c75158d31b285aab9a6610d63400af90fc273590"
+    },
+    "images/qualcomm-modem-sdx70m/SDX70M 4.54x5.95mm.jpg": {
+      "size_bytes": 9302698,
+      "sha256": "b94d64dab66391cb6a760a90060311b5807400155b5abe8bc26d5e3bcc55c2f1"
+    },
+    "images/qualcomm-snapdragon-778gsm7325/SD778G sm7325.jpg": {
+      "size_bytes": 15544510,
+      "sha256": "47e9197e96dff39e3055c42c62b7c17b8143dc65a55f80245e69b0bf973df5bf"
+    },
+    "images/qualcomm-snapdragon-7gen38sgen3sm7675sm8635/8S.jpg": {
+      "size_bytes": 6131940,
+      "sha256": "07ac2765cf0aa534e3db63a0b9a58848d1a5205b4a7df8a1a2173d723f54ee24"
+    },
+    "images/qualcomm-snapdragon-7gen3sm7550/SD7gen3 sm7550 6.43x8.58.jpg": {
+      "size_bytes": 13396060,
+      "sha256": "4672caf1a2c6a9accc18a611cda69538bf531635e5de936b25e4240c69a73c32"
+    },
+    "images/qualcomm-snapdragon-865/865 sm8250.jpg": {
+      "size_bytes": 7248863,
+      "sha256": "b80faa1a20832458f91a70ea9d00040fd5f0ff148b8cabfccd2bcd60b78c8896"
+    },
+    "images/qualcomm-snapdragon-8cxgen1sc8180/SQ1.jpg": {
+      "size_bytes": 6924240,
+      "sha256": "20bd2f55be6e304145e89c5efe111cab5d7fcd50afb18774fa7cfdef7e30544b"
+    },
+    "images/qualcomm-snapdragon-8elitesm8750/SM8750shuiying.jpg": {
+      "size_bytes": 13261532,
+      "sha256": "3971b508f67ba7a8c3109652fe575e7fbbd1a522014b7b72a703693c4b270633"
+    },
+    "images/qualcomm-snapdragon-8gen1sm8475/SM8475.jpg": {
+      "size_bytes": 7695645,
+      "sha256": "46cc1eb42afc3c0abca39951012d29fcc355684a0d161cb370c6031d0861b502"
+    },
+    "images/qualcomm-snapdragon-8gen2sm8550/sm8550Dieshot.jpg": {
+      "size_bytes": 10683687,
+      "sha256": "6f706a19dd085d669c4f820f3ef6a9aad69271f231c1f6c9b4b3d96a6f0c0a50"
+    },
+    "images/qualcomm-snapdragon-8gen3/SM8650.jpg": {
+      "size_bytes": 9832514,
+      "sha256": "dc4041af9f05724283ddd058e021bd9abe7430ac7cf2f692e53e82a61a97adaf"
+    },
+    "images/qualcomm-snapdragon-8gen5sm8845/8Gen5.jpg": {
+      "size_bytes": 8865321,
+      "sha256": "49a65485cc9a2145502fcd50adfe339b7df485fb96ccc375dead45969934b9f4"
+    },
+    "images/qualcomm-snapdragon-8sgen4sm8735/8sGen4.jpg": {
+      "size_bytes": 5947807,
+      "sha256": "684d789bd6233869d456e46bdbe170322f244bf543a15a6c92ef3a73ae6aa5d2"
+    },
+    "images/qualcomm-snapdragon-wear-w5gen1-w5100/Wear 5100 sw5100.jpg": {
+      "size_bytes": 5442442,
+      "sha256": "c5abd19a34fdecf2c393e1a8502b32298eea2537485f5db0df63d3b9d87f1fa7"
+    },
+    "images/qualcomm-snapdragon-x-elitex-plusx1e/XEDieshoty.jpg": {
+      "size_bytes": 8936957,
+      "sha256": "6b7f4b61c8e44bb9277dec5b9d1c914f4b6d65e6d5e2a7c3c23502e930ba2220"
+    },
+    "images/qualcomm-snapdragon-xr2-gen2-sxr2230p/SXR2230P.jpg": {
+      "size_bytes": 11917198,
+      "sha256": "d766d74cc69cd18217c11cbf825a17ad7a63e1de5dcb855fc491b22d5bfc0767"
+    },
+    "images/xiaomi-xring-o1/Xring-O1.jpg": {
+      "size_bytes": 8263243,
+      "sha256": "0d5af74f3ef9527a939c12a40d16bf0d7ae885fb195347b2fe9c3421da88e717"
+    },
+    "images/xiaomi-xring-o1/analysis/cores/xiaomi-xring-o1-CPU-big-hi.webp": {
+      "size_bytes": 285010,
+      "sha256": "1d96604143b4f98ca458e2dd216bd855cc0b728cc9c9194f762028b063579786"
+    },
+    "images/xiaomi-xring-o1/analysis/cores/xiaomi-xring-o1-CPU-mid-hi.webp": {
+      "size_bytes": 178748,
+      "sha256": "448f9e68073058ade4649a73f01845e4a7b479a532fb045fa588956a722cbf82"
+    },
+    "images/xiaomi-xring-o1/analysis/cores/xiaomi-xring-o1-GPU-core-hi.webp": {
+      "size_bytes": 159126,
+      "sha256": "2c723024e0264fab4e6bc423eaa888389c4fcb6a789aa3ff4711a71960748c07"
+    },
+    "images/xiaomi-xring-o1/analysis/cores/xiaomi-xring-o1-NPU-core-hi.webp": {
+      "size_bytes": 188426,
+      "sha256": "bfefd6044575fa61b91a756a7df10603ec3b51f57b9fce398e27e0d546359643"
+    },
+    "images/xiaomi-xring-o3/Dieshot-V1-Xring-O3-12.81x10.80x0.16mm.jpg": {
+      "size_bytes": 19952865,
+      "sha256": "70d5ba8291892f63da6038461e7732d5bc5a5c273a5f1e2ec893093e3c3d8423"
+    },
+    "images/xiaomi-xring-o3/analysis/cores/xiaomi-xring-o3-CPU-big-hi.webp": {
+      "size_bytes": 517944,
+      "sha256": "d0a8d547f56ff7c800d9ff38d34deacd32a1dff0f9d05286c4a91b7229454b2f"
+    },
+    "images/xiaomi-xring-o3/analysis/cores/xiaomi-xring-o3-CPU-little-hi.webp": {
+      "size_bytes": 206024,
+      "sha256": "524ccd63ab453df612fcf9adb8e11337bf31b3d2908994a80d85c1a18ea3b90f"
+    },
+    "images/xiaomi-xring-o3/analysis/cores/xiaomi-xring-o3-CPU-mid-hi.webp": {
+      "size_bytes": 337148,
+      "sha256": "887fd7c2b0440d774c6866546a0e585652908b94674740286e1babb847035239"
+    },
+    "images/xiaomi-xring-o3/analysis/cores/xiaomi-xring-o3-GPU-core-hi.webp": {
+      "size_bytes": 283784,
+      "sha256": "11b9f6ceb794ad313ef66efdeec17f96a680ba0b8ab17e6f0777eb8bc6c6cbd0"
+    },
+    "images/xiaomi-xring-o3/analysis/cores/xiaomi-xring-o3-NPU-core-hi.webp": {
+      "size_bytes": 542502,
+      "sha256": "460c29620206be5d15e4d62576250d45180e175d276bf9e9ce5dc0dc9c109467"
+    },
+    "images/xiaomi-xring-o3/analysis/die-hi.webp": {
+      "size_bytes": 4520806,
+      "sha256": "6e3b468261007c5e2042f5f4ca4818385ed4d466186b20353fbb64e9dd924881"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-cpu-hi.png": {
+      "size_bytes": 16905,
+      "sha256": "ced1c5b4d96c71420e4761d17b0e3ee70a57cfcc663478b01806da4821801712"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-ddr-phy-hi.png": {
+      "size_bytes": 16887,
+      "sha256": "d96fa345e4fbf10267c91456477eb8c255d8df3dfa7689bd16ed863798389980"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-gpu-hi.png": {
+      "size_bytes": 17154,
+      "sha256": "cb0ef75c722e35c4a65f050b819ef87c3b542194c81298161803e9f60c6ae3ce"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-isp-hi.png": {
+      "size_bytes": 16849,
+      "sha256": "d4d500bd18e0e02da629656cd5f57fab73991e36a544eb6d69b43978a7cf0bc7"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-npu-hi.png": {
+      "size_bytes": 16793,
+      "sha256": "6e22754a1bca9456637ee0ae27982346e184bc263b28230fdb3ba59684056fba"
+    },
+    "images/xiaomi-xring-o3/analysis/mask-slc-hi.png": {
+      "size_bytes": 16986,
+      "sha256": "aebb7dd4e949f663efb1627d6bc2db8d27df078352e030b729f4e98b4a28a1f9"
+    },
+    "images/xilinx-versal-ai-core/Xilinx-Versal-AI-Core-17.72x25.42.jpg": {
+      "size_bytes": 3265782,
+      "sha256": "bd8fa51888844af4efa467c1dc472ff68934a6001931afe9defb59ea82bb8f50"
+    },
+    "kurnal_free_reports_breakdown.json": {
+      "size_bytes": 71162,
+      "sha256": "12b585d033e5d8a1d21a8d034b730d2b34d4be6267dc24971ed7d3837f59d39b"
+    },
+    "kurnal_tsmc_dieshots.json": {
+      "size_bytes": 244971,
+      "sha256": "6aadba43c6c1918a963e1578200bc36ae25e41a6ca265360c7faf7d8f7d288b3"
+    },
+    "reports/A19Pro-Report-analyzeV1.pdf": {
+      "size_bytes": 10728442,
+      "sha256": "dcdd6984a668c8eac2effa8391255d8c058419ee779b3c970214859ca04c9651"
+    },
+    "reports/AppleC1+N1.pdf": {
+      "size_bytes": 2942683,
+      "sha256": "e98d70be76e9873b6833fd5699ec43d351609ace4618dca9adeeade8411aee26"
+    },
+    "reports/D9500-V1.pdf": {
+      "size_bytes": 9874520,
+      "sha256": "fe5ffc276ac0374c48e05c02b6ace20e48620f79cd8034f6a0d5f07d0906dd9a"
+    },
+    "reports/Li-auto-M100Ultra-OnChip.pdf": {
+      "size_bytes": 2709625,
+      "sha256": "a9aa8388592f1a68300d5a641a66f3290294848269ada07aeb09660e9ef3167f"
+    },
+    "reports/NVIDIAGPUSM.pdf": {
+      "size_bytes": 8409684,
+      "sha256": "73fdfb26d4916e6aa2388eb8509be2ac5c6b01a4bdbed0d3282dbc857ad5debd"
+    }
+  }
+}

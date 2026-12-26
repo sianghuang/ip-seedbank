@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_jetson_orin_datasheet",
+  "title": "NVIDIA Jetson AGX Orin Series Datasheet & Technical Brief (GA10B / CC 8.7)",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnXOblAgPi4Be-zqNHgK47_tJyrAcgrM6tGTLeGF4NRZKXgCmQG0ydmOix-uE94SNh-PY4fvzFyUmSUot4XWImQYUZQA8D_dr6hMckOsuZPslaxnv9MGbk7humZ1fkl8E_DA2GCwAULuLOo93COPr129hzvkMvCcaTqRsRD9kVIySRzuDNkpLQ_TNnApb--mY6qUDc4bpxcI-gHgdLPLYlNBDFuXI=",
+  "published_date": "2022",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official NVIDIA Jetson AGX Orin datasheet: 12x Cortex-A78AE + 16-SM Ampere GA10B (CC 8.7) GPU with 192 KB L1/Shared per SM and 64 max warps/SM.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "gpu_arch_name", "value": "NVIDIA Ampere Embedded (GA10B / CC 8.7)", "unit": null, "confidence": "confirmed", "evidence": "Jetson AGX Orin datasheet"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "2 GPC / 8 TPC / 16 SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "confidence": "confirmed", "evidence": "2,048 CUDA cores / 16 SMs = 128/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 warp schedulers/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "l1_shared_kb_per_cu", "value": 192, "unit": "KB", "qualifier": "192 KB unified L1/Shared (max 164 KB shared; CC 8.7)", "confidence": "confirmed", "evidence": "CUDA CC 8.7 & Orin datasheet: 192 KB unified L1/Shared"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "tensor_matrix_units_per_cu", "value": "4 Gen-3 Tensor Cores", "unit": "units", "confidence": "confirmed", "evidence": "64 Tensor Cores / 16 SMs = 4/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "rt_units_per_cu", "value": 1, "unit": "units", "confidence": "confirmed", "evidence": "1 Gen-2 RT Core/SM physically present"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_orin_ga10b", "metric": "max_threads_per_cu", "value": 2048, "unit": "threads", "confidence": "confirmed", "evidence": "64 warps / 2,048 threads per SM (CC 8.7)"}
+  ]
+}

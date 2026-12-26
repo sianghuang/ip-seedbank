@@ -1,0 +1,21 @@
+{
+  "source_id": "chips_and_cheese_amd_zen5",
+  "title": "Chips and Cheese: AMD Zen 5 Microarchitecture Deep Dive",
+  "publisher": "Chips and Cheese",
+  "authors": ["Chester Lam"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRPavaKCKu8hZgf4r-pTTUK65fANPcyklJ3SRAoz3ZQUC0lBWZLr-Wq5foUVSNO0JyKNVB07MMNR8StD2Kb9zKHSp3x0X1_-zvZq-iucJ1GkSCxrtxo4sEo8Cxgiqv1-jdXKSomrT3hbcraCO5GWNcWdHYbjRff_JQvrpSH06Wfo3QqA==",
+  "published_date": "2024",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Microbenchmark verification of Zen 5 schedulers (88 Int / 76 FP / 58 Mem), 104-entry Store Queue, 16K L1 BTB + 8K L2 victim BTB, and 124 outstanding L1 misses.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "scheduler_int_entries", "value": "88 Int + 58 Mem", "unit": "entries", "confidence": "measured", "evidence": "Zen 5 splits Int math scheduler (88) and Memory/AGU scheduler (58)"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "scheduler_fp_entries", "value": 76, "unit": "entries", "confidence": "measured", "evidence": "76-entry FP/Vec math scheduler"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "stq_entries", "value": 104, "unit": "entries", "confidence": "measured", "evidence": "104-entry Store Queue"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "ldq_entries", "value": 124, "unit": "entries", "qualifier": "Up to 124 outstanding L1 misses tracked (cf. ServeTheHome 64-entry documented LDQ)", "confidence": "measured", "evidence": "Tracks up to 124 outstanding L1 misses"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "scheduler_int_entries", "value": "88 Int + 58 Mem", "unit": "entries", "confidence": "measured", "evidence": "Same Zen 5 scheduler architecture"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "scheduler_fp_entries", "value": 76, "unit": "entries", "confidence": "measured", "evidence": "76-entry FP scheduler"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "stq_entries", "value": 104, "unit": "entries", "confidence": "measured", "evidence": "104-entry Store Queue"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_id": "phoronix_apple_m4_armv9_sme",
+  "title": "Phoronix: Apple M4 ARMv9.2-A & SME/SME2 Compiler/ISA Disclosures",
+  "publisher": "Phoronix",
+  "authors": ["Michael Larabel"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4HW-U0a4j-BUevC_9VXWIyZ6x_V7Bx6eCKExebN8mpvXKhEgpve_ulbHRczvYCSLCtD40eAoeJAgAzjmzm2YHS7HapSJis_BECx6RYE9gXQ5ijy9RbMGAo4Vgnp-iaGQZ4jJKjxAohiBujYYFSgi",
+  "published_date": "2024-05",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Phoronix coverage of LLVM/compiler disclosures confirming Apple M4/A18 adopts ARMv9.2-A with SME/SME2 while omitting SVE/SVE2.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_p", "metric": "isa", "value": "ARMv9.2-A + SME/SME2 + AMX (no SVE)", "unit": null, "confidence": "confirmed", "evidence": "Phoronix/LLVM M4 ISA disclosure: ARMv9.2-A with SME/SME2, no SVE/SVE2"},
+    {"target_type": "cpu_uarch", "target_id": "apple_m4_a18_e", "metric": "isa", "value": "ARMv9.2-A + SME/SME2", "unit": null, "confidence": "confirmed", "evidence": "M4/A18 E-cores support ARMv9.2-A + SME/SME2"}
+  ]
+}

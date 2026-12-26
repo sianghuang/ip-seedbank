@@ -1,0 +1,15 @@
+{
+  "source_id": "chips_and_cheese_intel_xe2",
+  "title": "Chips and Cheese: Intel Xe2 (Lunar Lake / Battlemage) GPU L1/SLM Block Analysis",
+  "publisher": "Chips and Cheese",
+  "authors": ["Chester Lam"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhHETdyQU2q5yGluDLc_rIy2kcGUtdwZ1kXzi26x9MUGWWA8nxS9G_ON8yM5ibYQISI-kRKia8VselKEATjSuRdGgoTl2yXCD7ouV49nopJYieLYYN3-GD_U_1fF__7WTrGshDs8SwVJxp5i7A-LvWrvOwT017-2J8YSPd-zj5OpL6tI3QlTV2-_9Ueh3RSUNJuziE4zD0C9Z5-fk=",
+  "published_date": "2024",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Independent microbenchmark analysis of Intel Xe2-Core memory hierarchy noting 256 KB physical L1/SLM block vs 192 KB official Lunar Lake Xe2-LPG disclosure.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "intel_xe2_lpg", "metric": "l1_shared_kb_per_cu", "value": 256, "unit": "KB", "qualifier": "256 KB physical L1/SLM block measured on Xe2/Battlemage by C&C (cf. 192 KB Lunar Lake spec)", "confidence": "measured", "evidence": "Chips and Cheese Xe2 L1/SLM block analysis"}
+  ]
+}

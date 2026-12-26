@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_whitepaper_ampere_ga102",
+  "title": "NVIDIA Ampere GA102 GPU Architecture Whitepaper",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb3LqQMoX9p0c0paFpgB3vltO0IidO0TYyfcn8wCpJGRKNKC3rMsdwrWbmLQR8F0gGyjVvCX5x_fRm3iLkp4sZAcJyFlnzxsEvVTo1tn_FjxfOOtoIj_usWByS7ed2CnC6h3hO_66E7ZuQMIgFkUpv5ge5oz_YDUyRAtvAXcDNuGznzQwJcGIZ6axQ8hlMdDkDiw==",
+  "published_date": "2020-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA Ampere GA102 consumer architecture whitepaper.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "gpu_arch_name", "value": "NVIDIA Ampere Graphics (GA102 / CC 8.6)", "unit": null, "confidence": "confirmed", "evidence": "GA102 whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "84 full / 82 active SMs on RTX 3090"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "qualifier": "64 dedicated FP32 + 64 dual FP32/INT32 per SM; 2 FP64 (1:64)", "confidence": "confirmed", "evidence": "Doubled FP32 throughput via dual FP32/INT32 datapath"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 SMSPs / warp schedulers per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "l1_shared_kb_per_cu", "value": 128, "unit": "KB", "qualifier": "128 KB unified L1/Shared (max 100 KB shared)", "confidence": "confirmed", "evidence": "128 KB unified L1/Shared per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "tensor_matrix_units_per_cu", "value": "4 Gen-3 Tensor Cores (TF32/BF16 + sparsity)", "unit": "units", "confidence": "confirmed", "evidence": "4 Gen-3 Tensor Cores/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "rt_units_per_cu", "value": 1, "unit": "units", "confidence": "confirmed", "evidence": "1 Gen-2 RT Core/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_ampere_ga102", "metric": "max_threads_per_cu", "value": 1536, "unit": "threads", "confidence": "confirmed", "evidence": "48 warps / 1,536 threads per SM (CC 8.6)"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source_id": "amd_hotchips_zen4_avx512",
+  "title": "Hot Chips / AMD Software Optimization Guide — Zen 4 (Pub #57647) & Zen 5 (Pub #58455) AVX-512 & Family Mapping",
+  "publisher": "AMD (Hot Chips)",
+  "authors": ["AMD"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED6pYzyX7dbCrcUrbA1Aqiemxfv9HYU-3x-yA4IcZf1I60-eeMKT2WzrmBsqRSkaEfhKOBl6iD-Dx_RM29F0X60PkWJQ6wWyzm73CAmpxBC5wBgR4adPogkzXzFgyjam4mxM4SR_J3cpgZRtFOe_AGihXlM0djSU33pDWJcx7YNF0KGpVks2Vn-FHhx3V0y-OwF5KWubRiM1kPyS3UBttDXRbaFxEf8QiY505t_ZZGNpzx7bwPMiwFvlfG1Jshcw==",
+  "published_date": "2023",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Confirms Zen 4 double-pumped 256-bit AVX-512 execution and official AMD SOG Family 19h/1Ah mappings.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "simd_width_bits", "value": 256, "unit": "bits", "qualifier": "256-bit wide datapath double-pumping 512-bit AVX-512 over 2 cycles", "confidence": "confirmed", "evidence": "Hot Chips Zen 4 AVX-512 slide"}
+  ]
+}

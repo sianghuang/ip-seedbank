@@ -1,0 +1,15 @@
+{
+  "source_id": "servethehome_qualcomm_sm8975",
+  "title": "ServeTheHome: Qualcomm Snapdragon 8 Elite Extreme Gen 6 (SM8975) Cache & LPDDR6 Coverage",
+  "publisher": "ServeTheHome",
+  "authors": ["ServeTheHome"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECRWz5GdTdc4dB7V9_WwO5gs_ak-sPZZvf3ds1U4sA8X-ygtsR_e_X3H8Avfe-u1ItuJoP0-YTNx4a1EuczdzRAH_71GFIA7RY607xALjnELnHIvWkAxP4svpziMRBVHxWMIlBz_CfQFm582tWTQvCDh9bicdzFXXgJLWo5dd1Sri4enM-XdXnFyAJiwsc1ehtkv3r3ShL-72JmmmMii5nAooXGz2sIR_f2QLyNcnbnOhPKbQ=",
+  "published_date": "2026-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "ServeTheHome launch coverage of Qualcomm Snapdragon 8 Elite Extreme Gen 6 (SM8975) 16 MB L2, 8 MB LLC/SLC, 18 MB Adreno HPM, and 96-bit LPDDR6/LPDDR5X bus.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cache_and_memory", "value": "16 MB total L2 + 8 MB LLC/SLC; 96-bit (4x24-bit) LPDDR6/LPDDR5X @ 5300 MHz (127.2 GB/s); 18 MB Adreno HPM", "unit": null, "confidence": "confirmed", "evidence": "ServeTheHome Snapdragon 8 Elite Extreme Gen 6 (SM8975) coverage"}
+  ]
+}

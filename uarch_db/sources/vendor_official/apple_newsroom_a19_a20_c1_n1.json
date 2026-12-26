@@ -1,0 +1,28 @@
+{
+  "source_id": "apple_newsroom_a19_a20_c1_n1",
+  "title": "Apple Newsroom Official Announcements (A19 Pro, A20 Pro, Apple C1/C1X, Apple N1)",
+  "publisher": "Apple Inc.",
+  "authors": ["Apple Newsroom"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaR8qBbIabHNRrJFXkEceS4C-EkQH5545t2c1ddrtS2_X3hgYCy9H0aLdq4J24qbeF_wDstdYudXn0NupiS2FDgnxRMjxJR4_w67F-QgSFH1ORebIZj700ykj8OJSw2sCFhQD8_GyU6TKMxVAcFA1o0yVuSKxTdAbLnD1AvTnb_m2suJc9ypoMjjAMGTe_vfVo",
+  "published_date": "2026-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official Apple Newsroom disclosures for A19 Pro (2025), A20 Pro (2026), Apple C1 5G modem (2025), and Apple N1 wireless networking SoC (2025).",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "isa", "value": "ARMv9.2-A + SME/SME2 + AMX", "unit": null, "confidence": "confirmed", "evidence": "A19 Pro 6-core CPU (2P+4E) carrying ARMv9.2-A + SME2/AMX"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Apple P-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "isa", "value": "ARMv9.2-A + SME/SME2 + AMX", "unit": null, "confidence": "confirmed", "evidence": "A19 Pro E-core ARMv9.2-A"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Apple E-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a20_p", "metric": "isa", "value": "ARMv9.2-A+ + SME2", "unit": null, "confidence": "confirmed", "evidence": "A20 Pro 2 'Super' cores (+20% CPU vs A19 Pro); internal ROB/decode undisclosed"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a20_p", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Apple Super P-core OoO"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a20_e", "metric": "isa", "value": "ARMv9.2-A+", "unit": null, "confidence": "confirmed", "evidence": "A20 Pro 4E cores"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a20_e", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Apple E-core OoO"},
+    {"target_type": "chip", "target_id": "apple-a20-pro", "metric": "official_highlights", "value": "6-core CPU (2 Super + 4E, +20% vs A19 Pro), 7-core GPU (+40% rendering, FP8 Neural Accelerators/core), 32-core Neural Engine (dual 16c), +50% memory bandwidth", "unit": null, "confidence": "confirmed", "evidence": "Apple Newsroom Sep 2026 A20 Pro announcement"},
+    {"target_type": "chip", "target_id": "apple-n1-338s01212", "metric": "wireless_standards", "value": "Wi-Fi 7 (802.11be, 2x2 MIMO), Bluetooth 6.0, Thread", "unit": null, "confidence": "confirmed", "evidence": "Apple Newsroom N1 wireless networking SoC announcement"},
+    {"target_type": "gpu_uarch", "target_id": "apple_gpu_g13_g19", "metric": "gpu_arch_name", "value": "Apple GPU TBDR Family (G11P–G19 / Dynamic Caching + Neural Accelerators)", "unit": null, "confidence": "confirmed", "evidence": "Apple Silicon TBDR GPU cores; A17/M3 added Dynamic Caching + HW RT; A19/A20 added per-core Neural Accelerators"},
+    {"target_type": "gpu_uarch", "target_id": "apple_gpu_g13_g19", "metric": "compute_unit_type", "value": "Apple GPU Core", "unit": null, "confidence": "confirmed", "evidence": "128 FP32 ALUs per GPU core across M1–M4 / A14–A19 lineage"},
+    {"target_type": "gpu_uarch", "target_id": "apple_gpu_g13_g19", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "confidence": "confirmed", "evidence": "128 FP32 ALUs per Apple GPU core (8 EUs x 16 ALUs)"},
+    {"target_type": "gpu_uarch", "target_id": "apple_gpu_g13_g19", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "Apple Metal SIMD-group width = 32 threads"}
+  ]
+}

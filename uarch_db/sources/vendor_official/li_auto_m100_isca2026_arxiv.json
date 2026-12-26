@@ -1,0 +1,15 @@
+{
+  "source_id": "li_auto_m100_isca2026_arxiv",
+  "title": "M100: An Orchestrated Dataflow Architecture Powering General AI Computing (arXiv:2604.17862, ISCA 2026 Industry Track)",
+  "publisher": "Li Auto (ISCA 2026 arXiv)",
+  "authors": ["Li Auto Silicon Architecture Team"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQYjt1Vih1PF8QdICgYzKq6P-q3t4fqDmRiaIfJ1UyG7sH-FEEwSwQOMzn0CYAM_hI3sV8QDAN-JR8IItlASHzjA5eULbw3b488TAHa8eBY0yTEPZe",
+  "published_date": "2026-04",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "ISCA 2026 Industry Track paper documenting Li Auto M100 Orchestrated Dataflow NPU (56 TPBs with 8x64 TCU + CVU + 2 MiB HBSM each, 32 MiB central SRAM, 4x SiFive X280 CCB control cores, ICB/DRB/2D Mesh).",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "liauto-m100-ultra", "metric": "npu_architecture", "value": "Orchestrated Dataflow NPU: 14 TPB clusters x 4 = 56 TPBs (each: 8x64 MAC TCU + CVU + 2 MiB HBSM = 112 MiB local SRAM) + CCB (32 MiB central SRAM + 4x SiFive X280 RISC-V vector CPUs); ICB + DRB + 2D Mesh; INT8/FP8/FP16", "unit": null, "confidence": "confirmed", "evidence": "arXiv:2604.17862 (ISCA 2026 Industry Track)"}
+  ]
+}

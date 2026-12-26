@@ -1,0 +1,15 @@
+{
+  "source_id": "li_auto_m100_automotive_press",
+  "title": "Li Auto M100 / Mach 100 Automotive Press & Technical Summary (TOPS, Transistors & LPDDR5X BW)",
+  "publisher": "SBD Automotive",
+  "authors": ["SBD Automotive"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbLK2qAhWPx5IZoQ2vvK37aHE3rXcUNb6Xz01yQFkOVh_dFbihaXKIJLiRaRtcXm9SjUGA0OhSuO_vHyKf1KqO5ZI3jAr_QXgPnn5wP6GzHxu8qUx1HuuqTOdm9KCYCFAEhdkDrw==",
+  "published_date": "2026",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Reports Li Auto M100 single-chip 1,280 TOPS (~82% utilization), ~45B transistors, and 273 GB/s LPDDR5X bandwidth (note: Kurnal PDF states LPDDR5).",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "liauto-m100-ultra", "metric": "peak_tops_and_memory", "value": "1,280 TOPS single-chip (~82% utilization; 2,560 TOPS dual-chip), ~45B transistors, 8-ch 256-bit LPDDR5X @ 273 GB/s", "unit": null, "confidence": "estimated", "evidence": "Automotive press coverage of Li Auto M100"}
+  ]
+}

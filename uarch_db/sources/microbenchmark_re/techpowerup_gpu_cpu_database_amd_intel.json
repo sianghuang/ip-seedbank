@@ -1,0 +1,20 @@
+{
+  "source_id": "techpowerup_gpu_cpu_database_amd_intel",
+  "title": "TechPowerUp Hardware Database — AMD APUs/CCDs/RDNA & Intel Meteor/Lunar/Arrow Lake/DG2 Specs",
+  "publisher": "TechPowerUp",
+  "authors": ["TechPowerUp Database"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUttAVUdl5eERH6tYKhlnexOaOh2hiE0bTi7dFVY3PuMP6-KQVn6JjWgt3O79-BqkyYtasTZVO-tXOX3PusSdZsX-jSryAc3X_OwprWmRAJ_IIqj18JApk-oKuKjJFc07EL8CtD-Oe-faopsQbmgUpriwmLD-CRaGaO3wkwxjagSq3wr9wfJ8r-OrZJhVSjlVYm1aSIw==",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "technical_encyclopedia",
+  "notes": "Verified die/node/cache/CU/memory/NPU tables for all 14 AMD and 14 Intel dieshots, flagging Kurnal foundry metadata discrepancies for Intel 4 (Meteor Lake Compute) and Intel 22FFL (Lunar Lake Base Tile).",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "intel-meteor-lake-compute-tile", "metric": "actual_foundry_node", "value": "Intel 4 (disagrees with Kurnal TSMC N3 gallery tag)", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp Meteor Lake breakdown: Compute Tile is Intel 4"},
+    {"target_type": "chip", "target_id": "intel-lunar-lake-base-tile", "metric": "actual_foundry_node", "value": "Intel 22FFL / 1227.1 Foveros Base Tile (disagrees with Kurnal TSMC N6/N7 tag)", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp / Tom's Hardware: Lunar Lake & Arrow Lake base tiles use Intel 22FFL"},
+    {"target_type": "chip", "target_id": "intel-dg2-128-acm-g11", "metric": "gpu_specs", "value": "TSMC N6; 8 Xe-Cores (128 XVEs / 1,024 FP32, 128 XMX, 8 RTUs), 4 MB L2, 96-bit GDDR6 (186 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp Intel DG2-128 / Arc A380 database"},
+    {"target_type": "chip", "target_id": "amd-gpu-navi10", "metric": "gpu_specs", "value": "TSMC N7; 40 CUs / 20 WGPs (2,560 SPs), 4 MB L2, 256-bit GDDR6 (448 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp RX 5700 XT / Navi 10"},
+    {"target_type": "chip", "target_id": "amd-gpu-navi21", "metric": "gpu_specs", "value": "TSMC N7; 80 CUs / 40 WGPs (5,120 SPs, 80 RAs), 4 MB L2 + 128 MB Infinity Cache, 256-bit GDDR6 (512/576 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp RX 6900/6950 XT / Navi 21"},
+    {"target_type": "chip", "target_id": "amd-strix-point", "metric": "apu_specs", "value": "TSMC N4P; 4c Zen 5 + 8c Zen 5c (24 MB L3 = 16+8), 16 CU RDNA 3.5 (2 MB L2), XDNA 2 50 TOPS", "unit": null, "confidence": "confirmed", "evidence": "TechPowerUp Strix Point database"}
+  ]
+}

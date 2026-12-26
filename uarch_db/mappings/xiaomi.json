@@ -1,0 +1,40 @@
+{
+  "vendor_group": "Xiaomi",
+  "chips": [
+    {
+      "chip_id": "xiaomi-xring-o1",
+      "lineage": "xiaomi_xring",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x925", "core_count": 2, "max_clock_ghz": 3.90, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a725", "core_count": 4, "max_clock_ghz": 3.40, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "arm_cortex_a725", "core_count": 2, "max_clock_ghz": 1.90, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a520", "core_count": 2, "max_clock_ghz": 1.80, "l2_cache_kb_shared_cluster": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16, "notes": "10.5 MB L2 (4+6+0.5) + 16 MB L3 (+ 4 MB GPU cache & 10 MB NPU cache reported)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Immortalis-G925 MP16", "compute_units": 16, "compute_unit_label": "Cores", "l2_cache_mb": 4},
+      "npu_ai": {"name": "Xiaomi Custom 6-Core NPU", "tops_peak": 44, "precision": "INT8", "sram_mb": 10},
+      "memory": {"type": "LPDDR5T-9600", "bus_width_bits": 64, "bandwidth_gb_s": 76.8},
+      "transistors_billion": 19.0,
+      "notes": "TSMC N3E (May 2025). Kurnal die_analysis: X925+L2 2.762 mm2, A725+L2 1.198 mm2, G925 core 1.344 mm2.",
+      "source_ids": ["xiaomi_official_xring_o1_o3", "gsmarena_xiaomi_xring_o1_o3", "kurnal_tsmc_dieshots_gallery", "arm_trm_cortex_a710_a725_x1_x925", "chips_and_cheese_arm_cores_deep_dives"]
+    },
+    {
+      "chip_id": "xiaomi-xring-o3",
+      "lineage": "xiaomi_xring",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_c1_ultra", "core_count": 2, "max_clock_ghz": 4.35, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "big", "uarch_id": "arm_c1_premium", "core_count": 4, "max_clock_ghz": 3.68, "l2_cache_kb_per_core": 1024},
+        {"cluster_role": "mid", "uarch_id": "arm_c1_pro", "core_count": 4, "max_clock_ghz": 3.15, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16, "slc_cache_mb": 16, "notes": "12 MB L2 + 16 MB L3 + 16 MB SLC (8.00 mm2 SLC block in Kurnal die_analysis) + dual SME2 units."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G2 Ultra NX MP16", "compute_units": 16, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "Xiaomi Custom 4-Core NPU", "tops_peak": 200, "precision": "INT8", "sram_mb": 8},
+      "memory": {"type": "LPDDR6-10667", "bus_width_bits": 96, "bandwidth_gb_s": 114.0, "notes": "4x 24-bit 96-bit LPDDR6 (~114 GB/s reported, 128 GB/s theoretical)"},
+      "transistors_billion": 24.0,
+      "notes": "TSMC N3P/N3E (2026); Kurnal physical die 138.35 mm2 (press reports ~133 mm2). C1-Ultra+L2 = 3.054 mm2. Exact Arm C1-Ultra ROB undisclosed by Arm.",
+      "source_ids": ["xiaomi_official_xring_o1_o3", "kurnal_tsmc_dieshots_gallery", "arm_lumex_c1_c2_official"]
+    }
+  ]
+}

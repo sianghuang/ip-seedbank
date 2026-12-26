@@ -1,0 +1,16 @@
+{
+  "source_id": "nsf_academic_arm_a76_model",
+  "title": "NSF Academic Publication: Arm Cortex-A76 Memory Subsystem Model",
+  "publisher": "NSF Academic Publication",
+  "authors": ["NSF Academic Authors"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn5-IMHwu6L2bCSCgQTBEj4a6JlfIM1ljrWdedmtJqceNFvRoQuRLM9hKMGXAtg3gHtz0CtmxD1dbt5qV4v6wm01s9s3LZZ2iOklBwEwOGPeEJxIapzRjXoasEylQjq6gaBru-vahZJDfJsAgoxJ64tMEQg8QdDFH0oGINggU=",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Preserves alternative/dissenting microarchitecture measurements in the reconciliation ledger so conflicts are explicitly auditable rather than hidden.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "ldq_entries", "value": 32, "unit": "entries", "qualifier": "NSF academic model (conflicts w/ Chips and Cheese 64 LDQ)", "confidence": "estimated", "evidence": "NSF Cortex-A76 memory model cites 32 LDQ"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "stq_entries", "value": 32, "unit": "entries", "qualifier": "NSF academic model (conflicts w/ Chips and Cheese 36 STQ)", "confidence": "estimated", "evidence": "NSF Cortex-A76 memory model cites 32 STQ"}
+  ]
+}

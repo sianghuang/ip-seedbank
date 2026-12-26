@@ -1,0 +1,15 @@
+{
+  "source_id": "nanoreview_arm_x925_active_window",
+  "title": "Community Microarchitecture Analysis: Arm Cortex-X925 Practical Active In-Flight Window Estimate",
+  "publisher": "NanoReview",
+  "authors": ["NanoReview Editorial"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn5-IMHwu6L2bCSCgQTBEj4a6JlfIM1ljrWdedmtJqceNFvRoQuRLM9hKMGXAtg3gHtz0CtmxD1dbt5qV4v6wm01s9s3LZZ2iOklBwEwOGPeEJxIapzRjXoasEylQjq6gaBru-vahZJDfJsAgoxJ64tMEQg8QdDFH0oGINggU=",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Preserves alternative practical active in-flight window estimate (~525) for Arm Cortex-X925 alongside Arm's TCS24 2x Cortex-X4 (~768 ROB) disclosure.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_x925", "metric": "rob_entries", "value": 525, "unit": "entries", "qualifier": "Practical active in-flight window estimate (conflicts w/ Arm TCS24 2x X4 = ~768 ROB)", "confidence": "estimated", "evidence": "Secondary practical active window estimate for Cortex-X925"}
+  ]
+}

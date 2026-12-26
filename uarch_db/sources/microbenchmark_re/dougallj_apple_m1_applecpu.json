@@ -1,0 +1,34 @@
+{
+  "source_id": "dougallj_apple_m1_applecpu",
+  "title": "Apple M1 Microarchitecture Research (Firestorm & Icestorm Reverse-Engineering)",
+  "publisher": "Dougall Johnson (GitHub applecpu)",
+  "authors": ["Dougall Johnson"],
+  "url": "https://github.com/dougallj/applecpu",
+  "search_redirect_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWKhZ6uks8Ii4LnJRD1r7Ao9gN1myy9IeYPr4ugwy4_ZK_23ecAoYuhYksJ2ILUgdRU9yRVZmd1OhhVaQqLBwupk8-Nz6K1D4iZQ0c9kfkZdZ3EufTs5Cwdg5gSmQZnOvlMUzXI7wJg==",
+  "published_date": "2024",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Canonical reverse-engineering of Apple M1 Firestorm P-core and Icestorm E-core; proves Apple uses a coalesced retire queue + rename retire queue (PRRT) rather than a traditional monolithic 1-uop/entry ROB.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Coalesced ~330-entry retire queue (up to 7 uops/group) + ~623-entry PRRT"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "decode_width", "value": 8, "unit": "inst/cycle", "confidence": "measured", "evidence": "8 uops/cycle pipeline width (RETIRE_UOP)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "rob_entries", "value": 623, "unit": "entries", "qualifier": "~623 rename retire queue (PRRT); ~330 coalesced retire groups (<=7 uops/grp -> >1000 inst / >2200 NOPs)", "confidence": "measured", "evidence": "dougallj/applecpu: ~623-entry Physical Register Reclaim Table + ~330 coalesced retire groups"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "prf_int_entries", "value": 394, "unit": "entries", "qualifier": "~380–394 Int PRF (+128 Flags)", "confidence": "measured", "evidence": "dougallj/applecpu: ~380–394 integer physical registers"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "prf_fp_vec_entries", "value": 432, "unit": "entries", "confidence": "measured", "evidence": "dougallj/applecpu: ~432 FP/SIMD physical registers"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "ldq_entries", "value": 130, "unit": "entries", "confidence": "measured", "evidence": "dougallj/applecpu: ~130 in-flight loads"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "stq_entries", "value": 60, "unit": "entries", "qualifier": "Allocated at issue, freed when non-speculative; L/S sched 48 + 10 dispatch Q", "confidence": "measured", "evidence": "dougallj/applecpu: ~60 in-flight stores"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "int_alu_ports", "value": 6, "unit": "ports", "confidence": "measured", "evidence": "Units 1–6: 6 integer ALUs (2 branch, 2 mul, 1 div)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "load_store_ports", "value": "4 LSU (2 Load + 1 Load/Store+AMX + 1 Store+AMX, 128b)", "unit": "ports", "confidence": "measured", "evidence": "Units 7–10: 4 Load/Store pipes"},
+    {"target_type": "cpu_uarch", "target_id": "apple_firestorm_p", "metric": "fp_vec_pipes", "value": 6, "unit": "pipes", "qualifier": "6 numbered FP/SIMD unit slots (Units 11–16; 4 primary FMA pipes + 2 specialized fdiv/sqrt/sha)", "confidence": "measured", "evidence": "dougallj/applecpu enumerates Units 11–16"},
+
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "execution_model", "value": "Out-of-Order (Coalesced Retire Queue)", "unit": null, "confidence": "measured", "evidence": "Icestorm OoO E-core with ~60 coalesced retire groups + ~111 renames"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "rob_entries", "value": 111, "unit": "entries", "qualifier": "~111 in-flight renames / ~60 coalesced retire groups", "confidence": "measured", "evidence": "dougallj/applecpu Icestorm measurements"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "prf_int_entries", "value": 79, "unit": "entries", "confidence": "measured", "evidence": "Icestorm ~79 integer PRF entries"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "prf_fp_vec_entries", "value": 87, "unit": "entries", "confidence": "measured", "evidence": "Icestorm ~87 FP/SIMD PRF entries"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "int_alu_ports", "value": 3, "unit": "ports", "confidence": "measured", "evidence": "Icestorm Units 1–3: 3 Int ALUs (2 branch, 1 mul, 1 div)"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "load_store_ports", "value": "2 LSU (1 Load/Store+AMX + 1 Load)", "unit": "ports", "confidence": "measured", "evidence": "Icestorm Units 4–5"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "fp_vec_pipes", "value": 2, "unit": "pipes", "confidence": "measured", "evidence": "Icestorm Units 6–7: 2 FP/SIMD pipes"},
+    {"target_type": "cpu_uarch", "target_id": "apple_icestorm_e", "metric": "simd_width_bits", "value": 128, "unit": "bits", "confidence": "measured", "evidence": "128-bit ASIMD"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_jetson_thor_sm110_docs",
+  "title": "NVIDIA Jetson AGX Thor (T5000) Technical Specs & CUDA 13.0 sm_110 Architecture Documentation",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeLTnF-VrwYxfAMwkUqZEqYyJRWIhmjGlkQyS12X8CSTAvAnNV3sS9gbVS7l0EerpMqrHp6OBGo1FXcu2A0jROLioWSN9rwBpB_Dy45JFtpi2HcYa1n9IF_cH56FZfRN79oBFbprCMteJ9WnoDH-1vOrswqEKj2lCE0IkAadFsxr1eKPo=",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official Jetson AGX Thor specs (14x Neoverse V3AE @ 2.6 GHz, 20 enabled SMs / 2,560 CUDA cores, sm_110 datacenter-class Blackwell SM with TMEM & 256 KB L1/Shared, 32 MiB GPU L2, 2,070 TFLOPS FP4 sparse).",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "gpu_arch_name", "value": "NVIDIA Blackwell Automotive/Robotics (Thor / sm_110 / CC 11.0)", "unit": null, "confidence": "confirmed", "evidence": "CUDA 13.0 sm_110 architecture docs"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "compute_unit_type", "value": "SM (Datacenter-lineage Blackwell SM)", "unit": null, "confidence": "confirmed", "evidence": "20 active SMs (10 TPCs) enabled on T5000; 22 physical SMs (11 TPCs) on Kurnal die shot"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "confidence": "confirmed", "evidence": "2,560 CUDA cores / 20 SMs = 128 FP32 ALUs/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "confidence": "confirmed", "evidence": "4 oversized SMSPs/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "qualifier": "256 KB RF + 256 KB TMEM (Tensor Memory)", "confidence": "confirmed", "evidence": "sm_110 includes datacenter Blackwell TMEM + 256 KB RF"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "l1_shared_kb_per_cu", "value": 256, "unit": "KB", "qualifier": "256 KB unified L1/Shared (228 KB max shared, 227 KB/block)", "confidence": "confirmed", "evidence": "CUDA 13.0 sm_110 docs: 228 KB max shared memory / 256 KB unified"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "tensor_matrix_units_per_cu", "value": "Gen-5 Datacenter Tensor (tcgen05 + TMEM + TMA; FP4/FP8)", "unit": "units", "qualifier": "4 physical units/SM (80 across 20 active SMs; marketing quotes 96 from 24-SM ceiling)", "confidence": "confirmed", "evidence": "Jetson Thor T5000 specs & CUDA sm_110 docs"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_blackwell_thor_sm110", "metric": "max_threads_per_cu", "value": 1536, "unit": "threads", "qualifier": "48 max warps/SM in sm_110 docs (vs 64 on sm_100)", "confidence": "confirmed", "evidence": "CUDA 13.0 sm_110 occupancy limit"},
+    {"target_type": "chip", "target_id": "nvidia-thor", "metric": "cpu_gpu_physical_config", "value": "14x Arm Neoverse V3AE @ 2.6 GHz (1 MB L2/core, 16 MB L3) + 20 enabled SMs (2,560 CUDA, 32 MiB GPU L2, 2,070 TFLOPS FP4 sparse); conflicts w/ Kurnal physical 11 TPC (22 SM) die count", "unit": null, "confidence": "confirmed", "evidence": "Jetson AGX Thor T5000 datasheet"}
+  ]
+}

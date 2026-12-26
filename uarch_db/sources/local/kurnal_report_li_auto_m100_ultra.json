@@ -1,0 +1,42 @@
+{
+  "source_id": "kurnal_report_li_auto_m100_ultra",
+  "title": "Li Auto M100-Ultra On-Chip Analyze (V1.0, 22 pages)",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/reports/li-auto-m100-ultra-onchip/",
+  "local_path": "reports/Li-auto-M100Ultra-OnChip.pdf",
+  "published_date": "2026-07-14",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical die teardown of Li Auto M100-Ultra automotive autonomous driving SoC (TSMC N5A, 410.97 mm2).",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "liauto-m100-ultra",
+      "metric": "cpu_subsystem",
+      "value": "24x Arm Cortex-A78AE (6 clusters x 4 cores @ 2.3 GHz, 2 MiB L3 per cluster = 12 MiB total L3, 0.9 mm2/core, 49.796 mm2 total CPU subsystem) + 4x SiFive X280 RISC-V CCB control cores (0.46 mm2/core)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "Li-auto-M100Ultra-OnChip.pdf slides p.15-20 (via kurnal_free_reports_breakdown.json)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "liauto-m100-ultra",
+      "metric": "npu_subsystem",
+      "value": "14x TPB clusters x 4 Tensor Cores = 56 Tensor Cores, 2 MiB HBSM per Tensor Core (112 MiB total HBSM) + 32 MiB NPU L2 cache, 233.28 mm2 (56.76% of die)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "Li-auto-M100Ultra-OnChip.pdf slides p.18-20"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "liauto-m100-ultra",
+      "metric": "memory_and_io",
+      "value": "8x 32-bit LPDDR5 (256-bit bus); 4-core ISP (up to 16 cameras), 3-core VPU, 2x PCIe 4.0 x4 (10 GbE), UFS, USB 3.0",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "Li-auto-M100Ultra-OnChip.pdf slides p.20-22"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source_id": "nvidia_whitepaper_pascal_gp102",
+  "title": "NVIDIA GeForce GTX 1080 / GP102 Pascal Architecture Whitepaper",
+  "publisher": "NVIDIA Corporation",
+  "authors": ["NVIDIA"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEM52B7frFCh7HvzI1xuRgK-ozEMeQqOK-_UiSVFog9AgJhI8YgKPQyuiy-Hyw8TooJms-nyLeJawo6L3EzllV-nKhArij08pd2W7_jrmhhDd0Nam3VavOsqp8OtIGx6pSKiOKMR2I_84hKwXSpW0zK2VyFHQthemYj8QnRZiXrdd9-KpecZXSar7Z4pEQL8uU6jazjg==",
+  "published_date": "2017",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official NVIDIA Pascal GP102/GP104 SM and chip architecture whitepaper.",
+  "extracted_claims": [
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "gpu_arch_name", "value": "NVIDIA Pascal (GP102 / CC 6.1)", "unit": null, "confidence": "confirmed", "evidence": "Pascal architecture whitepaper"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "compute_unit_type", "value": "SM (Streaming Multiprocessor)", "unit": null, "confidence": "confirmed", "evidence": "1 SM per TPC on GP102"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "simd_width_per_cu", "value": 128, "unit": "FP32 ALUs/unit", "qualifier": "128 FP32 CUDA cores/SM (shared w/ INT32, 4 FP64/SM)", "confidence": "confirmed", "evidence": "4 partitions x 32 CUDA cores = 128/SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "warp_wave_size", "value": 32, "unit": "threads", "confidence": "confirmed", "evidence": "32-thread warp"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "schedulers_per_cu", "value": 4, "unit": "schedulers", "qualifier": "4 warp schedulers, 2 dispatch units each (8/SM)", "confidence": "confirmed", "evidence": "4 warp schedulers / 8 dispatch units per SM"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "register_file_kb_per_cu", "value": 256, "unit": "KB", "confidence": "confirmed", "evidence": "256 KB register file/SM (64 KB/partition)"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "l1_shared_kb_per_cu", "value": 144, "unit": "KB", "qualifier": "Separate 96 KB Shared Memory + 48 KB L1/Texture", "confidence": "confirmed", "evidence": "96 KB dedicated shared mem + 48 KB L1/Tex"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "tensor_matrix_units_per_cu", "value": 0, "unit": "units", "confidence": "confirmed", "evidence": "No Tensor Cores"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "rt_units_per_cu", "value": 0, "unit": "units", "confidence": "confirmed", "evidence": "No RT Cores"},
+    {"target_type": "gpu_uarch", "target_id": "nvidia_pascal_gp102", "metric": "max_threads_per_cu", "value": 2048, "unit": "threads", "confidence": "confirmed", "evidence": "64 warps / 2,048 threads per SM (CC 6.1)"}
+  ]
+}

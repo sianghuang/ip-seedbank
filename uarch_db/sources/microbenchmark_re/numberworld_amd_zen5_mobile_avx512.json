@@ -1,0 +1,15 @@
+{
+  "source_id": "numberworld_amd_zen5_mobile_avx512",
+  "title": "NumberWorld (y-cruncher): AMD Strix Point Mobile Zen 5 256-bit vs Granite Ridge 512-bit AVX-512 Verification",
+  "publisher": "NumberWorld",
+  "authors": ["Alexander Yee"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7bVt7vVFE_jtybPGhYq7cErogYo_s-aTMDk4XSiM48SdjT9cqFTQa6YJdeomKhWtfkkQB1dj4ib69T1cRFQbEvGEvk2uZ_eVArDum6QJTS7DTwGqwkwLIfUGrehW1_WlDQW9NYnWlYKmOncMbEd6spSmMuTs=",
+  "published_date": "2024",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "y-cruncher throughput verification confirming Strix Point mobile Zen 5/5c truncates AVX-512 execution datapath to 256-bit double-pumped while Granite Ridge and Strix Halo run native 512-bit AVX-512.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "simd_width_bits", "value": 256, "unit": "bits", "qualifier": "Strix Point mobile Zen 5/5c double-pumps AVX-512 on 256-bit datapath (vs native 512-bit on Granite Ridge/Strix Halo)", "confidence": "measured", "evidence": "NumberWorld y-cruncher Zen 5 mobile vs desktop AVX-512 throughput benchmark"}
+  ]
+}

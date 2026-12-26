@@ -1,0 +1,169 @@
+{
+  "vendor_group": "Intel",
+  "chips": [
+    {
+      "chip_id": "intel-meteor-lake-compute-tile",
+      "lineage": "intel_client_compute_tile",
+      "chip_role": "compute_tile",
+      "parent_package_chip_id": "intel-meteor-lake-package",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "intel_redwood_cove", "core_count": 6, "threads_per_core": 2, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "e_core", "uarch_id": "intel_crestmont", "core_count": 8, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 4096, "l2_note": "2 clusters x 2 MB shared"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 24},
+      "notes": "Fabricated on Intel 4 (metadata discrepancy: Kurnal gallery incorrectly tags TSMC N3); connects via Foveros 36 um pitch.",
+      "source_ids": ["chips_and_cheese_intel_redwood_cove", "chips_and_cheese_intel_crestmont", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-meteor-lake-gpu-tile",
+      "lineage": "intel_client_gpu_and_discrete",
+      "chip_role": "gpu_tile",
+      "parent_package_chip_id": "intel-meteor-lake-package",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "intel_xe_lpg", "marketing_name": "Intel Arc Xe-LPG (8 Xe-Cores, no XMX)", "compute_units": 8, "compute_unit_label": "Xe-Cores", "fp32_cores_total": 1024, "l2_cache_mb": 4},
+      "special_specs": {"foundry": "TSMC N5", "interconnect": "Foveros 3D (36 um pitch) to Base/SoC Tile"},
+      "source_ids": ["intel_official_xe_hpg_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-meteor-lake-soc-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "soc_tile",
+      "parent_package_chip_id": "intel-meteor-lake-package",
+      "cpu_clusters": [
+        {"cluster_role": "lp_e", "uarch_id": "intel_crestmont", "core_count": 2, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 2048, "l2_note": "Low-Power Island LP-E cores with 2 MB shared L2 and NO L3"}
+      ],
+      "cache_hierarchy": {"notes": "LP-E cores have 2 MB shared L2 and no access to Compute Tile L3."},
+      "npu_ai": {"name": "Intel AI Boost (NPU 3)", "tops_peak": 11.5, "precision": "INT8"},
+      "memory": {"type": "DDR5-5600 / LPDDR5X-7467", "bus_width_bits": 128},
+      "special_specs": {"foundry": "TSMC N6", "blocks": "2x LP-E Crestmont, NPU 3 (~11.5 TOPS), Media Engine (AV1), Display Engine, Dual-ch Memory Controller"},
+      "source_ids": ["chips_and_cheese_intel_crestmont", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-meteor-lake-io-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "io_tile",
+      "parent_package_chip_id": "intel-meteor-lake-package",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC N6", "role": "I/O Extender Tile", "interfaces": "PCIe Gen4/Gen5 lanes, Thunderbolt 4", "interconnect": "Foveros 3D (36 um pitch)"},
+      "source_ids": ["techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-meteor-lake-package",
+      "lineage": "intel_client_compute_tile",
+      "chip_role": "full_package",
+      "component_tile_chip_ids": ["intel-meteor-lake-compute-tile", "intel-meteor-lake-gpu-tile", "intel-meteor-lake-soc-tile", "intel-meteor-lake-io-tile"],
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "intel_redwood_cove", "core_count": 6, "threads_per_core": 2, "l2_cache_kb_per_core": 2048},
+        {"cluster_role": "e_core", "uarch_id": "intel_crestmont", "core_count": 8, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 4096},
+        {"cluster_role": "lp_e", "uarch_id": "intel_crestmont", "core_count": 2, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 2048}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 24},
+      "gpu": {"uarch_id": "intel_xe_lpg", "marketing_name": "Intel Arc Xe-LPG (8 Xe-Cores)", "compute_units": 8, "compute_unit_label": "Xe-Cores", "fp32_cores_total": 1024, "l2_cache_mb": 4},
+      "npu_ai": {"name": "Intel AI Boost (NPU 3)", "tops_peak": 11.5, "precision": "INT8"},
+      "memory": {"type": "DDR5-5600 / LPDDR5X-7467", "bus_width_bits": 128},
+      "notes": "4 active tiles (Intel 4 Compute + TSMC N5 GPU + TSMC N6 SoC/IO) on Intel 22FFL Foveros base tile (36 um pitch; Kurnal note says '22nm SOI' vs actual bulk 22FFL).",
+      "source_ids": ["chips_and_cheese_intel_redwood_cove", "chips_and_cheese_intel_crestmont", "intel_official_xe_hpg_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-lunar-lake-compute-tile",
+      "lineage": "intel_client_compute_tile",
+      "chip_role": "compute_tile",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "intel_lion_cove", "core_count": 4, "threads_per_core": 1, "l2_cache_kb_per_core": 2560, "l2_note": "2.5 MB private L2 per Lion Cove P-core"},
+        {"cluster_role": "e_core", "uarch_id": "intel_skymont", "core_count": 4, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 4096, "l2_note": "4 MB shared L2 (no L3; backed by 8 MB Side Cache)"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 12, "slc_cache_mb": 8, "notes": "12 MB L3 (P-cores only) + 8 MB Memory-Side Cache (SLC) shared by CPU/GPU/Media."},
+      "gpu": {"uarch_id": "intel_xe2_lpg", "marketing_name": "Intel Arc 140V (8 Xe2-Cores, 64 XMX)", "compute_units": 8, "compute_unit_label": "Xe2-Cores", "fp32_cores_total": 1024, "l2_cache_mb": 8},
+      "npu_ai": {"name": "Intel NPU 4", "tops_peak": 48, "precision": "INT8"},
+      "memory": {"type": "MoP LPDDR5X-8533 (16/32 GB on-package)", "bus_width_bits": 128, "bandwidth_gb_s": 136.5},
+      "notes": "TSMC N3B monolithic Compute+GPU+NPU+MC tile (139.6 mm2); Hyper-Threading removed.",
+      "source_ids": ["chips_and_cheese_intel_lion_cove", "chips_and_cheese_intel_skymont", "intel_official_xe_hpg_xe2", "chips_and_cheese_intel_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-lunar-lake-platform-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "io_tile",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC N6", "role": "Platform Controller Tile", "interfaces": "PCIe 5.0/4.0, Thunderbolt 4 / USB4, Wi-Fi 7, Security Engine", "interconnect": "Foveros 3D (36 um pitch)"},
+      "source_ids": ["techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-lunar-lake-base-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "base_tile",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "Intel 22FFL / 1227.1 (disagrees w/ Kurnal TSMC N6/N7 tag)", "role": "Active/Passive Foveros 3D Interposer Base Tile (36 um pitch)", "function": "Interconnects Compute & Platform tiles + routes MoP LPDDR5X & power delivery"},
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-arrow-lake-compute-tile",
+      "lineage": "intel_client_compute_tile",
+      "chip_role": "compute_tile",
+      "parent_package_chip_id": "intel-arrow-lake-package",
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "intel_lion_cove", "core_count": 8, "threads_per_core": 1, "l2_cache_kb_per_core": 3072, "l2_note": "3 MB private L2 per Lion Cove P-core"},
+        {"cluster_role": "e_core", "uarch_id": "intel_skymont", "core_count": 16, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 16384, "l2_note": "4 clusters x 4 MB shared L2"}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 36, "notes": "36 MB shared ring L3 across all P & E cores."},
+      "notes": "TSMC N3B Compute Tile (117.38 mm2) on 25 um Foveros pitch; Hyper-Threading removed.",
+      "source_ids": ["chips_and_cheese_intel_lion_cove", "chips_and_cheese_intel_skymont", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-arrow-lake-gpu-tile",
+      "lineage": "intel_client_gpu_and_discrete",
+      "chip_role": "gpu_tile",
+      "parent_package_chip_id": "intel-arrow-lake-package",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "intel_xe_lpg", "marketing_name": "Intel Graphics Xe-LPG (4 Xe-Cores, DP4a only / no XMX)", "compute_units": 4, "compute_unit_label": "Xe-Cores", "fp32_cores_total": 512},
+      "special_specs": {"foundry": "TSMC N5P", "interconnect": "Foveros 3D (25 um pitch)"},
+      "source_ids": ["intel_official_xe_hpg_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-arrow-lake-soc-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "soc_tile",
+      "parent_package_chip_id": "intel-arrow-lake-package",
+      "cpu_clusters": [],
+      "npu_ai": {"name": "Intel NPU 3", "tops_peak": 13, "precision": "INT8"},
+      "memory": {"type": "DDR5 (LGA 1851; DDR4 dropped)", "bus_width_bits": 128},
+      "special_specs": {"foundry": "TSMC N6", "blocks": "Dual-ch DDR5 MC, NPU 3 (~13 TOPS), Media & Display Engines (LP-E cores omitted on desktop ARL-S)"},
+      "source_ids": ["techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-arrow-lake-io-tile",
+      "lineage": "intel_client_support_tiles",
+      "chip_role": "io_tile",
+      "parent_package_chip_id": "intel-arrow-lake-package",
+      "cpu_clusters": [],
+      "special_specs": {"foundry": "TSMC N6", "role": "I/O Extender Tile", "interfaces": "PCIe 5.0/4.0 & Thunderbolt 4"},
+      "source_ids": ["techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-arrow-lake-package",
+      "lineage": "intel_client_compute_tile",
+      "chip_role": "full_package",
+      "component_tile_chip_ids": ["intel-arrow-lake-compute-tile", "intel-arrow-lake-gpu-tile", "intel-arrow-lake-soc-tile", "intel-arrow-lake-io-tile"],
+      "cpu_clusters": [
+        {"cluster_role": "p_core", "uarch_id": "intel_lion_cove", "core_count": 8, "threads_per_core": 1, "l2_cache_kb_per_core": 3072},
+        {"cluster_role": "e_core", "uarch_id": "intel_skymont", "core_count": 16, "threads_per_core": 1, "l2_cache_kb_shared_cluster": 16384}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 36},
+      "gpu": {"uarch_id": "intel_xe_lpg", "marketing_name": "Intel Xe-LPG (4 Xe-Cores)", "compute_units": 4, "compute_unit_label": "Xe-Cores", "fp32_cores_total": 512},
+      "npu_ai": {"name": "Intel NPU 3", "tops_peak": 13, "precision": "INT8"},
+      "memory": {"type": "DDR5", "bus_width_bits": 128},
+      "notes": "4 active tiles + filler on Intel 22FFL/1227.1 Foveros base tile (25 um pitch).",
+      "source_ids": ["chips_and_cheese_intel_lion_cove", "chips_and_cheese_intel_skymont", "intel_official_xe_hpg_xe2", "chips_and_cheese_intel_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    },
+    {
+      "chip_id": "intel-dg2-128-acm-g11",
+      "lineage": "intel_client_gpu_and_discrete",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "intel_xe_hpg", "marketing_name": "Intel Arc A380 / A370M (ACM-G11)", "compute_units": 8, "compute_unit_label": "Xe-Cores", "fp32_cores_total": 1024, "l2_cache_mb": 4},
+      "memory": {"type": "GDDR6 (15.5 Gbps)", "bus_width_bits": 96, "bandwidth_gb_s": 186.0},
+      "transistors_billion": 7.2,
+      "notes": "TSMC N6 monolithic discrete GPU (128 XVEs, 128 XMX, 8 RTUs, PCIe 4.0 x8).",
+      "source_ids": ["intel_official_xe_hpg_xe2", "techpowerup_gpu_cpu_database_amd_intel"]
+    }
+  ]
+}

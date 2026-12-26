@@ -1,0 +1,17 @@
+{
+  "source_id": "techinsights_apple_c1_n1_a20_sxr2230p",
+  "title": "TechInsights Physical Teardowns: Apple C1 Modem (APL1114), Apple N1, Apple A20 Pro & Qualcomm SXR2230P",
+  "publisher": "TechInsights",
+  "authors": ["TechInsights Semiconductor Analysis"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_CQC-e7U6Ja--5cwtsToKFdHiOkXympuWN-X3qMpR40jLG_CBvcnRIYJvMhWNsTGbcV76iVBnq3ZcX8BqTH_B52WRPCwlUp-DazOnQchzufgQKgCFnSvb9USoQz1pTiiP6RqIxuAD1_quyhMm0aXtqbZiWzYyQfth0wfMK46L79ERiw==",
+  "published_date": "2026",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Physical teardown verification of TSMC N4 for Apple C1 baseband and Qualcomm SXR2230P, and TSMC N2 GAA for Apple A20 Pro.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "apple-c1-modem-apl1114", "metric": "modem_specs", "value": "TSMC 4nm (N4, 16 metal layers), 39.80 mm2; Sub-6 GHz 5G only (no mmWave), 3GPP Rel 15 (+select Rel 16), <=160 MHz BW, 4x4 MIMO, ~4 Gbps est. DL", "unit": null, "confidence": "measured", "evidence": "TechInsights Apple C1 APL1114 teardown"},
+    {"target_type": "chip", "target_id": "qualcomm-snapdragon-xr2-gen2-sxr2230p", "metric": "foundry_verification", "value": "TSMC 4nm (N4) confirmed physically (overriding early Samsung 4LPX rumors)", "unit": null, "confidence": "measured", "evidence": "TechInsights Meta Quest 3 / SXR2230P teardown"},
+    {"target_type": "chip", "target_id": "apple-a20-pro", "metric": "foundry_verification", "value": "TSMC N2 (2nm GAA nanosheet) confirmed", "unit": null, "confidence": "measured", "evidence": "TechInsights A20 Pro analysis (2026)"}
+  ]
+}

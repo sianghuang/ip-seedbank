@@ -1,0 +1,21 @@
+{
+  "source_id": "xilinx_versal_ds950_am009",
+  "title": "AMD/Xilinx Versal Architecture Data Sheet (DS950) & AI Engine Architecture Manual (AM009)",
+  "publisher": "AMD (Xilinx)",
+  "authors": ["Xilinx / AMD"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3EbIKHZiIvZ1sccBCBpPtZ6FfHfP7R0vxG6BBbF63ePMtXTDq5i9ri8ELgFQ5-VE0RVHEcKxpL-VIoEBJ0ekjujOAtdM5eLGuIp1J1aMSOYrIwX2q4d-92BztXtdgZEkGQTBnpJwx17XS02F_-Sk4S245YpaEUqS3_DaSydSei3so-s-lKk8n",
+  "published_date": "2024",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "notes": "Official DS950 & AM009 manuals for Versal AI Core XCVC1902 (Dual Cortex-A72 + Dual Cortex-R5F + 400 AI Engine v1 7-way VLIW/512b SIMD tiles + 899,840 LUTs + 1,968 DSP58 + NoC).",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "isa", "value": "ARMv7-R (Real-Time + VFPv3-D16)", "unit": null, "confidence": "confirmed", "evidence": "Arm Cortex-R5F TRM / Versal DS950"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "execution_model", "value": "In-Order (Dual-Issue Real-Time)", "unit": null, "confidence": "confirmed", "evidence": "8-stage dual-issue in-order pipeline"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "decode_width", "value": 2, "unit": "inst/cycle", "confidence": "confirmed", "evidence": "Dual-issue in-order"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "l1i_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "32 KB L1I ECC in Versal RPU"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "l1d_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "32 KB L1D ECC (+ 256 KB TCM/core ECC)"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "pipeline_depth", "value": 8, "unit": "stages", "confidence": "confirmed", "evidence": "8-stage pipeline"},
+    {"target_type": "chip", "target_id": "xilinx-versal-ai-core", "metric": "versal_vc1902_specs", "value": "XCVC1902 (TSMC N7, 450.44 mm2): Dual Cortex-A72 (48K/32K L1, 1 MB L2) + Dual Cortex-R5F (32K/32K L1, 256K TCM/core) + 400 AI Engine v1 tiles (7-way VLIW, 512b SIMD, 32 KB data + 16 KB prog mem/tile, 128 INT8 MACs/cy/tile @ 1.25-1.33 GHz = ~133 TOPS INT8) + 899,840 LUTs / 1,968K SLCs + 1,968 DSP58 + 34 Mb BRAM + 130 Mb URAM + 28-port NoC + PCIe Gen4 x16", "unit": null, "confidence": "confirmed", "evidence": "Xilinx DS950 & AM009 official manuals"}
+  ]
+}

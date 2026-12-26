@@ -1,0 +1,15 @@
+{
+  "source_id": "siliconreport_qualcomm_qam8797",
+  "title": "SiliconReport: Qualcomm QAM8797 / SA8797P Snapdragon Ride & Cockpit Elite Technical Coverage",
+  "publisher": "SiliconReport",
+  "authors": ["SiliconReport"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPWmeIbsZZuF3wW6G7RuGN_uDjpyV-7GT8fhBAiHAfmr3wKMrGqGcvxIY8APDWD_uX0M5Y89vCVR6EgV5p4Jfirdfrzggsh_mToOJpzDpq0pKyuS7D0lM_EeGGai7RdvNoHb35en9Ly4y3ngDrV9sBamM=",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "press_analysis",
+  "notes": "Technical reporting on Qualcomm automotive flagship QAM8797 (SA8797P) top-tier 18-core Oryon + 256-bit LPDDR5X configuration.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "qualcomm-auto-qam8797", "metric": "automotive_top_tier_config", "value": "Up to 18 Oryon cores + 256-bit LPDDR5X (SA8797P Ride/Cockpit Elite)", "unit": null, "confidence": "estimated", "evidence": "SiliconReport automotive spec & die reporting for QAM8797 / SA8797P"}
+  ]
+}

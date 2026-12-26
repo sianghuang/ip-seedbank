@@ -1,0 +1,20 @@
+{
+  "source_id": "hisilicon_official_kirin_specs",
+  "title": "HiSilicon Official Kirin Product Specifications (Kirin 980 / 810 / 990 / 985 / 820 / 9000)",
+  "publisher": "HiSilicon (Huawei)",
+  "authors": ["HiSilicon", "Huawei"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbD8Z7kkWsPiVyaLvA5y3Zz-dsPJlCG_dImkLdPLXPFaOEFQwAihi-tPkdDhW4X_d43eFUzGT4b8vMabWXocTFeE3fuqM_7SqdNj6ciGM4dBECPH_b3M3-45b8g3RCBnn52Ar1TFxDWs2BcBZole1O2yACHecbNuUp-QHENFR6HSc=",
+  "published_date": "2020",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official HiSilicon Kirin product specifications corroborated with AnandTech/Notebookcheck for clocks, caches, Mali GPUs, Da Vinci NPUs, and memory interfaces.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "hisilicon-hi3680-kirin-980", "metric": "soc_specs", "value": "TSMC N7, 6.9B Tr; 2x A76 @ 2.6G + 2x A76 @ 1.92G + 4x A55 @ 1.8G; 512K L2/A76, 4 MB L3; Mali-G76 MP10; Dual NPU; 64-bit LPDDR4X-2133 (34.1 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "HiSilicon Kirin 980 official specs"},
+    {"target_type": "chip", "target_id": "hisilicon-hi6280kirin-810", "metric": "soc_specs", "value": "TSMC N7; 2x A76 @ 2.27G + 6x A55 @ 1.88G; Mali-G52 MP6; Da Vinci NPU; 64-bit LPDDR4X-2133", "unit": null, "confidence": "confirmed", "evidence": "Kirin 810 specifications"},
+    {"target_type": "chip", "target_id": "hisilicon-hi3690v100-kirin-990-4g", "metric": "soc_specs", "value": "TSMC N7; 2x A76 @ 2.86G + 2x A76 @ 2.09G + 4x A55 @ 1.86G; 4 MB L3 + LLC; Mali-G76 MP16 @ 600 MHz; Da Vinci 1+1 NPU; 64-bit LPDDR4X-2133", "unit": null, "confidence": "confirmed", "evidence": "Kirin 990 4G official & Notebookcheck specs"},
+    {"target_type": "chip", "target_id": "hisilicon-hi3690v200-kirin-990-5g", "metric": "soc_specs", "value": "TSMC N7+ EUV; 2x A76 @ 2.86G + 2x A76 @ 2.36G + 4x A55 @ 1.95G; 4 MB L3 + LLC; Mali-G76 MP16 @ 700 MHz; Da Vinci 2+1 NPU; Balong 5G", "unit": null, "confidence": "confirmed", "evidence": "HiSilicon Kirin 990 5G official specs"},
+    {"target_type": "chip", "target_id": "hisilicon-hi6290kirin-985kirin-820", "metric": "soc_specs", "value": "Shared Hi6290 TSMC N7 die w/ Balong 5G; Kirin 985: 1x2.58+3x2.40 A76 + 4x1.84 A55, Mali-G77 MP8, Da Vinci 1+1; Kirin 820: 1x2.36+3x2.22 A76 + 4x1.84 A55, Mali-G57 MP6; 2 MB L3", "unit": null, "confidence": "confirmed", "evidence": "HiSilicon Kirin 985 & Kirin 820 official specs"},
+    {"target_type": "chip", "target_id": "hisilicon-hi36a0v100-kirin-9000", "metric": "soc_specs", "value": "TSMC N5, 15.3B Tr; 1x A77 @ 3.13G + 3x A77 @ 2.54G + 4x A55 @ 2.05G; 8 MB System Cache; Mali-G78 MP24; Da Vinci 2.0 (2+1) NPU; 64-bit LPDDR5/4X", "unit": null, "confidence": "confirmed", "evidence": "HiSilicon Kirin 9000 official specs & TechInsights Hi36A0"}
+  ]
+}

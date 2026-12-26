@@ -1,0 +1,16 @@
+{
+  "source_id": "microsoft_xbox_hotchips2020_specs",
+  "title": "Hot Chips 2020 & Microsoft Official Specs — Xbox Series X & Series S Custom SoCs",
+  "publisher": "Microsoft (Hot Chips 2020)",
+  "authors": ["Jeff Andrews", "Mark Grossman"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBcunqQw9AviDhnk4Ca3dmLlK_ERBqFi1YipX5BxCp7gvrZ18017Sk5nnLA4Vrx_oVLg9e7w3Rn6lJ0SA_LEKquTVNm9FjEiHOMFZtn_QhUR3x6kHzunCuLIBE-UrDtCEBA1OccXpGqv3EwAxdGd1n3FjCQSEJazYNf0W1Dh_cf9fEnwoDosXhg49fHR-Yd1h2USqawmEbT3vb-f9t",
+  "published_date": "2020-08",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_whitepaper_hotchips",
+  "notes": "Official Hot Chips 2020 and Xbox specifications for Xbox Series X and Series S custom AMD Zen 2 + RDNA 2 SoCs.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "amd-xbox-series-x", "metric": "soc_specs", "value": "8c/16t Zen 2 @ 3.8 GHz (2x4 MB L3 = 8 MB), 52 active (56 phys) RDNA 2 CUs @ 1.825 GHz (3,328 SPs, 12.15 TFLOPS), 320-bit 16GB GDDR6 (560/336 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "Hot Chips 2020 & xbox.com official specs"},
+    {"target_type": "chip", "target_id": "amd-xbox-series-s-", "metric": "soc_specs", "value": "8c/16t Zen 2 @ 3.6 GHz (8 MB L3), 20 active RDNA 2 CUs @ 1.565 GHz (1,280 SPs, 4 TFLOPS), 128-bit 10GB GDDR6 (224/56 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "xbox.com official specs"}
+  ]
+}

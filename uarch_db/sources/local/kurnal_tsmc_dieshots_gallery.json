@@ -1,0 +1,123 @@
+{
+  "source_id": "kurnal_tsmc_dieshots_gallery",
+  "title": "Kurnal Insights TSMC Dieshot Gallery & Core Die Analysis Dataset",
+  "publisher": "Kurnal Insights",
+  "authors": ["Kurnal Insights"],
+  "url": "https://kurnal-insights.com/",
+  "local_path": "kurnal_tsmc_dieshots.json",
+  "published_date": "2026-12-26",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "die_shot_physical_analysis",
+  "notes": "Local repository primary dataset covering 98 TSMC dieshots with physical die dimensions, die-analysis core labels/areas for 7 flagship chips, and technical notes.",
+  "extracted_claims": [
+    {
+      "target_type": "chip",
+      "target_id": "qualcomm-8elite-extreme-gen6sm8975",
+      "metric": "cpu_cluster_labels",
+      "value": "Oryon L-Core (5.01GHz, 2.052 mm2 excl L2) + Oryon M-Core (4.03GHz, 1.005 mm2) + Oryon M-Core (3.74GHz, 0.922 mm2)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis.cores for qualcomm-8elite-extreme-gen6sm8975 (TSMC N2P, 133.19 mm2)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "apple-a20-pro",
+      "metric": "core_die_areas",
+      "value": "P-Core 2.497 mm2, E-Core 0.789 mm2, GPU Core 2.476 mm2, ANE x2 0.233 mm2 (CPU block total 19.05 mm2, gross die 98.8 mm2)",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis for apple-a20-pro (TSMC N2, launched 2026-09-13)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-dimensity-9600-pro-mt6995",
+      "metric": "cpu_cluster_labels",
+      "value": "C2 Ultra (3.02 mm2 incl L2) + C2 Pro 4.35GHz (1.148 mm2 incl L2) + C2 Pro 3.1GHz (1.004 mm2 incl L2); Mali G2 Ultra (1.504 mm2/core); CPU block 26.14 mm2",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis for mediatek-dimensity-9600-pro-mt6995 (TSMC N2P, launched 2026-09-15)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "xiaomi-xring-o3",
+      "metric": "cpu_cluster_labels",
+      "value": "C1 Ultra (3.054 mm2 incl L2) + C1 Premium (1.927 mm2 incl L2) + C1 Pro (1.100 mm2 incl L2); Mali G2 Ultra (1.612 mm2/core); NPU Core (3.221 mm2); CPU block 30.62 mm2",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis for xiaomi-xring-o3 (TSMC N3, 138.35 mm2)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "xiaomi-xring-o1",
+      "metric": "cpu_cluster_labels",
+      "value": "Cortex-X925 (2.762 mm2 incl L2) + Cortex-A725 (1.198 mm2 incl L2) + Immortalis-G925 (1.344 mm2/core) + NPU Core (1.546 mm2)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis for xiaomi-xring-o1 (TSMC N3, 114.48 mm2)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "qualcomm-8elite-gen5sm8850",
+      "metric": "core_die_areas",
+      "value": "Oryon M-Core 1.000 mm2 (excl L2); CPU block total 23.36 mm2; gross die 126.21 mm2",
+      "unit": "mm2",
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json die_analysis for qualcomm-8elite-gen5sm8850"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "amd-strix-halo-full-package",
+      "metric": "package_topology",
+      "value": "Two Zen 5 CCDs (8 cores + 32 MiB L3 each) + Strix Halo SoC/iGPU die linked by IFOP with TSV",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json notes for amd-strix-halo-full-package"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "amd-strix-halo-igpu-die",
+      "metric": "soc_die_blocks",
+      "value": "20x RDNA 3.5 WGP (40 CUs), 32 MiB MALL Cache, Ryzen XDNA NPU, dual Media Engine, Display Engine, PCIe 4.0 x16, USB4 PHY, 4x 32-bit LPDDR5/DDR5 PHY",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json notes for amd-strix-halo-igpu-die (307.58 mm2)"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "esqualcomm-snapdragon-sdm1000",
+      "metric": "cpu_ip_identification",
+      "value": "Cortex-A75-based CPU IP (same generation as SDM845 Kryo 385), package layout similar to SC8180",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json notes for esqualcomm-snapdragon-sdm1000"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-gb10",
+      "metric": "package_die_dimensions",
+      "value": "Total 12.91 x 29.55 mm: SoC CPU die 12.91 x 16.10 mm (207.85 mm2) + GPU die 12.91 x 13.45 mm (173.64 mm2)",
+      "unit": "mm",
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json notes for nvidia-gb10"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "nvidia-ga100",
+      "metric": "package_hbm_config",
+      "value": "CoWoS-S package with 6 HBM2e sites (5 active in 80GB/40GB A100 or 4 active + 2 dummy on specific SKU shot)",
+      "unit": null,
+      "confidence": "measured",
+      "evidence": "kurnal_tsmc_dieshots.json notes for nvidia-ga100"
+    },
+    {
+      "target_type": "chip",
+      "target_id": "mediatek-mt9802",
+      "metric": "product_category",
+      "value": "Smart TV SoC (TSMC N6/N7, 93.96 mm2)",
+      "unit": null,
+      "confidence": "confirmed",
+      "evidence": "kurnal_tsmc_dieshots.json notes for mediatek-mt9802"
+    }
+  ]
+}

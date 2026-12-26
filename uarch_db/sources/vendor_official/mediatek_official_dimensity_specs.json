@@ -1,0 +1,20 @@
+{
+  "source_id": "mediatek_official_dimensity_specs",
+  "title": "MediaTek Official Dimensity Product Pages (9000, 8200, 9200, 9300, 9400, 9500, 9600 Pro)",
+  "publisher": "MediaTek Inc.",
+  "authors": ["MediaTek Inc."],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnylwyJtqNHxxunX-OkaD-4mYEv2Vs-LDtOLuh8BNqlTKJj3G9jSHuZsjtb1bWFcFUjN7WftCzBLbE4X9AFXuLyEsnHm4BSig_SvfUUCP75EhBzDXS9pNomRqxeZxfeWj1NW42dPtwxKdmFJYE-4fEoFnJNrRSk7vEWF47DXg=",
+  "published_date": "2026-09",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "notes": "Official MediaTek Dimensity specifications for all 7 Dimensity SoCs in this repository (MT9802 is B2B Smart TV SoC with undisclosed core internals).",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9000-mt6983", "metric": "soc_specs", "value": "1x X2 @ 3.05G + 3x A710 @ 2.85G + 4x A510 @ 1.8G; 8 MB L3 + 6 MB SLC; Mali-G710 MC10; APU 590; 64-bit LPDDR5X-7500", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 9000 official specs"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-8200-mt6896", "metric": "soc_specs", "value": "1x A78 @ 3.1G + 3x A78 @ 3.0G + 4x A55 @ 2.0G; 4 MB L3; Mali-G610 MC6; APU 580; 64-bit LPDDR5-6400 (51.2 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 8200 official specs"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9200-mt6985", "metric": "soc_specs", "value": "1x X3 @ 3.05G + 3x A715 @ 2.85G + 4x A510 @ 1.8G; 8 MB L3 + 6 MB SLC; Immortalis-G715 MP11; APU 690; 64-bit LPDDR5X-8533", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 9200 official specs"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9300-mt6989", "metric": "soc_specs", "value": "1x X4 @ 3.25G + 3x X4 @ 2.85G + 4x A720 @ 2.0G (All-Big); 18 MB L3+SLC (8+10); Immortalis-G720 MP12; APU 790; 64-bit LPDDR5T-9600 (76.8 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 9300 official specs"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9400-mt6991", "metric": "soc_specs", "value": "1x X925 @ 3.62G (2M L2) + 3x X4 @ 3.3G (1M L2) + 4x A720 @ 2.4G (512K L2); 12 MB L3 + 10 MB SLC; Immortalis-G925 MP12; NPU 890 (~50 TOPS); 64-bit LPDDR5X-10667", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 9400 official specs"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9600-pro-mt6995", "metric": "soc_specs", "value": "TSMC N2P; 2x C2-Ultra @ 4.55G (2M L2) + 3x C2-Pro @ 4.35G (1M L2) + 3x C2-Pro @ 3.1G (512K L2); 16 MB L3 + 10 MB SLC; Mali-G2 Ultra NX MP12; NPU 1090; 96-bit LPDDR6 (128 GB/s)", "unit": null, "confidence": "confirmed", "evidence": "MediaTek Dimensity 9600 Pro official specs & Notebookcheck (Sep 2026)"}
+  ]
+}

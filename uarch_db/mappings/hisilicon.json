@@ -1,0 +1,121 @@
+{
+  "vendor_group": "HUAWEI (HiSilicon)",
+  "chips": [
+    {
+      "chip_id": "hisilicon-hi3680-kirin-980",
+      "lineage": "hisilicon_kirin",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.60, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 1.92, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.80, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 4},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G76 MP10", "compute_units": 10, "compute_unit_label": "Cores", "max_clock_ghz": 0.72},
+      "npu_ai": {"name": "Dual-Core NPU (Cambricon 1H)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "transistors_billion": 6.9,
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae", "chips_and_cheese_arm_cores_deep_dives"]
+    },
+    {
+      "chip_id": "hisilicon-hi6280kirin-810",
+      "lineage": "hisilicon_kirin_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.27, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 6, "max_clock_ghz": 1.88, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"notes": "Minimal DSU L3 (exact MB undisclosed)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G52 MP6", "compute_units": 6, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "Huawei Da Vinci NPU (Ascend D100 Lite)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "eshisilicon-hi6285kirin-815-es",
+      "lineage": "hisilicon_kirin_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [],
+      "special_specs": {"status": "Unreleased Pre-Production Engineering Sample (ES)", "die_id": "Hi6285 (52.70 mm2 on TSMC N7/N6, +6.45 mm2 vs Kirin 810 Hi6280)", "uarch_status": "Kirin 810-era 8-series derivative; exact CPU cluster/clocks/GPU/NPU undisclosed"},
+      "notes": "Unreleased ES silicon; internal core configuration never publicly disclosed.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "hisilicon-hi3690v100-kirin-990-4g",
+      "lineage": "hisilicon_kirin",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.86, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.09, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.86, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 4, "notes": "Includes dedicated LLC/System Cache (exact MB undisclosed)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G76 MP16", "compute_units": 16, "compute_unit_label": "Cores", "max_clock_ghz": 0.60},
+      "npu_ai": {"name": "Huawei Da Vinci NPU (1 Big + 1 Tiny)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "hisilicon-hi3690v200-kirin-990-5g",
+      "lineage": "hisilicon_kirin",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.86, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 2, "max_clock_ghz": 2.36, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.95, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 4, "notes": "Integrated Balong 5G modem + dedicated LLC (exact MB undisclosed); TSMC N7+ EUV."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G76 MP16", "compute_units": 16, "compute_unit_label": "Cores", "max_clock_ghz": 0.70},
+      "npu_ai": {"name": "Huawei Da Vinci NPU (2 Big + 1 Tiny)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "transistors_billion": 10.3,
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "hisilicon-hi6290kirin-985kirin-820",
+      "lineage": "hisilicon_kirin_midrange",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a76", "core_count": 1, "max_clock_ghz": 2.58, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a76", "core_count": 3, "max_clock_ghz": 2.40, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 1.84, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 2},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Mali-G77 MP8 (Kirin 985) / Mali-G57 MP6 (Kirin 820)", "compute_units": 8, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "Huawei Da Vinci (1+1 on 985 / 1-core on 820)"},
+      "memory": {"type": "LPDDR4X-2133", "bus_width_bits": 64, "bandwidth_gb_s": 34.1},
+      "notes": "Shared Hi6290 TSMC N7 die w/ integrated Balong 5G (clocks shown for top-bin Kirin 985; Kirin 820 runs 2.36/2.22/1.84 GHz).",
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "hisilicon-hi36a0v100-kirin-9000",
+      "lineage": "hisilicon_kirin",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_a77", "core_count": 1, "max_clock_ghz": 3.13, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a77", "core_count": 3, "max_clock_ghz": 2.54, "l2_cache_kb_per_core": 512},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4, "max_clock_ghz": 2.05, "l2_cache_kb_per_core": 128}
+      ],
+      "cache_hierarchy": {"slc_cache_mb": 8, "notes": "8 MB System Cache / Smart Cache 2.0 (separate CPU L3 undisclosed)."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Arm Mali-G78 MP24", "compute_units": 24, "compute_unit_label": "Cores"},
+      "npu_ai": {"name": "Huawei Da Vinci 2.0 (2 Big + 1 Tiny)"},
+      "memory": {"type": "LPDDR5 / LPDDR4X", "bus_width_bits": 64},
+      "transistors_billion": 15.3,
+      "source_ids": ["hisilicon_official_kirin_specs", "arm_trm_cortex_a72_a78ae"]
+    },
+    {
+      "chip_id": "eshisilicon-hi36a0v010-kirin-9000-x1",
+      "lineage": "hisilicon_kirin",
+      "chip_role": "mobile_soc",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x1", "core_count": 1, "l2_note": "Evaluated Cortex-X1 prime core in ES tape-out; shelved for all-A77 Hi36A0V100"},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a77", "core_count": 3, "l2_note": "Exact ES mid/little pairing (A77/A78 + A55) & clocks undisclosed"},
+        {"cluster_role": "little", "uarch_id": "arm_cortex_a55", "core_count": 4}
+      ],
+      "cache_hierarchy": {"notes": "Pre-production Engineering Sample Hi36A0V010 (107.64 mm2, TSMC N5); exact ES cache/clocks undisclosed."},
+      "gpu": {"uarch_id": "arm_mali_immortalis", "marketing_name": "Mali-G78 class (ES)"},
+      "notes": "Shelved Cortex-X1 engineering sample of Kirin 9000.",
+      "source_ids": ["kurnal_tsmc_dieshots_gallery", "arm_trm_cortex_a710_a725_x1_x925"]
+    }
+  ]
+}

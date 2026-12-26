@@ -1,0 +1,15 @@
+{
+  "source_id": "chips_and_cheese_nvidia_gb10",
+  "title": "Chips and Cheese: NVIDIA GB10 (DGX Spark) CPU Memory & Cache Subsystem Microbenchmark",
+  "publisher": "Chips and Cheese",
+  "authors": ["Chester Lam"],
+  "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxDD7mPhcbpJ7i579mdt3QJCON5iiIUaPKVe84lOn0LcnIQehWyGWP3tWAMeYsklBW0uvChnQqRDr-mArBggEKMWmkkFsLX24TwflHPoBNhNS_5DxncUA0nITFYnVfWDnke53Xl1XoANBUIiQut_nUXPGyhK590YvnRaZOi5-FjaGvO2UmGxQLnc9ObmXlY1VnwZIkYvW3",
+  "published_date": "2025",
+  "accessed_date": "2026-12-26",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "notes": "Independent cache & memory latency/bandwidth testing on NVIDIA GB10 S-dielet verifying asymmetric 8 MB + 16 MB cluster L3 (24 MB total) and 16 MB SLC.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "nvidia-gb10", "metric": "cpu_cache_subsystem_verified", "value": "Asymmetric 8 MB (Cluster 0) + 16 MB (Cluster 1) = 24 MB L3 + 16 MB SLC across 10x Cortex-X925 (2 MB L2) + 10x Cortex-A725 (512 KB L2)", "unit": null, "confidence": "measured", "evidence": "Chips and Cheese GB10 cache hierarchy benchmark"}
+  ]
+}

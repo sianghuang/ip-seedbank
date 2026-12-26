@@ -1,0 +1,98 @@
+{
+  "vendor_group": "NVIDIA",
+  "chips": [
+    {
+      "chip_id": "nvidia-ga100",
+      "lineage": "nvidia_datacenter_ai",
+      "chip_role": "datacenter_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_ampere_ga100", "marketing_name": "NVIDIA A100 SXM4 (GA100)", "compute_units": 108, "full_die_compute_units": 128, "compute_unit_label": "SMs", "fp32_cores_total": 6912, "l2_cache_mb": 40, "max_clock_ghz": 1.41},
+      "memory": {"type": "HBM2e (80 GB SXM4) / HBM2 (40 GB)", "bus_width_bits": 5120, "bandwidth_gb_s": 2039.0, "notes": "5 active of 6 HBM sites (full die 6,144-bit); 1,555 GB/s on 40GB, 2,039 GB/s on 80GB SXM4"},
+      "transistors_billion": 54.2,
+      "notes": "TSMC N7 FFN; 826 mm2 official / 829.78 mm2 Kurnal; 432 Gen-3 Tensor Cores; 1:2 FP64.",
+      "source_ids": ["nvidia_whitepaper_ampere_ga100", "techpowerup_gpu_database_nvidia", "kurnal_tsmc_dieshots_gallery"]
+    },
+    {
+      "chip_id": "nvidia-ad1024090",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_ada_lovelace", "marketing_name": "GeForce RTX 4090 (AD102)", "compute_units": 128, "full_die_compute_units": 144, "compute_unit_label": "SMs", "fp32_cores_total": 16384, "l2_cache_mb": 72, "max_clock_ghz": 2.52},
+      "cache_hierarchy": {"notes": "72 MB L2 enabled on RTX 4090 (96 MB full die)."},
+      "memory": {"type": "GDDR6X (21 Gbps)", "bus_width_bits": 384, "bandwidth_gb_s": 1008.0},
+      "transistors_billion": 76.3,
+      "notes": "TSMC 4N; Kurnal SM area = 1.186 mm2 (L1D+Tex = 35.24% of SM).",
+      "source_ids": ["nvidia_whitepaper_ada_lovelace", "techpowerup_gpu_database_nvidia", "kurnal_report_nvidia_gpu_sm"]
+    },
+    {
+      "chip_id": "nvidia-ad103",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_ada_lovelace", "marketing_name": "GeForce RTX 4080 (AD103)", "compute_units": 76, "full_die_compute_units": 80, "compute_unit_label": "SMs", "fp32_cores_total": 9728, "l2_cache_mb": 64, "max_clock_ghz": 2.505},
+      "memory": {"type": "GDDR6X (22.4 Gbps)", "bus_width_bits": 256, "bandwidth_gb_s": 716.8},
+      "transistors_billion": 45.9,
+      "source_ids": ["nvidia_whitepaper_ada_lovelace", "techpowerup_gpu_database_nvidia"]
+    },
+    {
+      "chip_id": "nvidia-ad107",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_ada_lovelace", "marketing_name": "GeForce RTX 4060 (AD107)", "compute_units": 24, "full_die_compute_units": 24, "compute_unit_label": "SMs", "fp32_cores_total": 3072, "l2_cache_mb": 24, "max_clock_ghz": 2.46},
+      "memory": {"type": "GDDR6 (17 Gbps)", "bus_width_bits": 128, "bandwidth_gb_s": 272.0},
+      "transistors_billion": 18.9,
+      "source_ids": ["nvidia_whitepaper_ada_lovelace", "techpowerup_gpu_database_nvidia"]
+    },
+    {
+      "chip_id": "nvidia-gb2025090",
+      "lineage": "nvidia_gaming_gpu",
+      "chip_role": "discrete_gpu",
+      "cpu_clusters": [],
+      "gpu": {"uarch_id": "nvidia_blackwell_client", "marketing_name": "GeForce RTX 5090 (GB202)", "compute_units": 170, "full_die_compute_units": 192, "compute_unit_label": "SMs", "fp32_cores_total": 21760, "l2_cache_mb": 96, "max_clock_ghz": 2.407},
+      "cache_hierarchy": {"notes": "96 MB L2 enabled on RTX 5090 (128 MB full die)."},
+      "memory": {"type": "GDDR7 PAM3 (28 Gbps)", "bus_width_bits": 512, "bandwidth_gb_s": 1792.0},
+      "transistors_billion": 92.2,
+      "notes": "TSMC 4NP; Kurnal SM area = 1.161 mm2 (L1D+Tex = 39.88% of SM).",
+      "source_ids": ["nvidia_whitepaper_rtx_blackwell_gb202", "techpowerup_gpu_database_nvidia", "kurnal_report_nvidia_gpu_sm"]
+    },
+    {
+      "chip_id": "nvidia-gb10",
+      "lineage": "nvidia_datacenter_ai",
+      "chip_role": "ai_superchip",
+      "cpu_clusters": [
+        {"cluster_role": "prime", "uarch_id": "arm_cortex_x925", "core_count": 10, "max_clock_ghz": 4.00, "l2_cache_kb_per_core": 2048, "l2_note": "2 hybrid clusters x (5x X925 + 5x A725) on MediaTek S-dielet"},
+        {"cluster_role": "big", "uarch_id": "arm_cortex_a725", "core_count": 10, "max_clock_ghz": 2.80, "l2_cache_kb_per_core": 512}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 24, "slc_cache_mb": 16, "notes": "Asymmetric CPU L3 (8 MB Cluster 0 + 16 MB Cluster 1 = 24 MB) + 16 MB SLC + 24 MB GPU L2."},
+      "gpu": {"uarch_id": "nvidia_blackwell_client", "marketing_name": "NVIDIA Blackwell GB10 (48 SMs, CC 12.1)", "compute_units": 48, "full_die_compute_units": 48, "compute_unit_label": "SMs", "fp32_cores_total": 6144, "l2_cache_mb": 24, "max_clock_ghz": 2.42},
+      "npu_ai": {"name": "Blackwell 5th-Gen Tensor Cores", "tops_peak": 1000, "precision": "FP4 sparse (1 PFLOPS)"},
+      "memory": {"type": "Unified LPDDR5X (128 GB)", "bus_width_bits": 256, "bandwidth_gb_s": 273.0, "notes": "273 GB/s official (up to ~301 GB/s @ 9400 MT/s); 600 GB/s coherent NVLink-C2C between S-die & G-die"},
+      "notes": "2-die 2.5D TSMC N3 superchip (DGX Spark): MediaTek S-dielet (207.85 mm2) + NVIDIA G-dielet (173.64 mm2, 4 GPC / 24 TPC / 48 SM verified in Kurnal PDF).",
+      "source_ids": ["nvidia_hotchips2025_gb10", "chips_and_cheese_nvidia_gb10", "nvidia_whitepaper_rtx_blackwell_gb202", "kurnal_report_nvidia_gpu_sm", "kurnal_tsmc_dieshots_gallery", "arm_trm_cortex_a710_a725_x1_x925", "chips_and_cheese_arm_cores_deep_dives"]
+    },
+    {
+      "chip_id": "nvidia-thor",
+      "lineage": "nvidia_datacenter_ai",
+      "chip_role": "automotive_ai_soc",
+      "cpu_clusters": [
+        {"cluster_role": "uniform", "uarch_id": "arm_neoverse_v3ae", "core_count": 14, "max_clock_ghz": 2.60, "l2_cache_kb_per_core": 1024}
+      ],
+      "cache_hierarchy": {"l3_cache_mb": 16, "notes": "14 MB CPU L2 + 16 MB shared CPU L3 + 32 MiB GPU L2."},
+      "gpu": {"uarch_id": "nvidia_blackwell_thor_sm110", "marketing_name": "NVIDIA Blackwell Thor (sm_110, MIG)", "compute_units": 20, "full_die_compute_units": 22, "compute_unit_label": "SMs", "fp32_cores_total": 2560, "l2_cache_mb": 32},
+      "npu_ai": {"name": "Blackwell sm_110 Datacenter-Class Tensor Cores (TMEM+TMA)", "tops_peak": 2070, "precision": "FP4 sparse (1,035 FP8 sparse)"},
+      "memory": {"type": "Unified LPDDR5X (128 GB)", "bus_width_bits": 256, "bandwidth_gb_s": 273.0},
+      "notes": "TSMC N4 (402.18 mm2). Kurnal die shot shows 3 GPC = 11 physical TPCs (22 SMs) @ 2.959 mm2/SM (2.55x GB202 due to TMEM + 256 KB L1/Shared); T5000 enables 20 SMs.",
+      "source_ids": ["nvidia_jetson_thor_sm110_docs", "kurnal_report_nvidia_gpu_sm", "arm_trm_neoverse_n1_v3ae"]
+    },
+    {
+      "chip_id": "nvidia-nvlink3-lr10",
+      "lineage": "nvidia_interconnect",
+      "chip_role": "interconnect_switch",
+      "cpu_clusters": [],
+      "special_specs": {"codename": "LR10 (Limerock) — NVSwitch Gen 2", "ports": "36x NVLink 3.0 ports @ 50 GB/s bidir (25 GB/s unidir)", "aggregate_bandwidth": "1.8 TB/s bidirectional (2x Gen-1 SV10)", "architecture": "Non-blocking crossbar w/ hardware multicast & SHARP in-network reductions", "deployment": "6x LR10 per DGX/HGX A100 (600 GB/s bidir per GPU, 4.8 TB/s 8-GPU fabric)", "transistor_audit_note": "Transistor count undisclosed by NVIDIA (25.1B belongs to Gen-3 Hopper LS10 on 4N, NOT LR10)"},
+      "notes": "TSMC N7 (157.33 mm2).",
+      "source_ids": ["nvidia_nvlink3_lr10_docs", "kurnal_tsmc_dieshots_gallery"]
+    }
+  ]
+}
