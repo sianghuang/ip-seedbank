@@ -1,0 +1,16 @@
+{
+  "source_id": "isaref_arm_c1_pro",
+  "title": "arm_c1_pro · Pipeline and cache model",
+  "publisher": "ISARef",
+  "url": "https://isaref.com/chip/arm-c1-pro",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "decode_width", "value": 5, "unit": "inst/cycle", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "retire_width", "value": 5, "unit": "uops/cycle", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "load_store_ports", "value": "3 LSU", "unit": "ports", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "simd_width_bits", "value": 128, "unit": "bits", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."}
+  ]
+}

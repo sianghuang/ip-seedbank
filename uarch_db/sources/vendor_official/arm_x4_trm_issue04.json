@@ -1,0 +1,13 @@
+{
+  "source_id": "arm_x4_trm_issue04",
+  "title": "Cortex-X4 TRM · Issue 04",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/6473ef18bae17b773b05d1e8#page=61",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_x4", "metric": "l1i_tlb_entries", "value": 128, "unit": "entries", "confidence": "estimated", "evidence": "MMU components p.61", "qualifier": "Older revision. Superseded by Issue 06, not a second additive bank."}
+  ]
+}

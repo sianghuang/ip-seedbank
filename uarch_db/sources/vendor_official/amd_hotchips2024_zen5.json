@@ -33,7 +33,7 @@
     {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2_cache_typical_kb", "value": 1024, "unit": "KB", "confidence": "confirmed", "evidence": "1 MB 16-way private L2, 14-cycle latency"},
     {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2_sharing", "value": "private", "unit": null, "confidence": "confirmed", "evidence": "Private per-core 1 MB L2"},
     {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l1d_tlb_entries", "value": 96, "unit": "entries", "confidence": "confirmed", "evidence": "96-entry L1 DTLB (64 L1 ITLB)"},
-    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2_tlb_entries", "value": 4096, "unit": "entries", "qualifier": "4,096 L2 DTLB + 2,048 L2 ITLB", "confidence": "confirmed", "evidence": "4,096-entry L2 DTLB"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2d_tlb_entries", "value": 4096, "unit": "entries", "qualifier": "4,096 L2 DTLB + 2,048 L2 ITLB", "confidence": "confirmed", "evidence": "4,096-entry L2 DTLB"},
 
     {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "isa", "value": "x86-64 AVX-512 (256-bit double-pumped), BF16, AVX-VNNI", "unit": null, "confidence": "confirmed", "evidence": "Strix Point Zen 5 / Zen 5c shares Zen 5 core pipeline with 256-bit double-pumped AVX-512"},
     {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "execution_model", "value": "Out-of-Order (2-way SMT)", "unit": null, "confidence": "confirmed", "evidence": "Zen 5 / Zen 5c 2-way SMT"},

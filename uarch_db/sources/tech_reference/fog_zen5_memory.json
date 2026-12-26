@@ -1,0 +1,24 @@
+{
+  "source_id": "fog_zen5_memory",
+  "title": "The microarchitecture of Intel and AMD CPUs · Zen 5 memory hierarchy",
+  "publisher": "Agner Fog",
+  "url": "https://www.agner.org/optimize/microarchitecture.pdf#page=257",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l1i_ways", "value": 8, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l1d_ways", "value": 12, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l1i_line_bytes", "value": 64, "unit": "bytes", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2_ways", "value": 16, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5", "metric": "l2_latency_cycles", "value": 14, "unit": "cycles", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l1i_ways", "value": 8, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l1d_ways", "value": 12, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l1i_line_bytes", "value": 64, "unit": "bytes", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l2_ways", "value": 16, "unit": "ways", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen5_mobile", "metric": "l2_latency_cycles", "value": 14, "unit": "cycles", "confidence": "estimated", "evidence": "p.257, Zen 5 cache table", "qualifier": "Zen 5 family reference. Latency not measured separately on each SKU."}
+  ]
+}

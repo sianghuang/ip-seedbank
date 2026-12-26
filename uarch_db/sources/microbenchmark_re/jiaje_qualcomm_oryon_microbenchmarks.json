@@ -12,7 +12,7 @@
   "extracted_claims": [
     {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "fetch_width", "value": 16, "unit": "inst/cycle", "confidence": "measured", "evidence": "16 inst/cycle instruction fetch"},
     {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1d_latency_cycles", "value": 3, "unit": "cycles", "confidence": "measured", "evidence": "3-cycle pointer-chase L1D load-to-use latency"},
-    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_tlb_entries", "value": 8192, "unit": "entries", "qualifier": "32,768 pages via 4 contiguous pages compressed per entry", "confidence": "measured", "evidence": "32,768-page L2 Unified TLB (4 pages/entry)"},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_tlb_entries", "value": 8192, "unit": "entries", "qualifier": "Hypothesis only: 32,768 pages of reach, possible coalescing. Vendor reports >8K.", "confidence": "estimated", "evidence": "32,768-page L2 Unified TLB (4 pages/entry)"},
 
     {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "isa", "value": "ARMv8.7-A / ARMv9 baseline (128-bit NEON)", "unit": null, "confidence": "confirmed", "evidence": "Oryon Gen 2 Prime core (SM8750)"},
     {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "8-wide OoO Prime core"},

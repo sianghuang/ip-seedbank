@@ -1,0 +1,16 @@
+{
+  "source_id": "versal_am011_rpu",
+  "title": "Versal AM011 · RPU features",
+  "publisher": "AMD",
+  "url": "https://docs.amd.com/r/en-US/am011-versal-acap-trm/Features?contentId=CoWugVKy_tHj2t~xwSnJBQ",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "memory_protection", "value": "Armv7-R MPU (no translation TLB)", "unit": null, "confidence": "confirmed", "evidence": "RPU features · per processor", "qualifier": "Versal AI Core implementation"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "tcm_kib", "value": 128, "unit": "KiB", "confidence": "confirmed", "evidence": "RPU features · per processor", "qualifier": "Versal AI Core implementation"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "l1i_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "RPU features · per processor", "qualifier": "Versal AI Core implementation"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_r5f", "metric": "l1d_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "RPU features · per processor", "qualifier": "Versal AI Core implementation"}
+  ]
+}

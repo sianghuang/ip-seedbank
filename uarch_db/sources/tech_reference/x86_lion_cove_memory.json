@@ -1,0 +1,20 @@
+{
+  "source_id": "x86_lion_cove_memory",
+  "title": "Optimizing code for Intel Lion Cove",
+  "publisher": "x86-64.net",
+  "url": "https://x86-64.net/optimize/lion-cove/",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l1d_cache_kb", "value": 48, "unit": "KB", "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l1d_latency_cycles", "value": 4, "unit": "cycles", "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l1_5d_cache_kb", "value": 192, "unit": "KB", "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l1_5d_latency_cycles", "value": 9, "unit": "cycles", "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l2_latency_cycles", "value": 17, "unit": "cycles", "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l2_options", "value": "2560 or 3072 KiB", "unit": null, "confidence": "estimated", "evidence": "Cache hierarchy, Intel presentation slides 17–18", "qualifier": "Closest 48 KiB is L0D in Intel terminology, 192 KiB is L1D. Existing dataset labels closest level L1D."},
+    {"target_type": "cpu_uarch", "target_id": "intel_redwood_cove", "metric": "l1d_latency_cycles", "value": 5, "unit": "cycles", "confidence": "estimated", "evidence": "Nearest data cache comparison"},
+    {"target_type": "cpu_uarch", "target_id": "intel_redwood_cove", "metric": "l1d_cache_kb", "value": 48, "unit": "KB", "confidence": "estimated", "evidence": "Nearest data cache comparison"}
+  ]
+}

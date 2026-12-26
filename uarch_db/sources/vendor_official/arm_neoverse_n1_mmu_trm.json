@@ -1,0 +1,18 @@
+{
+  "source_id": "arm_neoverse_n1_mmu_trm",
+  "title": "Neoverse-N1 Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/64b1250ddf6cd61d528c6c65#page=46",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l1i_tlb_entries", "value": 48, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l1d_tlb_entries", "value": 48, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l2_tlb_entries", "value": 1280, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_neoverse_n1", "metric": "l2_tlb_ways", "value": 5, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 46", "qualifier": "IP reference configuration"}
+  ]
+}

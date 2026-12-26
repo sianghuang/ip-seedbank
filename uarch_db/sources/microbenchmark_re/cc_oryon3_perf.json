@@ -1,0 +1,26 @@
+{
+  "source_id": "cc_oryon3_perf",
+  "title": "Oryon 3 perf · Snapdragon X2 Elite Extreme",
+  "publisher": "Chips and Cheese",
+  "url": "https://chipsandcheese.com/p/performance-oryon-qualcomms-little",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1i_cache_kb", "value": 128, "unit": "KB", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1d_cache_kb", "value": 64, "unit": "KB", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1d_tlb_entries", "value": 192, "unit": "entries", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l2_tlb_entries", "value": 8192, "unit": "entries", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1d_latency_cycles", "value": 3, "unit": "cycles", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l2_latency_cycles", "value": 21, "unit": "cycles", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "btb_l1_entries", "value": 1024, "unit": "entries", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "int_alu_ports", "value": 4, "unit": "ports", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "branch_pipes", "value": 2, "unit": "pipes", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "fp_vec_pipes", "value": 2, "unit": "pipes", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "simd_width_bits", "value": 128, "unit": "bits", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "load_store_ports", "value": "2 LS", "unit": "ports", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen3_perf", "metric": "l1d_read_peak", "value": 32, "unit": "B/cycle", "confidence": "estimated", "evidence": "Frontend, backend, memory translation and cache sections", "qualifier": "Proxy only: measured on X2 Elite Extreme, 4 KiB. Mobile and automotive variants not verified."}
+  ]
+}

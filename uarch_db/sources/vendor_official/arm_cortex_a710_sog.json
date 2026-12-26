@@ -1,0 +1,14 @@
+{
+  "source_id": "arm_cortex_a710_sog",
+  "title": "A710 software optimization guide",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/61ba21e676bb7f0e683c2d42",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a710", "metric": "issue_pipelines", "value": 13, "unit": "pipelines", "confidence": "confirmed", "evidence": "Pipeline overview p. 13"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a710", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Pipeline overview p. 13"}
+  ]
+}

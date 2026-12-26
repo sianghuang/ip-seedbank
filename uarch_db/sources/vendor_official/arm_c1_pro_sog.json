@@ -1,0 +1,14 @@
+{
+  "source_id": "arm_c1_pro_sog",
+  "title": "C1-Pro software optimization guide",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/68c2ee168a337a2bc6645d3e",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "issue_pipelines", "value": 13, "unit": "pipelines", "confidence": "confirmed", "evidence": "Pipeline overview p. 7"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c1_pro", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "Pipeline overview p. 7"}
+  ]
+}

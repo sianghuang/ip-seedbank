@@ -52,7 +52,7 @@
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_cache_typical_kb", "value": 256, "unit": "KB", "qualifier": "Optional 0–512 KB shared per 2-core complex", "confidence": "confirmed", "evidence": "Shared complex L2 0–512 KB"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "confirmed", "evidence": "Shared 2-core complex L2"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l1d_tlb_entries", "value": 16, "unit": "entries", "confidence": "confirmed", "evidence": "16-entry FA L1 dTLB"},
-    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "qualifier": "1,024 single-core / 2,048 dual-core complex (IMP_CDBGL2TR1)", "confidence": "confirmed", "evidence": "Cortex-A510 TRM IMP_CDBGL2TR1"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "qualifier": "1,024 single-core / 2,048 dual-core complex (IMP_CDBGL2TR1)", "confidence": "estimated", "evidence": "Cortex-A510 TRM IMP_CDBGL2TR1"},
 
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "isa", "value": "Armv9.2-A (AArch64-only) + SVE2 (128-bit)", "unit": null, "confidence": "confirmed", "evidence": "Cortex-A520 TRM"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "execution_model", "value": "In-Order (3-Wide Frontend / 2-ALU Merged-Core)", "unit": null, "confidence": "confirmed", "evidence": "3-wide frontend, 2-ALU execution"},
@@ -66,6 +66,6 @@
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l2_cache_typical_kb", "value": 256, "unit": "KB", "qualifier": "Optional 0–512 KB 8-way complex L2", "confidence": "confirmed", "evidence": "Cortex-A520 TRM complex L2"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "confirmed", "evidence": "Shared 2-core complex L2"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1d_tlb_entries", "value": 16, "unit": "entries", "confidence": "confirmed", "evidence": "16-entry FA L1 dTLB"},
-    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "qualifier": "1,024 1C / 2,048 2C 8-way", "confidence": "confirmed", "evidence": "Cortex-A520 TRM"}
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "qualifier": "1,024 1C / 2,048 2C 8-way", "confidence": "estimated", "evidence": "Cortex-A520 TRM"}
   ]
 }

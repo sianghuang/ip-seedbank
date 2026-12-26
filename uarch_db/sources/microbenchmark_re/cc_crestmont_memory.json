@@ -1,0 +1,15 @@
+{
+  "source_id": "cc_crestmont_memory",
+  "title": "Meteor Lake E-cores · Crestmont",
+  "publisher": "Chips and Cheese",
+  "url": "https://chipsandcheese.com/p/meteor-lakes-e-cores-crestmont-makes-incremental-progress",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "intel_crestmont", "metric": "l1d_tlb_entries", "value": 48, "unit": "entries", "confidence": "measured", "evidence": "Memory subsystem · TLB and cache latency", "qualifier": "Meteor Lake compute-tile sample. LP-E not independently measured."},
+    {"target_type": "cpu_uarch", "target_id": "intel_crestmont", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "measured", "evidence": "Memory subsystem · TLB and cache latency", "qualifier": "Meteor Lake compute-tile sample. LP-E not independently measured."},
+    {"target_type": "cpu_uarch", "target_id": "intel_crestmont", "metric": "l2_tlb_entries", "value": 3072, "unit": "entries", "confidence": "measured", "evidence": "Memory subsystem · TLB and cache latency", "qualifier": "Meteor Lake compute-tile sample. LP-E not independently measured."}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "arm_cortex_a72_mmu_trm",
+  "title": "Cortex-A72 Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/60368ce38f952d2e4134dc2e?token=#page=17",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l1i_tlb_entries", "value": 48, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l1d_tlb_entries", "value": 32, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l2_tlb_entries", "value": 1024, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l2_tlb_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 17", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "Core components / cache geometry · p. 27"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a72", "metric": "l2_ways", "value": 16, "unit": "ways", "confidence": "confirmed", "evidence": "Core components / cache geometry · p. 27"}
+  ]
+}

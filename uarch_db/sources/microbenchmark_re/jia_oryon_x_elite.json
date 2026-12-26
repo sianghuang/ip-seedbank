@@ -1,0 +1,24 @@
+{
+  "source_id": "jia_oryon_x_elite",
+  "title": "Qualcomm Oryon microarchitecture tests · Snapdragon X Elite",
+  "publisher": "Jiajie Chen",
+  "url": "https://jia.je/hardware/2024/09/01/qualcomm-oryon/",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1i_tlb_entries", "value": 256, "unit": "entries", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1i_tlb_ways", "value": 8, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1d_tlb_entries", "value": 224, "unit": "entries", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1d_tlb_ways", "value": 7, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_tlb_ways", "value": 8, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1i_ways", "value": 6, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l1d_ways", "value": 6, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_ways", "value": 12, "unit": "ways", "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "branch_penalty", "value": "13", "unit": null, "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "tlb_layout", "value": "4/64 KiB. L2 vendor >8K, apparent reach up to 32768 × 4 KiB. Coalescing possible.", "unit": null, "confidence": "measured", "evidence": "ICache, ITLB and DTLB capacity sweeps", "qualifier": "4 KiB sweep. L2 reach is not an exact entry count."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "l2_latency_cycles", "value": 20, "unit": "cycles", "confidence": "measured", "evidence": "L2 cache and prefetch experiments", "qualifier": "Pointer chase, ~3 cycles L1 + 17 incremental L2."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen1", "metric": "prefetch", "value": "Stride, region/spatial", "unit": null, "confidence": "measured", "evidence": "L2 cache and prefetch experiments", "qualifier": "Pointer chase, ~3 cycles L1 + 17 incremental L2."}
+  ]
+}

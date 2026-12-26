@@ -1,0 +1,18 @@
+{
+  "source_id": "sifive_x280_vector",
+  "title": "Intelligence X280 datasheet",
+  "publisher": "SiFive",
+  "url": "https://www.sifive.cn/api/document-file?uid=x280-datasheet#page=1",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "vlen_bits", "value": 512, "unit": "bits", "confidence": "confirmed", "evidence": "p.1, vector architecture and implementation", "qualifier": "VLEN is architectural. DLEN is datapath width. LMUL=8 is not a 4096-bit datapath."},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "dlen_bits", "value": 256, "unit": "bits", "confidence": "confirmed", "evidence": "p.1, vector architecture and implementation", "qualifier": "VLEN is architectural. DLEN is datapath width. LMUL=8 is not a 4096-bit datapath."},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "pipeline_depth", "value": 8, "unit": "stages", "confidence": "confirmed", "evidence": "p.2, Memory System and Caches / scalar pipeline", "qualifier": "Reference design, not a Li Auto cache measurement"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l1i_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "p.2, Memory System and Caches / scalar pipeline", "qualifier": "Reference design, not a Li Auto cache measurement"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l1d_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "p.2, Memory System and Caches / scalar pipeline", "qualifier": "Reference design, not a Li Auto cache measurement"},
+    {"target_type": "cpu_uarch", "target_id": "sifive_x280", "metric": "l2_options", "value": "256 KiB private in reference configuration", "unit": null, "confidence": "confirmed", "evidence": "p.2, Memory System and Caches / scalar pipeline", "qualifier": "Reference design, not a Li Auto cache measurement"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "lowendmac_a19",
+  "title": "A19 Pro tech specs",
+  "publisher": "Low End Mac",
+  "url": "https://lowendmac.com/2025/apple-a19-pro-specs/",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "l1i_cache_kb", "value": 192, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "l1d_cache_kb", "value": 128, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "l2_cache_typical_kb", "value": 16384, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_p", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "l1i_cache_kb", "value": 128, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "l1d_cache_kb", "value": 64, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "l2_cache_typical_kb", "value": 6144, "unit": "KB", "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"},
+    {"target_type": "cpu_uarch", "target_id": "apple_a19_e", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "estimated", "evidence": "CPU Information · per-core L1 and group L2", "qualifier": "Secondary cache table"}
+  ]
+}

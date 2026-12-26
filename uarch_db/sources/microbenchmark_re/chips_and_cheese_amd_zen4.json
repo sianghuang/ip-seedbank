@@ -34,6 +34,6 @@
     {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "l2_cache_typical_kb", "value": 1024, "unit": "KB", "confidence": "confirmed", "evidence": "1 MB 8-way private L2, 14-cycle latency"},
     {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "l2_sharing", "value": "private", "unit": null, "confidence": "confirmed", "evidence": "Private 1 MB L2"},
     {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "l1d_tlb_entries", "value": 72, "unit": "entries", "confidence": "measured", "evidence": "72-entry L1 DTLB"},
-    {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "l2_tlb_entries", "value": 3072, "unit": "entries", "confidence": "measured", "evidence": "3,072-entry L2 DTLB"}
+    {"target_type": "cpu_uarch", "target_id": "amd_zen4", "metric": "l2d_tlb_entries", "value": 3072, "unit": "entries", "confidence": "measured", "evidence": "3,072-entry L2 DTLB"}
   ]
 }

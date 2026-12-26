@@ -1,0 +1,16 @@
+{
+  "source_id": "arm_cortex_a53_l1_trm",
+  "title": "Cortex-A53 TRM · L1 memory",
+  "publisher": "Arm",
+  "url": "https://support.arm.com/documentation/ddi0500/e/BABCFDAH",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a53", "metric": "l1i_ways", "value": 2, "unit": "ways", "confidence": "confirmed", "evidence": "L1 memory system / cache features"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a53", "metric": "l1d_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "L1 memory system / cache features"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a53", "metric": "l1i_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "L1 memory system / cache features"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a53", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "L1 memory system / cache features"}
+  ]
+}

@@ -55,7 +55,7 @@
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l1d_cache_kb", "value": 64, "unit": "KB", "confidence": "confirmed", "evidence": "64 KB 4-way L1D"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l2_cache_typical_kb", "value": 512, "unit": "KB", "qualifier": "128–512 KB private L2", "confidence": "confirmed", "evidence": "128–512 KB private L2"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l2_sharing", "value": "private", "unit": null, "confidence": "confirmed", "evidence": "Private L2"},
-    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l1d_tlb_entries", "value": 32, "unit": "entries", "confidence": "confirmed", "evidence": "32 FA L1 dTLB"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l1d_tlb_entries", "value": 32, "unit": "entries", "confidence": "estimated", "evidence": "32 FA L1 dTLB"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a76", "metric": "l2_tlb_entries", "value": 1280, "unit": "entries", "confidence": "confirmed", "evidence": "Cortex-A76 TRM: 1,280-entry 5-way unified L2 TLB"},
 
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "isa", "value": "ARMv8.2-A", "unit": null, "confidence": "confirmed", "evidence": "Cortex-A77 TRM"},
@@ -72,8 +72,8 @@
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l1d_cache_kb", "value": 64, "unit": "KB", "confidence": "confirmed", "evidence": "64 KB 4-way L1D"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l2_cache_typical_kb", "value": 512, "unit": "KB", "qualifier": "128–512 KB 8-way inclusive private L2", "confidence": "confirmed", "evidence": "Cortex-A77 TRM"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l2_sharing", "value": "private", "unit": null, "confidence": "confirmed", "evidence": "Private L2"},
-    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l1d_tlb_entries", "value": 32, "unit": "entries", "confidence": "confirmed", "evidence": "32 FA L1 dTLB"},
-    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l2_tlb_entries", "value": 1024, "unit": "entries", "confidence": "confirmed", "evidence": "1,024 4-way L2 TLB"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l1d_tlb_entries", "value": 32, "unit": "entries", "confidence": "estimated", "evidence": "32 FA L1 dTLB"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a77", "metric": "l2_tlb_entries", "value": 1024, "unit": "entries", "confidence": "estimated", "evidence": "1,024 4-way L2 TLB"},
 
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "isa", "value": "ARMv8.2-A (A78AE: ASIL D Split-Lock + SEC-DED ECC)", "unit": null, "confidence": "confirmed", "evidence": "Cortex-A78 / A78AE TRM"},
     {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "execution_model", "value": "Out-of-Order", "unit": null, "confidence": "confirmed", "evidence": "4-wide decode + 6-wide MOP$ OoO"},

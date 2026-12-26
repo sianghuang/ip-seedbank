@@ -1,0 +1,19 @@
+{
+  "source_id": "isaref_apple_thunder_e",
+  "title": "apple_thunder_e · Pipeline and cache model",
+  "publisher": "ISARef",
+  "url": "https://isaref.com/chip/apple-thunder",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "decode_width", "value": 4, "unit": "inst/cycle", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "rename_dispatch_width", "value": 4, "unit": "uops/cycle", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "int_alu_ports", "value": 3, "unit": "ports", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "fp_vec_pipes", "value": 2, "unit": "pipes", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "load_store_ports", "value": "2 LSU", "unit": "ports", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "l1d_latency_cycles", "value": 3, "unit": "cycles", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "apple_thunder_e", "metric": "rob_entries", "value": 96, "unit": "entries", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."}
+  ]
+}

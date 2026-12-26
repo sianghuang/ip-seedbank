@@ -1,0 +1,21 @@
+{
+  "source_id": "d9500_c1_experiments",
+  "title": "Dimensity 9500 · C1 Ultra, Premium and Pro microbenchmark report",
+  "publisher": "Zhihu",
+  "url": "https://www.zhihu.com/question/1961028837484769453/answer/1961151535380690303",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "accessed_date": "2026-12-26",
+  "notes": "Community experiments. Approximate transitions are not a physical layout disclosure.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.prime.rob_entries", "value": 608, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.prime.prf_int_entries", "value": 248, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.prime.prf_fp_vec_entries", "value": 568, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.prime.icache_stream_ipc", "value": 8, "unit": "inst/cycle", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.big.rob_entries", "value": 608, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.big.prf_int_entries", "value": 248, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.big.icache_stream_ipc", "value": 8, "unit": "inst/cycle", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.mid.rob_entries", "value": 216, "unit": "entries", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9500-mt6993", "metric": "cpu.mid.icache_stream_ipc", "value": 4, "unit": "inst/cycle", "confidence": "estimated", "evidence": "底层测试 · 取值带宽 / ROB 和寄存器堆大小", "qualifier": "D9500 pressure-test estimate. Allocation granularity uncertain. Premium FP result inconclusive."}
+  ]
+}

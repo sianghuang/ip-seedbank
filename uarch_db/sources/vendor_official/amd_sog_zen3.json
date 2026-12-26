@@ -1,0 +1,30 @@
+{
+  "source_id": "amd_sog_zen3",
+  "title": "Software Optimization Guide · Family 19h",
+  "publisher": "AMD",
+  "url": "https://www.lsferreira.net/public/knowledge-base/x86/upos/amd_zen3.pdf#page=23",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1i_tlb_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1d_tlb_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l2i_tlb_entries", "value": 512, "unit": "entries", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l2i_tlb_ways", "value": 8, "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l2d_tlb_entries", "value": 2048, "unit": "entries", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l2d_tlb_ways", "value": 16, "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "page_table_walkers", "value": 6, "unit": "walkers", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "pdc_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "tlb_layout", "value": "Split I/D. L1 I+D: 4 KiB, 2 MiB, 1 GiB. L2 I: 4 KiB, 2 MiB.", "unit": null, "confidence": "confirmed", "evidence": "Ch. 2, Translation Lookaside Buffers, L1/L2 and Hardware Page Table Walkers", "qualifier": "Core family reference. Capacity is not per thread. L2D is the main array."},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1i_ways", "value": 8, "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1d_ways", "value": 8, "unit": "ways", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1i_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1i_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "l1d_cache_kb", "value": 32, "unit": "KB", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"},
+    {"target_type": "cpu_uarch", "target_id": "amd_zen3", "metric": "fetch_width", "value": "32 B/cycle", "unit": "bytes/cycle or inst/cycle", "confidence": "confirmed", "evidence": "Ch. 2, L1 instruction cache and L1 data cache"}
+  ]
+}

@@ -201,6 +201,16 @@ def main() -> int:
     if extra:
         errors.append(f"Mapping references unknown chips not in inventory ({len(extra)}): {extra[:20]}")
 
+    # A chip claim cpu.<cluster_role>.<metric> shadows that metric only.
+    for cid, claims_for_chip in reconciled_clean["chip"].items():
+        roles = [cl["cluster_role"] for cl in chip_mappings.get(cid, {}).get("cpu_clusters", [])]
+        for name in claims_for_chip:
+            if name.startswith("cpu."):
+                parts = name.split(".")
+                if (len(parts) != 3 or roles.count(parts[1]) != 1
+                        or parts[2] not in metric_dict["cpu_uarch_metrics"]):
+                    errors.append(f"Ambiguous or unknown CPU override: {cid} {name}")
+
     if errors:
         print(f"[STEP 3 FAIL] {len(errors)} reconciliation/mapping error(s):", file=sys.stderr)
         for e in errors[:50]:
@@ -221,7 +231,9 @@ def main() -> int:
         provenance_ids = set(m.get("source_ids", []))
         for cl in m.get("cpu_clusters", []):
             uid = cl["uarch_id"]
-            u_metrics = reconciled_clean["cpu_uarch"][uid]
+            prefix = "cpu." + cl["cluster_role"] + "."
+            overrides = {k[len(prefix):]: v for k, v in chip_claims.items() if k.startswith(prefix)}
+            u_metrics = {**reconciled_clean["cpu_uarch"][uid], **overrides}
             for mv in u_metrics.values():
                 provenance_ids.update(mv["all_source_ids"])
             tpc = cl.get("threads_per_core", 1)
@@ -232,6 +244,7 @@ def main() -> int:
                     **cl,
                     "threads_per_core": tpc,
                     "uarch_metrics": {k: v["value"] for k, v in u_metrics.items()},
+                    "chip_override_metrics": sorted(overrides),
                     "uarch_metric_tiers": {k: v["winning_tier"] for k, v in u_metrics.items()},
                     "uarch_source_ids": sorted({s for v in u_metrics.values() for s in v["all_source_ids"]}),
                 }

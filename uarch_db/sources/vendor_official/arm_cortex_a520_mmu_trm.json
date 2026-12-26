@@ -1,0 +1,21 @@
+{
+  "source_id": "arm_cortex_a520_mmu_trm",
+  "title": "Cortex-A520 Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/65802333b52744113be5e005#page=63",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1i_tlb_entries", "value": 16, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1d_tlb_entries", "value": 16, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l2_tlb_ways", "value": 8, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "tlb_layout", "value": "L2 shared within dual-core complex. 1024 (1C) / 2048 (2C) per existing mapping; exact configuration unverified.", "unit": null, "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 63", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1i_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "Cache geometry p.84 and core components p.39"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1d_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "Cache geometry p.84 and core components p.39"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a520", "metric": "l1d_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "Cache geometry p.84 and core components p.39"}
+  ]
+}

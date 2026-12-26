@@ -1,0 +1,23 @@
+{
+  "source_id": "arm_cortex_a725_mmu_trm",
+  "title": "Cortex-A725 Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://support.arm.com/documentation/107652/0002/Memory-management/Memory-Management-Unit-components",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l1i_tlb_entries", "value": 32, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l1d_tlb_entries", "value": 48, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_entries", "value": 1536, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_ways", "value": 6, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_medium_entries", "value": 256, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_medium_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_reduced_entries", "value": 1024, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "l2_tlb_reduced_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a725", "metric": "tlb_layout", "value": "Small pages 1536/6-way or reduced area 1024/4-way + medium pages 256/4-way", "unit": null, "confidence": "confirmed", "evidence": "MMU components / TLB organization", "qualifier": "L2 count refers to standard small-page array only. Reduced-area and medium arrays listed separately."}
+  ]
+}

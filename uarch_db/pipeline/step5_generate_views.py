@@ -12,12 +12,14 @@ Emits:
   - uarch_db/views/06_domain_comparisons.md
   - uarch_db/views/07_cache_and_memory_hierarchy.md
   - uarch_db/views/08_coverage_confidence_and_provenance.md
+  - uarch_db/views/09_cpu_clusters.md and 10_cpu_evidence.md
   - uarch_db/views/dashboard.html
-  - uarch_db/views/csv/{master_chips,cpu_uarchs,gpu_uarchs,claims_ledger}.csv
+  - uarch_db/views/csv/{master_chips,cpu_uarchs,cpu_clusters,gpu_uarchs,claims_ledger}.csv
 """
 
 from __future__ import annotations
 
+from cpu_clusters import METRICS, build_clusters
 import csv
 import html
 import json
@@ -180,6 +182,7 @@ def build_view_02(reconciled_cpu: dict[str, dict], chips: list[dict]) -> str:
     lines = [
         "# View 2: CPU Microarchitecture Side-by-Side Comparison (CPU 核心微架構橫向對比)",
         "",
+        "[逐晶片與核心群組](09_cpu_clusters.md) · [欄位證據與晶片特例](10_cpu_evidence.md) · [完整 CSV](csv/cpu_clusters.csv)", "",
         f"共收錄 **{len(reconciled_cpu)} 種獨立 CPU 核心微架構**。欄位標記 `⚠️N` 代表該核心有 N 項參數在不同來源間存在口徑或數值差異（詳見 [step3_reconciliation_and_conflicts.md](../audit/step3_reconciliation_and_conflicts.md)）。",
         "",
         "## 2.1 High-Performance / Prime / P-Cores (大核 / 效能核，依 ROB 降冪排列)",
@@ -557,6 +560,7 @@ def build_dashboard_html(ledger: dict, uarchs: dict, chips: list[dict], analysis
             }
             for c in chips
         },
+        "cpu_dictionary": METRICS,
         "cpu_uarchs": uarchs["reconciled"]["cpu_uarch"],
         "gpu_uarchs": uarchs["reconciled"]["gpu_uarch"],
         "conflicts": uarchs["conflicts"],
@@ -593,6 +597,7 @@ def build_dashboard_html(ledger: dict, uarchs: dict, chips: list[dict], analysis
   nav.tabs button.active {{ background: var(--accent); color: #071126; border-color: var(--accent); }}
   main {{ padding: 18px 28px 60px; }}
   .controls {{ display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; }}
+  #clusterTable button {{ background:transparent; border:0; font:inherit; }}
   .controls input, .controls select {{ background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font-size: 13px; }}
   .table-wrap {{ overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--panel); }}
   table {{ width: 100%; border-collapse: collapse; font-size: 12.5px; }}
@@ -634,6 +639,7 @@ def build_dashboard_html(ledger: dict, uarchs: dict, chips: list[dict], analysis
 const DATA = {json_blob};
 const TAB_DEFS = [
   ["master", "1. Master Matrix (106 Chips)"],
+  ["clusters", "逐晶片 CPU / TLB"],
   ["cpu", "2. CPU uArch Compare"],
   ["gpu", "3. GPU uArch Compare"],
   ["lineage", "4. Generational Evolution"],
@@ -659,7 +665,7 @@ function renderKPIs() {{
     [s.gpu_uarch_count, "Distinct GPU uArchs"],
     [s.total_sources, "Independent Source Files"],
     [s.total_claims, "Validated Atomic Claims"],
-    [`${{s.cpu_chips_with_rob_entries}}/${{s.chips_with_cpu_uarch}}`, "CPU Chips w/ Verified ROB"],
+    [`${{s.cpu_chips_with_rob_entries}}/${{s.chips_with_cpu_uarch}}`, "CPU Chips w/ ROB (incl. estimates)"],
     [s.total_conflicts, "Logged Source Conflicts"],
     [`${{s.mean_completeness_pct}}%`, "Mean Applicable Coverage"]
   ];
@@ -685,7 +691,7 @@ function openChipModal(cid) {{
     for (const cl of det.cpu_clusters) {{
       const u = cl.uarch_metrics || {{}};
       const l2 = cl.l2_cache_kb_shared_cluster ? (cl.l2_cache_kb_shared_cluster/1024)+"MB shared" : cl.l2_cache_kb_per_core ? cl.l2_cache_kb_per_core+"KB/core" : "—";
-      html += `<tr><td>${{cl.cluster_role}}</td><td class="clickable" onclick="openUarchModal('cpu','${{cl.uarch_id}}')">${{cl.uarch_id}}</td><td>${{cl.core_count}}</td><td>${{cl.max_clock_ghz ?? '—'}} GHz</td><td>${{u.decode_width ?? '—'}}</td><td><b>${{u.rob_entries ?? '—'}}</b></td><td>${{u.l1i_cache_kb ?? '—'}}/${{u.l1d_cache_kb ?? '—'}} KB</td><td>${{l2}}</td></tr>`;
+      html += `<tr><td>${{cl.cluster_role}}</td><td class="clickable" onclick="showCluster(${{clusterRows.findIndex(row=>row.cl===cl)}})">${{cl.uarch_id}}</td><td>${{cl.core_count}}</td><td>${{cl.max_clock_ghz ?? '—'}} GHz</td><td>${{u.decode_width ?? '—'}}</td><td><b>${{u.rob_entries ?? '—'}}</b></td><td>${{u.l1i_cache_kb ?? '—'}}/${{u.l1d_cache_kb ?? '—'}} KB</td><td>${{l2}}</td></tr>`;
     }}
     html += `</table></div>`;
   }}
@@ -706,14 +712,24 @@ function openChipModal(cid) {{
   document.getElementById("modalBg").classList.add("open");
 }}
 
-function openUarchModal(kind, uid) {{
-  const metrics = kind === "cpu" ? DATA.cpu_uarchs[uid] : DATA.gpu_uarchs[uid];
+function openUarchModal(kind, uid, cid, cl) {{
+  const metrics = cl ? clusterMetrics(cid,cl) : kind === "cpu" ? DATA.cpu_uarchs[uid] : DATA.gpu_uarchs[uid];
   let html = `<button class="close-btn" onclick="closeModal()">✕ Close</button>`;
   html += `<h2>${{kind.toUpperCase()}} uArch: <code>${{esc(uid)}}</code></h2>`;
+  if(cl){{
+    const missing=Object.keys(DATA.cpu_dictionary).filter(k=>!(k in metrics));
+    html+='<p>'+esc(cid)+' · '+esc(cl.cluster_role)+' × '+cl.core_count+' · '+esc(cl.l2_note||'')+'</p>';
+    html+='<p>晶片特例 '+esc(cl.chip_override_metrics.join(', ')||'無')+'</p>';
+    html+='<details><summary>未填或不適用 ('+missing.length+')</summary>'+esc(missing.join(', '))+'</details>';
+  }}
   for (const [mname, m] of Object.entries(metrics || {{}})) {{
+    const desc=kind==="cpu"?DATA.cpu_dictionary[mname]?.desc:"";
+    if(desc) html+='<small>'+esc(desc)+'</small>';
     html += `<div class="claim-card ${{m.has_conflict ? 'conflict' : ''}}"><b>${{esc(mname)}}</b>: <span style="color:var(--accent2);font-weight:700">${{esc(m.value)}}</span> ${{esc(m.unit || '')}} ${{tierBadge(m.winning_tier)}} ${{m.has_conflict ? '<span class="badge t3">CONFLICT LOGGED</span>' : ''}}<ul style="margin:6px 0 0 18px;padding:0">`;
     for (const c of m.all_claims) {{
-      html += `<li><code>${{esc(c.source_id)}}</code> (${{esc(c.source_tier)}}): <b>${{esc(c.value)}}</b> ${{c.qualifier ? '['+esc(c.qualifier)+']' : ''}} — <i>${{esc(c.evidence)}}</i></li>`;
+      const url=DATA.sources[c.source_id]?.url;
+      const link=url && /^https?:/.test(url)?`<a target="_blank" rel="noopener noreferrer" href="${{esc(url)}}">${{url.includes("grounding-api-redirect")?"舊轉址":"原文"}}</a>`:"";
+      html += `<li>${{link}} <code>${{esc(c.claim_uid)}}</code> ${{esc(c.confidence)}} (${{esc(c.source_tier)}}): <b>${{esc(c.value)}}</b> ${{c.qualifier ? '['+esc(c.qualifier)+']' : ''}} — <i>${{esc(c.evidence)}}</i></li>`;
     }}
     html += `</ul></div>`;
   }}
@@ -793,6 +809,65 @@ function drawMasterRows() {{
     </tr>`;
   }}
   document.getElementById("masterTbl").innerHTML = html + "</tbody>";
+}}
+
+const clusterRows = DATA.derived_chips.flatMap(c => DATA.chips_detail[c.chip_id].cpu_clusters.map(cl => ({{c,cl}})));
+function clusterMetrics(cid, cl) {{
+  const base = {{...DATA.cpu_uarchs[cl.uarch_id]}};
+  for (const k of cl.chip_override_metrics)
+    base[k] = DATA.chips_detail[cid].chip_level_claims['cpu.'+cl.cluster_role+'.'+k];
+  return base;
+}}
+function renderClusters(){{
+  const roles = [...new Set(clusterRows.map(x => x.cl.cluster_role))].sort();
+  document.getElementById("app").innerHTML = `
+    <div class="controls">
+    <input aria-label="晶片或微架構" id="chipQuery" placeholder="晶片、廠牌或核心，如 A725" oninput="drawClusters()">
+    <select aria-label="核心角色" id="roleFilter" onchange="drawClusters()"><option value="">全部核心</option>${{roles.map(x=>'<option>'+esc(x)+'</option>').join('')}}</select>
+    <select aria-label="比較欄位" id="pickMetric" onchange="drawClusters()"><option value="">加選比較欄位</option>${{Object.keys(DATA.cpu_dictionary).sort().map(x=>'<option>'+esc(x)+'</option>').join('')}}</select>
+    <label><input type="checkbox" id="noEstimate" onchange="drawClusters()"> 隱藏推估與傳聞</label>
+    <span id="matchCount"></span></div>
+    <p>點核心查看來源與缺項。~ 推估或傳聞　⚠ 來源歧異　* 晶片特例　— 缺值或已篩除。IP 參考值不等於逐顆實測。</p>
+    <div class="table-wrap" style="max-height:70vh"><table id="clusterTable"></table></div>`;
+  drawClusters();
+}}
+function drawClusters(){{
+  const el = id => document.getElementById(id);
+  const query = el('chipQuery').value.toLowerCase().trim().split(/\\s+/);
+  const role = el('roleFilter').value, extra = el('pickMetric').value;
+  let count=0;
+  let html='<thead><tr><th>晶片</th><th>角色</th><th>核心 × 數量</th>'+(extra?'<th>'+esc(extra)+'</th>':'')+
+    '<th>GHz</th><th>ITLB</th><th>DTLB</th><th>L2 TLB</th><th>L1 I/D KiB</th><th>L2 KiB</th><th>Decode</th><th>ROB</th><th>LDQ/STQ</th></tr></thead><tbody>';
+  clusterRows.forEach(({{c,cl}},i)=>{{
+    const text=[c.title,c.chip_id,c.maker,cl.cluster_role,cl.uarch_id,cl.l2_note,cl.core_variant,cl.uarch_metrics.core_class].join(' ').toLowerCase();
+    if ((role && cl.cluster_role!==role)||!query.every(x=>text.includes(x))) return;
+    count++;
+    const m=clusterMetrics(c.chip_id, cl);
+    function g(k){{
+      const v=m[k];
+      if(!v) return cl.uarch_id==='arm_cortex_r5f' && k.includes('tlb')?'N/A':'—';
+      const approx=['estimated','rumored'].includes(v.confidence);
+      if(approx && el('noEstimate').checked) return '—';
+      return '<span title="'+esc(v.qualifier||v.winning_source_id)+'">'+(approx?'~':'')+esc(v.value)+(v.has_conflict?'⚠':'')+(cl.chip_override_metrics.includes(k)?'*':'')+'</span>';
+    }}
+    let tlb=m.l2i_tlb_entries?'I '+g('l2i_tlb_entries')+' / D '+g('l2d_tlb_entries'):g('l2_tlb_entries');
+    if (m.l2_tlb_reduced_entries) tlb+=' or '+g('l2_tlb_reduced_entries');
+    if (m.l2_tlb_medium_entries) tlb+=' + M '+g('l2_tlb_medium_entries');
+    if (['arm_cortex_a510','arm_cortex_a520'].includes(cl.uarch_id)) tlb+=' (2C)';
+    const total=DATA.chips_detail[c.chip_id].cache_hierarchy.total_l2_mb_override;
+    const l2=cl.l2_cache_kb_per_core!=null?cl.l2_cache_kb_per_core+'/核':cl.l2_cache_kb_shared_cluster?cl.l2_cache_kb_shared_cluster+'/群':total?total*1024+'/晶片':'—';
+    const cells=['<span class="clickable" onclick="openChipModal(\\''+c.chip_id+'\\')">'+esc(c.title)+'</span>',esc(cl.cluster_role),
+      '<button class="clickable" onclick="showCluster('+i+')">'+esc(cl.core_variant||cl.uarch_id)+' × '+cl.core_count+'</button>'];
+    if(extra) cells.push(g(extra));
+    cells.push(cl.max_clock_ghz??'—',g('l1i_tlb_entries'),g('l1d_tlb_entries'),tlb,g('l1i_cache_kb')+' / '+g('l1d_cache_kb'),l2,g('decode_width'),g('rob_entries'),g('ldq_entries')+' / '+g('stq_entries'));
+    html+='<tr>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+  }});
+  el('matchCount').textContent=count+' / '+clusterRows.length+' 群組';
+  el('clusterTable').innerHTML=html+'</tbody>';
+}}
+function showCluster(i){{
+  const {{c,cl}}=clusterRows[i];
+  openUarchModal('cpu',cl.uarch_id,c.chip_id,cl);
 }}
 
 function renderCPU() {{
@@ -883,6 +958,7 @@ function renderAudit() {{
 
 function renderApp() {{
   if (currentTab==="master") renderMaster();
+  else if (currentTab==="clusters") renderClusters();
   else if (currentTab==="cpu") renderCPU();
   else if (currentTab==="gpu") renderGPU();
   else if (currentTab==="lineage") renderLineage();
@@ -919,6 +995,7 @@ def main() -> int:
         "06_domain_comparisons.md": build_view_06(chips, derived_map),
         "07_cache_and_memory_hierarchy.md": build_view_07(chips, derived_map),
         "08_coverage_confidence_and_provenance.md": build_view_08(ledger, uarchs, analysis, chips, derived_map),
+        "09_cpu_clusters.md": build_clusters(chips, uarchs["reconciled"]["cpu_uarch"], ledger["sources"], write_csv),
         "dashboard.html": build_dashboard_html(ledger, uarchs, chips, analysis),
     }
     for fname, content in views.items():
@@ -932,15 +1009,7 @@ def main() -> int:
     )
 
     cpu_rows = []
-    cpu_keys = [
-        "uarch_id", "isa", "execution_model", "fetch_width", "decode_width", "decode_topology",
-        "uop_cache_entries", "rename_dispatch_width", "rob_entries", "retire_width",
-        "scheduler_int_entries", "scheduler_fp_entries", "prf_int_entries", "prf_fp_vec_entries",
-        "ldq_entries", "stq_entries", "int_alu_ports", "fp_vec_pipes", "simd_width_bits",
-        "load_store_ports", "l1i_cache_kb", "l1i_ways", "l1d_cache_kb", "l1d_ways",
-        "l1d_latency_cycles", "l2_cache_typical_kb", "l2_sharing", "l1d_tlb_entries",
-        "l2_tlb_entries", "pipeline_depth", "source_ids",
-    ]
+    cpu_keys = ["uarch_id", *METRICS, "source_ids"]
     for uid, m in sorted(uarchs["reconciled"]["cpu_uarch"].items()):
         row = {"uarch_id": uid}
         for k in cpu_keys[1:-1]:
@@ -969,7 +1038,7 @@ def main() -> int:
         ledger["claims"],
     )
 
-    print(f"[STEP 5 OK] Generated {len(views)} views (8 Markdown + dashboard.html) and 4 CSV exports in uarch_db/views/")
+    print(f"[STEP 5 OK] Generated {len(views)+1} views (10 Markdown + dashboard.html) and 5 CSV exports in uarch_db/views/")
     return 0
 
 

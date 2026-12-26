@@ -10,7 +10,7 @@
 | Intel | **Intel Arrow Lake-S Full Package** | 2024 | 64/48 | 2432 | 8×3MB; e_core: 16MB shared | 40 | 36 | — | DDR5 | 128 | — |
 | NVIDIA | **NVIDIA GB10** | 2025 | 64/64 | 2560 | 10×2MB; 10×512KB | 25 | 24 | SLC 16 | Unified LPDDR5X (128 GB) | 256 | 273 |
 | Apple | **Apple M2Pro (APL1113)** | 2023 | 192/128 | 3328 | p_core: 32MB shared; e_core: 4MB shared | 36 | — | SLC 24 | LPDDR5-6400 | 256 | 204.8 |
-| Apple | **Apple A20 Pro (APL1Y01)** | 2026 | — | — | p_core: 16MB shared; e_core: 8MB shared | 24 | — | SLC 36 | LPDDR5X (WMCM side-by-side) | 96 | 115 |
+| Apple | **Apple A20 Pro (APL1Y01)** | 2026 | 192/128 | 1664 | p_core: 16MB shared; e_core: 8MB shared | 24 | — | SLC 36 | LPDDR5X (WMCM side-by-side) | 96 | 115 |
 | Apple | **Apple A19 Pro(APL1V12)** | 2025 | 192/128 | 1408 | p_core: 16MB shared; e_core: 6MB shared | 22 | — | SLC 32 | LPDDR5X-9600 | 64 | 76.8 |
 | Apple | **Apple M1Pro（APL1103)** | 2021 | 192/128 | 2944 | p_core: 24MB shared; e_core: 4MB shared | 28 | — | SLC 24 | LPDDR5-6400 | 256 | 204.8 |
 | Apple | **Apple A15 (APL1W07)** | 2021 | 192/128 | 1408 | p_core: 12MB shared; e_core: 4MB shared | 16 | — | SLC 32 | LPDDR4X | 64 | — |
@@ -30,8 +30,8 @@
 | Intel | **Intel Lunar Lake Compute Tile** | 2024 | 64/48 | 832 | 4×2.5MB; e_core: 4MB shared | 14 | 12 | SLC 8 | MoP LPDDR5X-8533 (16/32 GB on-package) | 128 | 136.5 |
 | MediaTek | **MediaTek Dimensity 9600 Pro (MT6995)** | 2026 | 64/128 | — | 2×2MB; 3×1MB; 3×512KB | 8.5 | 16 | SLC 10 | LPDDR6 / LPDDR5X-10667 | 96 | 128 |
 | MediaTek | **MediaTek Dimensity 9500 (MT6993)** | 2025 | 64/128 | 1088 | 1×2MB; 3×1MB; 4×512KB | 7 | 16 | SLC 10 | LPDDR5X-10667 | 64 | 85.3 |
+| Qualcomm | **Qualcomm Snapdragon 8Elite Gen5（SM8850)** | 2025 | 192/96 | 1728 | prime: 12MB shared; big: 12MB shared | 24 | — | SLC 8 | LPDDR5X-10667 | 64 | 85.3 |
 | Qualcomm | **Qualcomm Snapdragon 8Elite（SM8750)** | 2024 | 192/96 | 1728 | prime: 12MB shared; big: 12MB shared | 24 | — | SLC 8 | LPDDR5X-10600 | 64 | 84.8 |
-| Qualcomm | **Qualcomm Snapdragon 8Elite Gen5（SM8850)** | 2025 | 192/96 | — | prime: 12MB shared; big: 12MB shared | 24 | — | SLC 8 | LPDDR5X-10667 | 64 | 85.3 |
 | NVIDIA | **NVIDIA Thor** | 2025 | 64/64 | 1792 | 14×1MB | 14 | 16 | — | Unified LPDDR5X (128 GB) | 256 | 273 |
 | Apple | **Apple M4 (APL1206)** | 2024 | 192/128 | 2432 | p_core: 16MB shared; e_core: 4MB shared | 20 | — | SLC 8 | LPDDR5X-7500 | 128 | 120 |
 | Apple | **Apple M2 (APL1109)** | 2022 | 192/128 | 2048 | p_core: 16MB shared; e_core: 4MB shared | 20 | — | SLC 8 | LPDDR5-6400 | 128 | 102.4 |
@@ -93,5 +93,5 @@
 | NVIDIA | **GP102 (GTX 1080 Ti)** | 2017 | — | — | — | — | — | GPU L2 2.75 | GDDR5X (11 Gbps) | 352 | 484 |
 | NVIDIA | **TU102 (RTX 2080 Ti)** | 2018 | — | — | — | — | — | GPU L2 5.5 | GDDR6 (14 Gbps) | 352 | 616 |
 | Qualcomm | **Qualcomm QAM8797** | 2025 | 192/96 | 5184 | — | — | — | — | LPDDR5X | 256 | — |
-| Qualcomm | **Qualcomm Snapdragon 8Gen5(SM8845)** | 2024 | 192/96 | — | — | — | — | — | LPDDR5X-9600 | 64 | 76.8 |
+| Qualcomm | **Qualcomm Snapdragon 8Gen5(SM8845)** | 2024 | 192/96 | 1728 | — | — | — | — | LPDDR5X-9600 | 64 | 76.8 |
 | Qualcomm | **Qualcomm Snapdragon Wear W5+Gen1( W5100)** | 2022 | 32/32 | 256 | — | — | — | — | LPDDR4X-2133 | 16 | 8.53 |

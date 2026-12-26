@@ -158,6 +158,69 @@ def test_dashboard_html_valid_embedded_json() -> None:
     assert "secondary_core_areas" in data
 
 
+def test_cpu_cluster_exports() -> None:
+    def read(rel):
+        return json.loads((UARCH_DB / rel).read_text(encoding="utf-8"))
+
+    dictionary = read("schemas/metric_dictionary.json")["cpu_uarch_metrics"]
+    ledger = read("build/step2_claims_ledger.json")
+    claims = {c["claim_uid"]: c for c in ledger["claims"]}
+    arches = read("build/step3_reconciled_uarchs.json")["reconciled"]["cpu_uarch"]
+    chips = read("build/step3_enriched_chips.json")["chips"]
+    with (UARCH_DB / "views/csv/cpu_clusters.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    by_role = {(r["chip_id"], r["cluster_role"]): r for r in rows}
+    mapped = {(c["chip_id"], cl["cluster_role"]): cl
+              for path in (UARCH_DB / "mappings").glob("*.json")
+              for c in read(path)["chips"] for cl in c.get("cpu_clusters", [])}
+    assert len(by_role) == len(rows) and by_role.keys() == mapped.keys()
+    index = (UARCH_DB / "views/09_cpu_clusters.md").read_text(encoding="utf-8")
+    evidence = (UARCH_DB / "views/10_cpu_evidence.md").read_text(encoding="utf-8")
+    assert index.count("](../../uarch_db/mappings/") == len(rows)
+    assert all(f"## {anchor}\n" in evidence
+               for anchor in re.findall(r"10_cpu_evidence.md#([^)]+)", index))
+    for chip in chips:
+        cid = chip["chip_id"]
+        for cl in chip["cpu_clusters"]:
+            role, uid = cl["cluster_role"], cl["uarch_id"]
+            row = by_role[cid, role]
+            assert uid == row["uarch_id"] == mapped[cid, role]["uarch_id"]
+            assert int(row["core_count"]) == mapped[cid, role]["core_count"]
+            active = dict(arches[uid])
+            for key in cl["chip_override_metrics"]:
+                active[key] = chip["chip_level_claims"][f"cpu.{role}.{key}"]
+            assert active.keys() <= dictionary.keys()
+            assert {k: v["value"] for k, v in active.items()} == cl["uarch_metrics"]
+            assert set(row["claim_uids"].split(";")) == {v["winning_claim_uid"] for v in active.values()}
+            for k in dictionary:
+                if k not in active:
+                    assert row[k] == ""
+                    continue
+                mv = active[k]
+                claim = claims[mv["winning_claim_uid"]]
+                assert row[k] == str(claim["value"]) == str(mv["value"])
+                assert claim["source_id"] in cl["uarch_source_ids"]
+                if k in cl["chip_override_metrics"]:
+                    assert (claim["target_type"], claim["target_id"], claim["metric"]) == ("chip",cid,f"cpu.{role}.{k}")
+                else:
+                    assert (claim["target_type"], claim["target_id"], claim["metric"]) == ("cpu_uarch",uid,k)
+            if uid.startswith("amd_zen"):
+                assert row["l2i_tlb_entries"] and row["l2d_tlb_entries"] and not row["l2_tlb_entries"]
+            if uid == "arm_cortex_r5f":
+                assert not row["l1i_tlb_entries"] and not row["l1d_tlb_entries"]
+
+    assert by_role["apple-a14-apl1w01","p_core"]["l1d_tlb_entries"] == "256"
+    assert by_role["apple-m1-apl1102","p_core"]["l1d_tlb_entries"] == "160"
+    assert by_role["apple-m4-apl1206","e_core"]["l2_tlb_measured_pages"] == "1024"
+    assert by_role["apple-m4-apl1206","e_core"]["l2_tlb_entries"] == "2048"
+    assert [by_role["qualcomm-8elite-extreme-gen6sm8975",r]["decode_width"]
+            for r in ("prime","big","mid")] == ["9","5","5"]
+    for role in ("p_core","e_core","lp_e"):
+        assert ("intel-meteor-lake-package",role) in by_role
+    assert [by_role["mediatek-dimensity-9600-pro-mt6995",r]["l2_cache_kb_per_core"]
+            for r in ("big","mid")] == ["1024","512"]
+
+
 def main() -> int:
     tests = [
         test_originals_untouched,
@@ -168,6 +231,7 @@ def main() -> int:
         test_view2_classification_and_formatting,
         test_all_views_audits_and_csv_counts,
         test_dashboard_html_valid_embedded_json,
+        test_cpu_cluster_exports,
     ]
     for fn in tests:
         fn()

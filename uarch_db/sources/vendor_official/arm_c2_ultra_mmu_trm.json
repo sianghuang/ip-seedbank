@@ -1,0 +1,21 @@
+{
+  "source_id": "arm_c2_ultra_mmu_trm",
+  "title": "C2-Ultra Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/6a9f647e7db68163f22cf733?token=#page=52",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1i_tlb_entries", "value": 128, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1d_tlb_entries", "value": 96, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l2_tlb_ways", "value": 8, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "tlb_layout", "value": "I: 4/16/64 KiB, 2 MiB. D also 512 MiB. Unified I+D L2.", "unit": null, "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 52–53", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1i_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "Core components / cache geometry · p. 37, 72"},
+    {"target_type": "cpu_uarch", "target_id": "arm_c2_ultra", "metric": "l1d_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "Core components / cache geometry · p. 37, 72"}
+  ]
+}

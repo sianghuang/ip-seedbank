@@ -1,0 +1,18 @@
+{
+  "source_id": "ithome_sm8750",
+  "title": "Snapdragon 8 Elite · Phoenix L and Phoenix M",
+  "publisher": "IT Home",
+  "url": "https://www.ithome.com/0/804/077.htm",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "core_class", "value": "Phoenix L", "unit": null, "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l2_cache_typical_kb", "value": 12288, "unit": "KB", "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_prime", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "core_class", "value": "Phoenix M", "unit": null, "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l2_cache_typical_kb", "value": 12288, "unit": "KB", "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."},
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen2_perf", "metric": "l2_sharing", "value": "shared_cluster", "unit": null, "confidence": "estimated", "evidence": "Oryon CPU · two L and six M cores", "qualifier": "Each group shares its own L2. The article does not separate L1 I/D."}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source_id": "cc_lion_cove_preview",
+  "title": "Lion Cove architecture preview",
+  "publisher": "Chips and Cheese",
+  "url": "https://old.chipsandcheese.com/2024/06/03/intels-lion-cove-architecture-preview/",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "intel_lion_cove", "metric": "l1d_tlb_entries", "value": 128, "unit": "entries", "confidence": "estimated", "evidence": "Memory subsystem · DTLB"}
+  ]
+}

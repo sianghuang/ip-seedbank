@@ -41,7 +41,7 @@
 | 2024 | **Qualcomm Snapdragon 8Elite（SM8750)** | TSMC N3 系列 | 124.07 | `qualcomm_oryon_gen2_prime` | 8 (-20.0%) | 680 (+77.1%) | 85 | 24 | — | 8 |
 | 2024 | **Qualcomm Snapdragon 8Gen5(SM8845)** | TSMC N4 | 103.55 | `qualcomm_oryon_gen3_prime` | 9 (+12.5%) | 650 (-4.4%) | 72.22 | — | — | — |
 | 2025 | **Qualcomm Snapdragon 8Elite Gen5（SM8850)** | TSMC N3 系列 | 126.21 | `qualcomm_oryon_gen3_prime` | 9 (0.0%) | 650 (0.0%) | 72.22 | 24 | — | 8 |
-| 2026 | **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | TSMC N2P | 133.19 | `qualcomm_oryon_gen4` | — | — | — | 16 | — | 8 |
+| 2026 | **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | TSMC N2P | 133.19 | `qualcomm_oryon_gen4` | 9 (0.0%) | — | — | 16 | — | 8 |
 
 ## Qualcomm Snapdragon 7 / 8s Mid-High Series (`qualcomm_sd7_midrange`)
 
@@ -49,9 +49,9 @@
 |-----:|------|------|----------:|--------------------|------------:|---------:|-----------:|--------------:|--------:|---------:|
 | 2021 | **Qualcomm Snapdragon 778G（SM7325）** | TSMC N6 / N7 | — | `arm_cortex_a78` | 4 | 160 | 40 | 1.75 | — | — |
 | 2024 | **Qualcomm Snapdragon 7+Gen3&8sGen3（SM7675/SM8635)** | TSMC N4 | 89.54 | `arm_cortex_x4` | 10 (+150.0%) | 384 (+140.0%) | 38.4 | 3.25 | 8 | — |
-| 2024 | **Qualcomm Snapdragon 7Gen3（SM7550)** | TSMC N4 | 55.17 | `arm_cortex_a715` | 5 (-50.0%) | — | — | 1.5 | 3 | — |
-| 2025 | **Qualcomm Snapdragon 8sGen4(SM8735)** | TSMC N4 | 105.56 | `arm_cortex_x4` | 10 (+100.0%) | 384 (0.0%) | 38.4 | 6 | 8 | 6 |
-| — | **Qualcomm 7Gen4** | TSMC N4 | 70.35 | `arm_cortex_a720` | 5 (-50.0%) | — | — | 2.3 | 3 | — |
+| 2024 | **Qualcomm Snapdragon 7Gen3（SM7550)** | TSMC N4 | 55.17 | `arm_cortex_a715` | 5 (-50.0%) | 192 (-50.0%) | 38.4 | 1.5 | 3 | — |
+| 2025 | **Qualcomm Snapdragon 8sGen4(SM8735)** | TSMC N4 | 105.56 | `arm_cortex_x4` | 10 (+100.0%) | 384 (+100.0%) | 38.4 | 6 | 8 | 6 |
+| — | **Qualcomm 7Gen4** | TSMC N4 | 70.35 | `arm_cortex_a720` | 5 (-50.0%) | 192 (-50.0%) | 38.4 | 2.3 | 3 | — |
 
 ## Qualcomm Arm PC Series (SDM1000 → 8cx → X Elite) (`qualcomm_pc_arm`)
 
@@ -70,7 +70,7 @@
 | 2022 | **MediaTek Dimensity 9200 (MT6985)** | TSMC N4 | 123.19 | `arm_cortex_x3` | 6 (+20.0%) | 320 (+11.1%) | 53.33 | 3 | 8 | 6 |
 | 2023 | **MediaTek Dimensity 9300 (MT6989)** | TSMC N4 | 140.35 | `arm_cortex_x4` | 10 (+66.7%) | 384 (+20.0%) | 38.4 | 3.5 | 8 | 10 |
 | 2024 | **MediaTek Dimensity 9400 (MT6991)** | TSMC N3 系列 | 126.26 | `arm_cortex_x925` | 10 (0.0%) | 768 (+100.0%) | 76.8 | 7 | 12 | 10 |
-| 2025 | **MediaTek Dimensity 9500 (MT6993)** | TSMC N3 系列 | 140.57 | `arm_c1_ultra` | 10 (0.0%) | — | — | 7 | 16 | 10 |
+| 2025 | **MediaTek Dimensity 9500 (MT6993)** | TSMC N3 系列 | 140.57 | `arm_c1_ultra` | 10 (0.0%) | 608 (-20.8%) | 60.8 | 7 | 16 | 10 |
 | 2026 | **MediaTek Dimensity 9600 Pro (MT6995)** | TSMC N2P | 134.02 | `arm_c2_ultra` | 10 (0.0%) | — | — | 8.5 | 16 | 10 |
 
 ## HiSilicon Kirin Series (980 → 9000) (`hisilicon_kirin`)

@@ -1,0 +1,13 @@
+{
+  "source_id": "computerbase_sm8975",
+  "title": "Snapdragon 8 Elite Extreme Gen 6 · 2+3+3 and FlexCache",
+  "publisher": "ComputerBase",
+  "url": "https://www.computerbase.de/news/prozessoren/snapdragon-8-elite-extreme-gen-6-im-benchmark-5-ghz-sind-die-neue-brechstange.99516/",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "qualcomm_oryon_gen4", "metric": "l2_sharing", "value": "shared across all 8 cores (16 MiB FlexCache)", "unit": null, "confidence": "estimated", "evidence": "SoC comparison table, Oryon FlexCache", "qualifier": "SM8975 only"}
+  ]
+}

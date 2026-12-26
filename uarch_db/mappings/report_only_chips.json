@@ -72,7 +72,7 @@
       "lineage": "nvidia_datacenter_ai",
       "chip_role": "automotive_ai_soc",
       "cpu_clusters": [
-        {"cluster_role": "uniform", "uarch_id": "arm_cortex_a78", "core_count": 12, "max_clock_ghz": 2.20, "l2_cache_kb_per_core": 256, "l2_note": "12x Cortex-A78AE (3 clusters x 4 cores)"}
+        {"cluster_role": "uniform", "uarch_id": "arm_cortex_a78", "core_count": 12, "max_clock_ghz": 2.20, "l2_cache_kb_per_core": 256, "core_variant": "Cortex-A78AE", "l2_note": "12x Cortex-A78AE (3 clusters x 4 cores)"}
       ],
       "cache_hierarchy": {"l3_cache_mb": 6, "notes": "3 clusters x 2 MB L3 = 6 MB CPU L3 + 4 MB GPU L2."},
       "gpu": {"uarch_id": "nvidia_ampere_orin_ga10b", "marketing_name": "NVIDIA Ampere GA10B (Orin, CC 8.7)", "compute_units": 16, "full_die_compute_units": 16, "compute_unit_label": "SMs", "fp32_cores_total": 2048, "l2_cache_mb": 4, "max_clock_ghz": 1.30},

@@ -4,21 +4,21 @@
 
 ## 8.1 Overall Pipeline Metrics
 
-- **Independent Source Files (1 file = 1 source)**: `71`
-- **Atomic Claims Extracted & Validated**: `1197`
+- **Independent Source Files (1 file = 1 source)**: `143`
+- **Atomic Claims Extracted & Validated**: `2209`
 - **Total Chips Covered**: `106` (`98` TSMC dieshots + `8` report-only chips)
-- **CPU Chips with Decode Width**: `74 / 77`
-- **CPU Chips with ROB Entries**: `68 / 77`
-- **Mean Applicable Completeness**: `94.0%`
-- **Multi-Source Conflicts Preserved & Logged**: `11`
+- **CPU Chips with Decode Width**: `75 / 77`
+- **CPU Chips with ROB Entries**: `71 / 77`
+- **Mean Applicable Completeness**: `95.8%`
+- **Multi-Source Conflicts Preserved & Logged**: `23`
 
 ## 8.2 Source Trust Tier Distribution
 
 | Tier | Description | Independent Source Files |
 |------|-------------|-------------------------:|
-| `tier1_official` | Official vendor specs, Arm TRMs, AMD SOG, Intel Opt Manual / Hot Chips, NVIDIA Whitepapers | 31 |
-| `tier2_microbenchmark_re` | Rigorous microbenchmarks & physical die teardowns (Chips and Cheese, Dougall Johnson, AnandTech, Kurnal Insights, Geekerwan) | 30 |
-| `tier3_tech_reference` | Technical references (WikiChip, TechPowerUp, Notebookcheck, Wikipedia verified summaries) | 10 |
+| `tier1_official` | Official vendor specs, Arm TRMs, AMD SOG, Intel Opt Manual / Hot Chips, NVIDIA Whitepapers | 67 |
+| `tier2_microbenchmark_re` | Rigorous microbenchmarks & physical die teardowns (Chips and Cheese, Dougall Johnson, AnandTech, Kurnal Insights, Geekerwan) | 40 |
+| `tier3_tech_reference` | Technical references (WikiChip, TechPowerUp, Notebookcheck, Wikipedia verified summaries) | 36 |
 | `tier4_prerelease_leak` | Pre-release / early architectural disclosures where official deep-dives are not yet published | 0 |
 
 ## 8.3 Explicitly Undisclosed / Pending Internal OoO Parameters (Transparent Gap List)
@@ -29,13 +29,10 @@
 |------|-----:|-------------------|-------------:|----:|---------------------|-------|
 | **Apple A20 Pro (APL1Y01)** | 2026 | `apple_a20_p` | — | — | `tier1_official` | TSMC N2 GAA (launched 2026-09-13). P-core 2.497 mm2 excl L2, E-core 0.789 mm2 excl L2 per Kurnal. Internal decode/ROB undisclosed as of Dec 2026. |
 | **MediaTek Dimensity 9600 Pro (MT6995)** | 2026 | `arm_c2_ultra` | 10 | — | `tier1_official` | TSMC N2P (launched 2026-09-15). Kurnal measures C2-Ultra+L2 = 3.02 mm2. Public Arm C2-Ultra/C2-Pro TRMs & ROB not yet published as of Dec 2026. |
-| **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | 2026 | `qualcomm_oryon_gen4` | — | — | `tier1_official` | TSMC N2P (Sep 2026). Kurnal measures L-core 2.052 mm2, M-cores 1.005/0.922 mm2 excl L2. Internal Oryon Gen 4 decode/ROB undisclosed as of Dec 2026. |
+| **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | 2026 | `qualcomm_oryon_gen4` | 9 | — | `tier1_official` | TSMC N2P (Sep 2026). Kurnal measures L-core 2.052 mm2, M-cores 1.005/0.922 mm2 excl L2. Internal Oryon Gen 4 decode/ROB undisclosed as of Dec 2026. |
 | **Xiaomi Xring O3** | 2026 | `arm_c1_ultra` | 10 | — | `tier1_official` | TSMC N3P/N3E (2026); Kurnal physical die 138.35 mm2 (press reports ~133 mm2). C1-Ultra+L2 = 3.054 mm2. Exact Arm C1-Ultra ROB undisclosed by Arm. |
 | **Apple A19 Pro(APL1V12)** | 2025 | `apple_a19_p` | — | — | `tier1_official` | TSMC N3P (2025). Exact P/E internal decode width & ROB not independently microbenchmarked yet (rejected low-quality blog rumors). |
-| **MediaTek Dimensity 9500 (MT6993)** | 2025 | `arm_c1_ultra` | 10 | — | `tier1_official` | TSMC N3P (2025). Kurnal die_analysis measures C1-Ultra+L2 = 3.225 mm2 (PDF report p.25 measures 3.259 mm2 incl. 2MiB L2). Exact Arm C1-Ultra ROB count undisclosed by Arm (+25% OoO window vs X925, ~2,000 in-flight). |
-| **Qualcomm Snapdragon 7Gen3（SM7550)** | 2024 | `arm_cortex_a715` | 5 | — | `tier1_official` | Arm Cortex-A715 internal ROB is not disclosed by Arm TRM. |
 | **Qualcomm Snapdragon Wear W5+Gen1( W5100)** | 2022 | `arm_cortex_a53` | 2 | — | `tier1_official` | In-order quad Cortex-A53 wearable SoC (ROB N/A for in-order). |
-| **Qualcomm 7Gen4** | — | `arm_cortex_a720` | 5 | — | `tier1_official` | SM7750; Arm Cortex-A720 exact ROB is not disclosed by Arm TRM. |
 
 ## 8.4 How to Audit Every Step Yourself
 

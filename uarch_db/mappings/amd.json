@@ -69,7 +69,7 @@
       "chip_role": "mobile_apu",
       "cpu_clusters": [
         {"cluster_role": "big", "uarch_id": "amd_zen4", "core_count": 2, "threads_per_core": 2, "l2_cache_kb_per_core": 1024},
-        {"cluster_role": "mid", "uarch_id": "amd_zen4", "core_count": 4, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "l2_note": "4x dense Zen 4c (identical uarch, smaller area)"}
+        {"cluster_role": "mid", "uarch_id": "amd_zen4", "core_count": 4, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "core_variant": "Zen 4c", "l2_note": "4x dense Zen 4c (identical uarch, smaller area)"}
       ],
       "cache_hierarchy": {"l3_cache_mb": 16},
       "gpu": {"uarch_id": "amd_rdna3", "marketing_name": "Radeon 740M (RDNA 3)", "compute_units": 4, "compute_unit_label": "CUs", "fp32_cores_total": 256},
@@ -83,7 +83,7 @@
       "chip_role": "mobile_apu",
       "cpu_clusters": [
         {"cluster_role": "big", "uarch_id": "amd_zen5_mobile", "core_count": 4, "threads_per_core": 2, "l2_cache_kb_per_core": 1024},
-        {"cluster_role": "mid", "uarch_id": "amd_zen5_mobile", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "l2_note": "8x dense Zen 5c (~25% smaller area)"}
+        {"cluster_role": "mid", "uarch_id": "amd_zen5_mobile", "core_count": 8, "threads_per_core": 2, "l2_cache_kb_per_core": 1024, "core_variant": "Zen 5c", "l2_note": "8x dense Zen 5c (~25% smaller area)"}
       ],
       "cache_hierarchy": {"l3_cache_mb": 24, "notes": "16 MB L3 (4x Zen 5) + 8 MB L3 (8x Zen 5c) = 24 MB."},
       "gpu": {"uarch_id": "amd_rdna3_5", "marketing_name": "Radeon 890M (RDNA 3.5)", "compute_units": 16, "compute_unit_label": "CUs", "fp32_cores_total": 1024, "l2_cache_mb": 2},

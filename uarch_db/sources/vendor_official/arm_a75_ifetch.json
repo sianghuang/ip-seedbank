@@ -1,0 +1,14 @@
+{
+  "source_id": "arm_a75_ifetch",
+  "title": "Cortex-A75 TRM · Instruction fetch",
+  "publisher": "Arm",
+  "url": "https://support.arm.com/documentation/100403/0200/functional-description/technical-overview/components/instruction-fetch",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a75", "metric": "l1i_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "Instruction fetch features"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a75", "metric": "l1i_line_bytes", "value": 64, "unit": "bytes", "confidence": "confirmed", "evidence": "Instruction fetch features"}
+  ]
+}

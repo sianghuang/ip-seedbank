@@ -1,0 +1,20 @@
+{
+  "source_id": "arm_cortex_a55_mmu_trm",
+  "title": "Cortex-A55 Technical Reference Manual · MMU",
+  "publisher": "Arm",
+  "url": "https://documentation-service.arm.com/static/649ac6d4df6cd61d528c2bf1#page=45",
+  "source_tier": "tier1_official",
+  "methodology": "official_trm_opt_manual",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l1i_tlb_entries", "value": 15, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l1d_tlb_entries", "value": 16, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l2_tlb_entries", "value": 1024, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l1i_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l1d_tlb_ways", "value": "FA", "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "l2_tlb_ways", "value": 4, "unit": "ways", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "walk_cache_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "ipa_cache_entries", "value": 64, "unit": "entries", "confidence": "confirmed", "evidence": "MMU components / TLB organization · p. 45", "qualifier": "IP reference configuration"}
+  ]
+}

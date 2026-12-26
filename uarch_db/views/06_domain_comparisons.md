@@ -6,20 +6,20 @@
 
 | Vendor | Chip | Node | Year | Die (mm²) | Cores / Topology | Decode | ROB | L2+L3+SLC (MB) | GPU / NPU | Memory |
 |--------|------|------|-----:|----------:|------------------|-------:|----:|---------------:|-----------|--------|
-| Apple | **Apple A20 Pro (APL1Y01)** | TSMC N2 | 2026 | 98.8 | 2×`apple_a20_p`@4.93G + 4×`apple_a20_e` | — | — | 60 | Apple A20 Pro 7-core GPU (+FP8 Neural Accel/core) / Apple Dual 16-core (32-core) Neural Engine | LPDDR5X (WMCM side-by-side) 96b |
+| Apple | **Apple A20 Pro (APL1Y01)** | TSMC N2 | 2026 | 98.8 | 2×`apple_a20_p`@4.93G + 4×`apple_a20_e` | — | — | 61.62 | Apple A20 Pro 7-core GPU (+FP8 Neural Accel/core) / Apple Dual 16-core (32-core) Neural Engine | LPDDR5X (WMCM side-by-side) 96b |
 | MediaTek | **MediaTek Dimensity 9600 Pro (MT6995)** | TSMC N2P | 2026 | 134.02 | 2×`arm_c2_ultra`@4.55G + 3×`arm_c2_pro`@4.35G + 3×`arm_c2_pro`@3.1G | 10 | — | 34.5 | Arm Mali-G2 Ultra NX MP12 / MediaTek NPU 1090 + Super Efficient NPU 2.0 | LPDDR6 / LPDDR5X-10667 96b |
-| Qualcomm | **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | TSMC N2P | 2026 | 133.19 | 2×`qualcomm_oryon_gen4`@5.01G + 3×`qualcomm_oryon_gen4`@4.03G + 3×`qualcomm_oryon_gen4`@3.74G | — | — | 24 | Adreno Gen 6 (Neural Fusion + matrix cores, 18 MB HPM) | LPDDR6 / LPDDR5X-10600 96b |
+| Qualcomm | **Qualcomm Snapdragon 8 Elite Extreme Gen6(SM8975)** | TSMC N2P | 2026 | 133.19 | 2×`qualcomm_oryon_gen4`@5.01G + 3×`qualcomm_oryon_gen4`@4.03G + 3×`qualcomm_oryon_gen4`@3.74G | 9 | — | 24 | Adreno Gen 6 (Neural Fusion + matrix cores, 18 MB HPM) | LPDDR6 / LPDDR5X-10600 96b |
 | Xiaomi | **Xiaomi Xring O3** | TSMC N3 系列 | 2026 | 138.35 | 2×`arm_c1_ultra`@4.35G + 4×`arm_c1_premium`@3.68G + 4×`arm_c1_pro`@3.15G | 10 | — | 45.38 | Arm Mali-G2 Ultra NX MP16 / Xiaomi Custom 4-Core NPU (200 TOPS) | LPDDR6-10667 96b |
 | Apple | **Apple A19 Pro(APL1V12)** | TSMC N3 系列 | 2025 | 98.69 | 2×`apple_a19_p`@4.26G + 4×`apple_a19_e`@2.6G | — | — | 55.38 | Apple A19 Pro GPU (+2 Neural Accel/core) / Apple Neural Engine (16-core) | LPDDR5X-9600 64b |
-| MediaTek | **MediaTek Dimensity 9500 (MT6993)** | TSMC N3 系列 | 2025 | 140.57 | 1×`arm_c1_ultra`@4.21G + 3×`arm_c1_premium`@3.5G + 4×`arm_c1_pro`@2.7G | 10 | — | 34.06 | Arm Mali-G1 Ultra MP12 / MediaTek NPU 990 (4x MDLA + 2x MVPU) (100 TOPS) | LPDDR5X-10667 64b |
-| Qualcomm | **Qualcomm Snapdragon 8Elite Gen5（SM8850)** | TSMC N3 系列 | 2025 | 126.21 | 2×`qualcomm_oryon_gen3_prime`@4.6G + 6×`qualcomm_oryon_gen3_perf`@3.62G | 9 | 650 | 32 | Adreno 840 (sliced, 18 MB HPM) | LPDDR5X-10667 64b |
+| MediaTek | **MediaTek Dimensity 9500 (MT6993)** | TSMC N3 系列 | 2025 | 140.57 | 1×`arm_c1_ultra`@4.21G + 3×`arm_c1_premium`@3.5G + 4×`arm_c1_pro`@2.7G | 10 | 608 | 34.06 | Arm Mali-G1 Ultra MP12 / MediaTek NPU 990 (4x MDLA + 2x MVPU) (100 TOPS) | LPDDR5X-10667 64b |
+| Qualcomm | **Qualcomm Snapdragon 8Elite Gen5（SM8850)** | TSMC N3 系列 | 2025 | 126.21 | 2×`qualcomm_oryon_gen3_prime`@4.6G + 6×`qualcomm_oryon_gen3_perf`@3.62G | 9 | 650 | 33.69 | Adreno 840 (sliced, 18 MB HPM) | LPDDR5X-10667 64b |
 | Qualcomm | **Qualcomm Snapdragon 8sGen4(SM8735)** | TSMC N4 | 2025 | 105.56 | 1×`arm_cortex_x4`@3.21G + 7×`arm_cortex_a720`@3.0G | 10 | 384 | 21 | Adreno 825 (HW RT) | LPDDR5X-4800 64b |
 | Xiaomi | **Xiaomi Xring O1** | TSMC N3 系列 | 2025 | 114.48 | 2×`arm_cortex_x925`@3.9G + 4×`arm_cortex_a725`@3.4G + 2×`arm_cortex_a725`@1.9G + 2×`arm_cortex_a520`@1.8G | 10 | 768 | 27.62 | Arm Immortalis-G925 MP16 / Xiaomi Custom 6-Core NPU (44 TOPS) | LPDDR5T-9600 64b |
 | Apple | **Apple A18 (APL1V08)** | TSMC N3 系列 | 2024 | 92.43 | 2×`apple_m4_a18_p`@4.04G + 4×`apple_m4_a18_e`@2.42G | 10 | 700 | 25.38 | Apple G17P (5-core) / Apple Neural Engine (16-core) (35 TOPS) | LPDDR5X-7500 64b |
 | Apple | **Apple A18 Pro(APL1V07)** | TSMC N3 系列 | 2024 | 109.72 | 2×`apple_m4_a18_p`@4.04G + 4×`apple_m4_a18_e`@2.42G | 10 | 700 | 45.38 | Apple G17P (6-core) / Apple Neural Engine (16-core) (35 TOPS) | LPDDR5X-7500 64b |
 | MediaTek | **MediaTek Dimensity 9400 (MT6991)** | TSMC N3 系列 | 2024 | 126.26 | 1×`arm_cortex_x925`@3.62G + 3×`arm_cortex_x4`@3.3G + 4×`arm_cortex_a720`@2.4G | 10 | 768 | 30 | Arm Immortalis-G925 MP12 / MediaTek NPU 890 (50 TOPS) | LPDDR5X-10667 64b |
 | Qualcomm | **Qualcomm Snapdragon 7+Gen3&8sGen3（SM7675/SM8635)** | TSMC N4 | 2024 | 89.54 | 1×`arm_cortex_x4`@3.0G + 4×`arm_cortex_a720`@2.8G + 3×`arm_cortex_a520`@2.0G | 10 | 384 | 12.06 | Adreno 735 (8s Gen 3) / Adreno 732 (7+ Gen 3) | LPDDR5X-4200 64b |
-| Qualcomm | **Qualcomm Snapdragon 7Gen3（SM7550)** | TSMC N4 | 2024 | 55.17 | 1×`arm_cortex_a715`@2.63G + 3×`arm_cortex_a715`@2.4G + 4×`arm_cortex_a510`@1.8G | 5 | — | 5.25 | Adreno 720 | LPDDR5-3200 / LPDDR4X 64b |
+| Qualcomm | **Qualcomm Snapdragon 7Gen3（SM7550)** | TSMC N4 | 2024 | 55.17 | 1×`arm_cortex_a715`@2.63G + 3×`arm_cortex_a715`@2.4G + 4×`arm_cortex_a510`@1.8G | 5 | 192 | 5.25 | Adreno 720 | LPDDR5-3200 / LPDDR4X 64b |
 | Qualcomm | **Qualcomm Snapdragon 8Elite（SM8750)** | TSMC N3 系列 | 2024 | 124.07 | 2×`qualcomm_oryon_gen2_prime`@4.32G + 6×`qualcomm_oryon_gen2_perf`@3.53G | 8 | 680 | 33.69 | Adreno 830 (3-slice, 12 MB HPM) | LPDDR5X-10600 64b |
 | Qualcomm | **Qualcomm Snapdragon 8Gen5(SM8845)** | TSMC N4 | 2024 | 103.55 | 2×`qualcomm_oryon_gen3_prime`@3.8G + 6×`qualcomm_oryon_gen3_perf`@3.32G | 9 | 650 | — | Adreno 829 (sliced) | LPDDR5X-9600 64b |
 | Apple | **Apple A17Pro (APL1V02)** | TSMC N3 系列 | 2023 | 113.99 | 2×`apple_m3_a17_p`@3.78G + 4×`apple_m3_a17_e`@2.11G | 9 | 680 | 45.38 | Apple G16P (HW RT, Mesh, Dyn Caching) / Apple Neural Engine (16-core) (35 TOPS) | LPDDR5-6400 64b |
@@ -46,7 +46,7 @@
 | Qualcomm | **Qualcomm Snapdragon 855 (SM8150)** | TSMC N6 / N7 | 2019 | 76.53 | 1×`arm_cortex_a76`@2.84G + 3×`arm_cortex_a76`@2.42G + 4×`arm_cortex_a55`@1.8G | 4 | 128 | 7.5 | Adreno 640 | LPDDR4X-2133 64b |
 | Apple | **Apple A12 (APL1W81)** | TSMC N6 / N7 | 2018 | 85.24 | 2×`apple_vortex_p`@2.49G + 4×`apple_tempest_e`@1.59G | 7 | 352 | 18.75 | Apple G11P / Apple Neural Engine (8-core) (5 TOPS) | LPDDR4X 64b |
 | HUAWEI (HiSilicon) | **Hisilicon Hi3680 (Kirin 980)** | TSMC N6 / N7 | 2018 | 77.82 | 2×`arm_cortex_a76`@2.6G + 2×`arm_cortex_a76`@1.92G + 4×`arm_cortex_a55`@1.8G | 4 | 128 | 7.25 | Arm Mali-G76 MP10 / Dual-Core NPU (Cambricon 1H) | LPDDR4X-2133 64b |
-| Qualcomm | **Qualcomm 7Gen4** | TSMC N4 | — | 70.35 | 1×`arm_cortex_a720`@2.8G + 4×`arm_cortex_a720`@2.4G + 3×`arm_cortex_a520`@1.8G | 5 | — | 6.11 | Adreno 722 | LPDDR5X-4200 64b |
+| Qualcomm | **Qualcomm 7Gen4** | TSMC N4 | — | 70.35 | 1×`arm_cortex_a720`@2.8G + 4×`arm_cortex_a720`@2.4G + 3×`arm_cortex_a520`@1.8G | 5 | 192 | 6.11 | Adreno 722 | LPDDR5X-4200 64b |
 
 ## Client Arm SoCs, Desktop CCDs & Mobile APUs (25 顆)
 

@@ -1,0 +1,15 @@
+{
+  "source_id": "mediatek_d9600_cpu",
+  "title": "Dimensity 9600 Pro · CPU configuration",
+  "publisher": "MediaTek",
+  "url": "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9600-pro",
+  "source_tier": "tier1_official",
+  "methodology": "official_vendor_spec",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9600-pro-mt6995", "metric": "cpu.prime.core_class", "value": "2 × C2-Ultra", "unit": null, "confidence": "confirmed", "evidence": "4th-generation All Big Core CPU · 2+3+3 topology"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9600-pro-mt6995", "metric": "cpu.big.core_class", "value": "3 × C2-Pro (1 MiB L2)", "unit": null, "confidence": "confirmed", "evidence": "4th-generation All Big Core CPU · 2+3+3 topology"},
+    {"target_type": "chip", "target_id": "mediatek-dimensity-9600-pro-mt6995", "metric": "cpu.mid.core_class", "value": "3 × C2-Pro (512 KiB L2)", "unit": null, "confidence": "confirmed", "evidence": "4th-generation All Big Core CPU · 2+3+3 topology"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source_id": "isaref_arm_cortex_a78",
+  "title": "arm_cortex_a78 · Pipeline and cache model",
+  "publisher": "ISARef",
+  "url": "https://isaref.com/chip/arm-cortex-a78",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "retire_width", "value": 6, "unit": "uops/cycle", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "prf_int_entries", "value": 128, "unit": "entries", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "prf_fp_vec_entries", "value": 128, "unit": "entries", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "ldq_entries", "value": 68, "unit": "entries", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a78", "metric": "stq_entries", "value": 48, "unit": "entries", "confidence": "estimated", "evidence": "Pipeline & Cache Specifications / Backend / OoO", "qualifier": "Model estimate only. No independent capacity test. May include sibling-core assumptions. Do not equate queue or ROB counting conventions."}
+  ]
+}

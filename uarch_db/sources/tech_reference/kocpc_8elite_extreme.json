@@ -1,0 +1,19 @@
+{
+  "source_id": "kocpc_8elite_extreme",
+  "title": "Snapdragon 8 Elite Extreme Gen 6 · CPU die analysis",
+  "publisher": "King of Computer Media",
+  "url": "https://en.kocpc.com.tw/archives/25697",
+  "source_tier": "tier3_tech_reference",
+  "methodology": "technical_encyclopedia",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.prime.decode_width", "value": 9, "unit": "inst/cycle", "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.prime.l2_sharing", "value": "shared across all 8 cores (16 MiB FlexCache)", "unit": null, "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.big.decode_width", "value": 5, "unit": "inst/cycle", "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.big.l2_sharing", "value": "shared across all 8 cores (16 MiB FlexCache)", "unit": null, "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.mid.decode_width", "value": 5, "unit": "inst/cycle", "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-extreme-gen6sm8975", "metric": "cpu.mid.l2_sharing", "value": "shared across all 8 cores (16 MiB FlexCache)", "unit": null, "confidence": "estimated", "evidence": "CPU die analysis · Prime and two Performance frequency groups", "qualifier": "SM8975 only, secondary report. One L2 pool, do not multiply by cluster count."},
+    {"target_type": "chip", "target_id": "qualcomm-8elite-gen5sm8850", "metric": "cpu.big.decode_width", "value": 4, "unit": "inst/cycle", "confidence": "estimated", "evidence": "Performance decode comparison with 8 Elite Gen 5", "qualifier": "SM8850 Performance, inferred from predecessor comparison"}
+  ]
+}

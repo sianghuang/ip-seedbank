@@ -1,0 +1,19 @@
+{
+  "source_id": "cc_a510_latency",
+  "title": "Cortex A510 · Two Kids in a Trench Coat",
+  "publisher": "Chips and Cheese",
+  "url": "https://old.chipsandcheese.com/2023/10/01/arms-cortex-a510-two-kids-in-a-trench-coat/comment-page-1/",
+  "source_tier": "tier2_microbenchmark_re",
+  "methodology": "microbenchmark_measurement",
+  "accessed_date": "2026-12-26",
+  "notes": "See claim evidence for section and scope. URL points to the publication or a document mirror.",
+  "extracted_claims": [
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "ras_entries", "value": 8, "unit": "entries", "confidence": "measured", "evidence": "Branch prediction and memory accesses", "qualifier": "Simple addressing, indexed adds one. Measured TLB penalty vs manual minimum."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "btb_l1_entries", "value": 64, "unit": "entries", "confidence": "measured", "evidence": "Branch prediction and memory accesses", "qualifier": "Simple addressing, indexed adds one. Measured TLB penalty vs manual minimum."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l1d_latency_cycles", "value": 3, "unit": "cycles", "confidence": "measured", "evidence": "Branch prediction and memory accesses", "qualifier": "Simple addressing, indexed adds one. Measured TLB penalty vs manual minimum."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "lsu_topology", "value": "1 LS + 1 LD", "unit": null, "confidence": "measured", "evidence": "Branch prediction and memory accesses", "qualifier": "Simple addressing, indexed adds one. Measured TLB penalty vs manual minimum."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_tlb_hit_penalty", "value": 5, "unit": "cycles", "confidence": "measured", "evidence": "Branch prediction and memory accesses", "qualifier": "Simple addressing, indexed adds one. Measured TLB penalty vs manual minimum."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a510", "metric": "l2_tlb_entries", "value": 2048, "unit": "entries", "confidence": "estimated", "evidence": "L2 TLB index analysis", "qualifier": "Upper bound inferred from 256 sets × 8 ways. Dual-core complex shared."},
+    {"target_type": "cpu_uarch", "target_id": "arm_cortex_a55", "metric": "btb_l1_entries", "value": 32, "unit": "entries", "confidence": "estimated", "evidence": "Branch prediction · A510 has twice A55 capacity", "qualifier": "64 / 2 inferred"}
+  ]
+}
