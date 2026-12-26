@@ -1,0 +1,2677 @@
+{
+  "source": {
+    "site": "Kurnal Insights",
+    "reports_index_url": "https://kurnal-insights.com/reports/",
+    "fetched_at": "2026-12-26T09:11:23Z",
+    "scope": "All 5 free TSMC-related on-chip/SM/SRAM analysis PDF reports + Kurnal Insights Logic/SRAM reference density tables",
+    "paid_or_preorder_tsmc_reports_excluded": [
+      {
+        "title": "Apple A20 Pro",
+        "status": "paid",
+        "price_usd": 6500,
+        "url": "https://kurnal-insights.com/reports/apple-a20-pro/"
+      },
+      {
+        "title": "MediaTek Dimensity 9600 Pro",
+        "status": "preorder",
+        "price_usd": 6500,
+        "url": "https://kurnal-insights.com/reports/mediatek-dimensity-9600-pro/"
+      },
+      {
+        "title": "Qualcomm Snapdragon 8 Elite Extreme Gen6",
+        "status": "preorder",
+        "price_usd": 4500,
+        "url": "https://kurnal-insights.com/reports/qualcomm-snapdragon-8-elite-extreme-gen6/"
+      }
+    ]
+  },
+  "summary": {
+    "total_free_reports": 5,
+    "total_pdf_pages": 222,
+    "total_pdf_size_mb": 33.06,
+    "measured_tsmc_sram_ips": 7,
+    "tsmc_reference_sram_nodes": 12,
+    "tsmc_reference_logic_nodes": 29
+  },
+  "measured_sram_ip_summary": [
+    {
+      "report": "apple_a19_pro",
+      "chip": "Apple A19 Pro (APL1V12)",
+      "process_node": "TSMC N3P",
+      "ip_name": "SRAM IP #1",
+      "block_capacity_kib": 128,
+      "block_area_mm2": 0.03,
+      "macro_density_mbit_per_mm2": 33.33,
+      "bitcell_proportion_pct": 73.33,
+      "periphery_logic_proportion_pct": 26.67,
+      "bitcell_area_um2_per_bit": 0.02098
+    },
+    {
+      "report": "apple_a19_pro",
+      "chip": "Apple A19 Pro (APL1V12)",
+      "process_node": "TSMC N3P",
+      "ip_name": "SRAM IP #2",
+      "block_capacity_kib": 128,
+      "block_area_mm2": 0.0264,
+      "macro_density_mbit_per_mm2": 37.878,
+      "bitcell_proportion_pct": 81.818,
+      "periphery_logic_proportion_pct": 18.182,
+      "bitcell_area_um2_per_bit": 0.020599
+    },
+    {
+      "report": "apple_a19_pro",
+      "chip": "Apple A19 Pro (APL1V12)",
+      "process_node": "TSMC N3P",
+      "ip_name": "SRAM IP #3",
+      "block_capacity_kib": 64,
+      "block_area_mm2": 0.01625,
+      "macro_density_mbit_per_mm2": 30.769,
+      "bitcell_proportion_pct": 69.144,
+      "periphery_logic_proportion_pct": 30.856,
+      "bitcell_area_um2_per_bit": 0.02143
+    },
+    {
+      "report": "apple_c1_n1",
+      "chip": "Apple C1 RF (APL1088)",
+      "process_node": "TSMC N7 Family",
+      "ip_name": "APL1088 SRAM IP #1",
+      "block_capacity_kib": 64,
+      "block_area_mm2": 0.0255,
+      "macro_density_mbit_per_mm2": 19.6,
+      "bitcell_proportion_pct": 56.47,
+      "periphery_logic_proportion_pct": 43.53,
+      "bitcell_area_um2_per_bit": 0.027465
+    },
+    {
+      "report": "apple_c1_n1",
+      "chip": "Apple C1 RF (APL1088)",
+      "process_node": "TSMC N7 Family",
+      "ip_name": "APL1088 SRAM IP #2",
+      "block_capacity_kib": 64,
+      "block_area_mm2": 0.021,
+      "macro_density_mbit_per_mm2": 23.8,
+      "bitcell_proportion_pct": 68.57,
+      "periphery_logic_proportion_pct": 31.43,
+      "bitcell_area_um2_per_bit": 0.027465
+    },
+    {
+      "report": "apple_c1_n1",
+      "chip": "Apple C1 Modem (APL1114)",
+      "process_node": "TSMC N5 Family",
+      "ip_name": "APL1114 SRAM IP #3",
+      "block_capacity_kib": 64,
+      "block_area_mm2": 0.0182,
+      "macro_density_mbit_per_mm2": 27.47,
+      "bitcell_proportion_pct": 65.93,
+      "periphery_logic_proportion_pct": 34.07,
+      "bitcell_area_um2_per_bit": 0.02403
+    },
+    {
+      "report": "apple_c1_n1",
+      "chip": "Apple N1 (338S01212)",
+      "process_node": "TSMC N7 HP",
+      "ip_name": "Apple N1 SRAM IP #4",
+      "block_capacity_kib": 64,
+      "block_area_mm2": 0.024734,
+      "macro_density_mbit_per_mm2": 20.215,
+      "bitcell_proportion_pct": 62.165,
+      "periphery_logic_proportion_pct": 37.835,
+      "bitcell_area_um2_per_bit": 0.029327
+    }
+  ],
+  "reports": {
+    "apple_a19_pro": {
+      "meta": {
+        "title": "Apple A19 Pro on chip analyze",
+        "version": "V1.0",
+        "report_date": "2025-12-20",
+        "published_date": "2026-02-23",
+        "report_url": "https://kurnal-insights.com/reports/apple-a19-pro-on-chip-analyze/",
+        "pdf_url": "https://kurnal-insights.com/uploads/Report/A19Pro-Report%20analyzeV1.pdf",
+        "local_pdf_path": "reports/A19Pro-Report-analyzeV1.pdf",
+        "file_size_bytes": 10728442,
+        "file_size_mb": 10.23,
+        "page_count": 78,
+        "sha256": "dcdd6984a668c8eac2effa8391255d8c058419ee779b3c970214859ca04c9651",
+        "matched_chip_ids": [
+          "apple-a19-proapl1v12"
+        ],
+        "comparison_chip_ids": [
+          "apple-a18-proapl1v07"
+        ],
+        "logic_sram_breakdown_depth": "full_die_stdcell_lib + ip_and_cluster_l2_split + sram_macro_bitcell_vs_periphery"
+      },
+      "chip_id": "apple-a19-proapl1v12",
+      "comparison_chip_id": "apple-a18-proapl1v07",
+      "process_node": "TSMC N3P",
+      "package": {
+        "type": "TSMC InFO-PoP",
+        "width_mm": 12.6,
+        "height_mm": 16.0,
+        "thickness_mm": 0.95,
+        "product_marking": "APL1V12 / 339S01837",
+        "package_date_code": "2025W29",
+        "dram_marking": "K3KLMLM0FM-HGCV (Samsung 12GB LPDDR5X, 2025W22)",
+        "ipds": [
+          {
+            "id": "IPDs #1",
+            "size_mm": "1.91 x 1.78",
+            "count": 1
+          },
+          {
+            "id": "IPDs #2",
+            "size_mm": "0.86 x 1.78",
+            "count": 1
+          },
+          {
+            "id": "IPDs #3",
+            "size_mm": "0.90 x 1.02",
+            "count": 3
+          },
+          {
+            "id": "IPDs #4",
+            "size_mm": "0.70 x 0.86",
+            "count": 4
+          }
+        ]
+      },
+      "die": {
+        "width_mm": 8.03,
+        "height_mm": 12.29,
+        "gross_area_mm2": 98.69,
+        "active_width_mm": 7.96,
+        "active_height_mm": 12.1,
+        "active_area_mm2": 96.316,
+        "thickness_um": 230,
+        "die_mark": "TM UA28",
+        "tapeout_year": 2025,
+        "die_per_wafer": 664,
+        "die_per_mask": "8:1"
+      },
+      "yield_and_cost_model": {
+        "model": "Murphy's yield model (manufacturing yield only, excluding packaging)",
+        "scenarios": [
+          {
+            "label": "High yield",
+            "d0": 0.06,
+            "yield_pct": 94.39,
+            "good_dpw": 617,
+            "cost_usd_at_16k_wafer": 25.93,
+            "cost_usd_at_18k_wafer": 29.17,
+            "cost_usd_at_20k_wafer": 32.41
+          },
+          {
+            "label": "Middle yield",
+            "d0": 0.1,
+            "yield_pct": 90.856,
+            "good_dpw": 594,
+            "cost_usd_at_16k_wafer": 26.936,
+            "cost_usd_at_18k_wafer": 30.3,
+            "cost_usd_at_20k_wafer": 33.67
+          },
+          {
+            "label": "Low yield",
+            "d0": 0.15,
+            "yield_pct": 86.65,
+            "good_dpw": 567,
+            "cost_usd_at_16k_wafer": 28.22,
+            "cost_usd_at_18k_wafer": 31.75,
+            "cost_usd_at_20k_wafer": 35.27
+          },
+          {
+            "label": "Ultra low yield",
+            "d0": 0.2,
+            "yield_pct": 82.67,
+            "good_dpw": 541,
+            "cost_usd_at_16k_wafer": 29.58,
+            "cost_usd_at_18k_wafer": 33.27,
+            "cost_usd_at_20k_wafer": 36.97
+          }
+        ]
+      },
+      "standard_cell_library_breakdown": {
+        "source_pages": [
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "active_area_mm2": 96.316,
+        "estimated_total_transistors_m": 18884.74,
+        "estimated_total_transistors_b": 18.88,
+        "libraries": [
+          {
+            "library": "UHD lib",
+            "cell_height_nm": 143,
+            "gate_pitch_nm": 48,
+            "logic_density_mtr_per_mm2": 214.7,
+            "area_mm2": 49.761,
+            "area_share_of_active_pct": 51.66,
+            "transistors_m": 10683.69
+          },
+          {
+            "library": "HD lib",
+            "cell_height_nm": 169,
+            "gate_pitch_nm": 48,
+            "logic_density_mtr_per_mm2": 181.67,
+            "area_mm2": 33.846,
+            "area_share_of_active_pct": 35.14,
+            "transistors_m": 6148.8
+          },
+          {
+            "library": "HP lib",
+            "cell_height_nm": 169,
+            "gate_pitch_nm": 54,
+            "logic_density_mtr_per_mm2": 161.48,
+            "area_mm2": 12.709,
+            "area_share_of_active_pct": 13.2,
+            "transistors_m": 2052.25
+          }
+        ]
+      },
+      "ip_breakdown": {
+        "cpu_all_cluster": {
+          "source_pages": [
+            28,
+            29
+          ],
+          "area_mm2": 19.923,
+          "share_of_gross_die_pct": 20.19,
+          "comparison_a18_pro_area_mm2": 20.889,
+          "change_vs_a18_pro_pct": -4.62
+        },
+        "cpu_p_cluster": {
+          "source_pages": [
+            30,
+            33,
+            34,
+            35,
+            36
+          ],
+          "area_mm2": 13.349,
+          "comparison_a18_pro_area_mm2": 14.317,
+          "change_vs_a18_pro_pct": -6.76,
+          "subblocks": {
+            "p_core": {
+              "count": 2,
+              "clock_ghz": 4.26,
+              "single_area_mm2": 3.259,
+              "total_area_mm2": 6.518,
+              "comparison_a18_pro_single_area_mm2": 3.335,
+              "comparison_a18_pro_clock_ghz": 4.04,
+              "change_vs_a18_pro_pct": -2.27
+            },
+            "p_l2_cache_sram": {
+              "capacity_mib": 16,
+              "area_mm2": 5.487,
+              "comparison_a18_pro_area_mm2": 6.07,
+              "change_vs_a18_pro_pct": -9.6,
+              "sram_ip_ref": "SRAM IP #1",
+              "note": "Visually verified on slide p.35 (5.487 mm2 vs A18 Pro 6.07 mm2)."
+            },
+            "p_amx": {
+              "count": 8,
+              "single_area_mm2": 0.08,
+              "total_area_mm2": 0.64,
+              "note": "Similar layout to A18 Pro (likely same IP)."
+            },
+            "p_cluster_adpll_and_other_derived_mm2": 0.704
+          },
+          "derived_l2_sram_share_of_cluster_pct": 41.1
+        },
+        "cpu_e_cluster": {
+          "source_pages": [
+            31,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "area_mm2": 6.574,
+          "comparison_a18_pro_area_mm2": 6.572,
+          "library_note": "Global 2-2 HD Library",
+          "subblocks": {
+            "e_core": {
+              "count": 4,
+              "clock_ghz": 2.6,
+              "single_area_mm2": 0.786,
+              "total_area_mm2": 3.144,
+              "comparison_a18_pro_single_area_mm2": 0.722,
+              "change_vs_a18_pro_pct": 8.8
+            },
+            "e_l2_cache_sram": {
+              "capacity_mib": 6,
+              "area_mm2": 1.489,
+              "comparison_a18_pro_capacity_mib": 4,
+              "comparison_a18_pro_area_mm2": 1.128,
+              "change_vs_a18_pro_pct": 32.0,
+              "sram_ip_ref": "SRAM IP #1"
+            },
+            "e_amx": {
+              "count": 2,
+              "single_area_mm2": 0.127,
+              "total_area_mm2": 0.254
+            },
+            "pmu": {
+              "design": "2+1 (2 Main + 1 Aux/Clock)",
+              "main_unit_count": 2,
+              "main_unit_area_mm2": 0.38,
+              "main_total_area_mm2": 0.76
+            },
+            "e_cluster_aux_and_other_derived_mm2": 0.927
+          },
+          "derived_l2_sram_share_of_cluster_pct": 22.65
+        },
+        "gpu": {
+          "source_pages": [
+            46,
+            47,
+            48
+          ],
+          "core_count": 6,
+          "clock_ghz": 1.62,
+          "total_area_mm2": 21.215,
+          "share_of_gross_die_pct": 21.5,
+          "comparison_a18_pro_total_area_mm2": 19.197,
+          "comparison_a18_pro_clock_ghz": 1.47,
+          "single_core_area_mm2": 2.963,
+          "comparison_a18_pro_single_core_area_mm2": 2.766,
+          "neural_accelerator_per_core": {
+            "count": 2,
+            "single_area_mm2": 0.07,
+            "total_per_core_mm2": 0.14
+          },
+          "note": "Slide p.48 image labels accidentally swapped A19 Pro / A18 Pro numbers; prose confirms A19 Pro single-core grew from 2.766 mm2 (A18 Pro) to 2.963 mm2."
+        },
+        "npu_ane": {
+          "source_pages": [
+            65,
+            66,
+            67
+          ],
+          "core_count": 16,
+          "total_area_mm2": 5.216,
+          "share_of_gross_die_pct": 5.29,
+          "single_core_area_mm2": 0.15,
+          "comparison_a18_pro_single_core_area_mm2": 0.1875,
+          "single_core_change_pct": -20.0,
+          "shared_cache_kib": 2112,
+          "l1_cache_per_core_kib": 16,
+          "comparison_a18_pro_total_area_note": "Slide p.67 text states shrank by 1.274 mm2 to 5.216 mm2 (implying 6.49 mm2), while right-hand diagram label prints 6.9 mm2 (with label typo 'ANE @A19pro')."
+        },
+        "isp": {
+          "source_pages": [
+            69,
+            70,
+            71,
+            72
+          ],
+          "total_area_mm2": 5.491,
+          "comparison_a18_pro_total_area_mm2": 5.586,
+          "change_vs_a18_pro_pct": -1.7,
+          "dual_lpe_cores_block": {
+            "total_area_mm2": 0.63,
+            "comparison_a18_pro_total_area_mm2": 0.756,
+            "change_vs_a18_pro_pct": -16.7,
+            "core_count": 2,
+            "single_core_area_mm2": 0.21,
+            "comparison_a18_pro_single_core_area_mm2": 0.25,
+            "shared_l2_cache_kib": 512,
+            "derived_shared_l2_and_glue_mm2": 0.21
+          }
+        },
+        "media_engine": {
+          "source_pages": [
+            74,
+            75
+          ],
+          "unit_count": 1,
+          "total_area_mm2": 2.264,
+          "comparison_a18_pro_unit_count": 2,
+          "comparison_a18_pro_total_area_mm2": 5.3,
+          "change_vs_a18_pro_pct": -57.3
+        },
+        "lpddr5x_phy": {
+          "source_pages": [
+            77,
+            78
+          ],
+          "channel_config": "4 x 16-bit LPDDR5X PHY",
+          "count": 4,
+          "single_phy_area_mm2": 0.854,
+          "total_area_mm2": 3.416,
+          "comparison_a18_pro_single_phy_area_mm2": 1.125,
+          "total_area_saving_mm2": 1.084
+        },
+        "slc": {
+          "source_pages": [
+            28,
+            50
+          ],
+          "capacity_mib": 32,
+          "sram_ip_ref": "SRAM IP #1",
+          "derived_estimated_macro_area_mm2": 7.739,
+          "note": "Derived from 8 MiB macro density 33.079 Mbit/mm2 on slide p.51 (4 x 1.9347 mm2 = 7.739 mm2)."
+        }
+      },
+      "sram_ip_breakdown": [
+        {
+          "name": "SRAM IP #1",
+          "source_pages": [
+            50,
+            51,
+            52,
+            53,
+            60
+          ],
+          "usage": "SLC (32 MiB) + P-Cluster L2 (16 MiB) + E-Cluster L2 (6 MiB) = 54 MiB total",
+          "total_chip_capacity_mib": 54,
+          "block_capacity_kib": 128,
+          "block_width_um": 250,
+          "block_height_um": 120,
+          "block_area_mm2": 0.03,
+          "sub_array_layout": "4 x 32 KiB (50 um x 110 um each)",
+          "bitcell_array_area_um2": 22000,
+          "bitcell_proportion_pct": 73.33,
+          "periphery_logic_proportion_pct": 26.67,
+          "macro_density_kib_per_mm2": 4266.66,
+          "macro_density_mbit_per_mm2": 33.33,
+          "bitcell_area_um2_per_bit": 0.02098,
+          "large_macro_8mib": {
+            "width_um": 1908,
+            "height_um": 1014,
+            "area_mm2": 1.9347,
+            "blocks_grid": "4 x 16 = 64 blocks of 128 KiB",
+            "macro_density_mbit_per_mm2": 33.079
+          }
+        },
+        {
+          "name": "SRAM IP #2",
+          "source_pages": [
+            54,
+            55,
+            56,
+            61
+          ],
+          "usage": "SE (6 MiB = 30 blocks 3840 KiB + 18 blocks 2304 KiB = 48 blocks)",
+          "total_chip_capacity_mib": 6,
+          "block_capacity_kib": 128,
+          "block_width_um": 220,
+          "block_height_um": 120,
+          "block_area_mm2": 0.0264,
+          "sub_array_layout": "4 x 32 KiB (100 um x 54 um each)",
+          "bitcell_array_area_um2": 21600,
+          "bitcell_proportion_pct": 81.818,
+          "periphery_logic_proportion_pct": 18.182,
+          "macro_density_kib_per_mm2": 4848.48,
+          "macro_density_mbit_per_mm2": 37.878,
+          "bitcell_area_um2_per_bit": 0.020599
+        },
+        {
+          "name": "SRAM IP #3",
+          "source_pages": [
+            57,
+            58,
+            59,
+            62
+          ],
+          "usage": "640 KiB region (10 blocks of 64 KiB)",
+          "total_chip_capacity_kib": 640,
+          "block_capacity_kib": 64,
+          "block_width_um": 130,
+          "block_height_um": 125,
+          "block_area_mm2": 0.01625,
+          "sub_array_layout": "4 x 16 KiB (53 um x 53 um each)",
+          "bitcell_array_area_um2": 11236,
+          "bitcell_proportion_pct": 69.144,
+          "periphery_logic_proportion_pct": 30.856,
+          "macro_density_kib_per_mm2": 3938.46,
+          "macro_density_mbit_per_mm2": 30.769,
+          "bitcell_area_um2_per_bit": 0.02143
+        }
+      ]
+    },
+    "mediatek_dimensity_9500": {
+      "meta": {
+        "title": "MediaTek Dimensity 9500",
+        "version": "V1",
+        "report_date": "2025-12-01",
+        "published_date": "2026-02-23",
+        "report_url": "https://kurnal-insights.com/reports/mediatek-dimensity-9500-/",
+        "pdf_url": "https://kurnal-insights.com/uploads/Report/D9500%20V1.pdf",
+        "local_pdf_path": "reports/D9500-V1.pdf",
+        "file_size_bytes": 9874520,
+        "file_size_mb": 9.42,
+        "page_count": 55,
+        "sha256": "fe5ffc276ac0374c48e05c02b6ace20e48620f79cd8034f6a0d5f07d0906dd9a",
+        "matched_chip_ids": [
+          "mediatek-dimensity-9500-mt6993"
+        ],
+        "comparison_chip_ids": [
+          "mediatek-dimensity-9400-mt6991"
+        ],
+        "logic_sram_breakdown_depth": "full_die_stdcell_lib + ip_and_core_areas + cache_capacities_only"
+      },
+      "chip_id": "mediatek-dimensity-9500-mt6993",
+      "comparison_chip_id": "mediatek-dimensity-9400-mt6991",
+      "process_node": "TSMC N3P",
+      "package": {
+        "type": "HB MUFPOP",
+        "width_mm": 14.0,
+        "height_mm": 16.4,
+        "thickness_mm": 0.455,
+        "ball_pitch_mm": 0.35,
+        "part_number": "MT6993Z",
+        "package_date_code": "2025W21"
+      },
+      "die": {
+        "width_mm": 10.88,
+        "height_mm": 12.92,
+        "gross_area_mm2": 140.57,
+        "active_area_mm2": 136.1,
+        "thickness_um": 200,
+        "die_mark": "22 FEB 2025 BHJ11471B",
+        "die_per_wafer": 458,
+        "die_per_mask": "6:1"
+      },
+      "standard_cell_library_breakdown": {
+        "source_pages": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "claimed_transistors_b": 30.0,
+        "estimated_transistors_b": 27.3,
+        "claimed_density_mtr_per_mm2": 213.41,
+        "comparison_d9400": {
+          "claimed_transistors_b": 29.1,
+          "claimed_density_mtr_per_mm2": 230.47
+        },
+        "comparison_d9300": {
+          "claimed_transistors_b": 22.7,
+          "claimed_density_mtr_per_mm2": 161.73
+        },
+        "libraries": [
+          {
+            "library": "TSMC N3 2-1 Ultra HD lib",
+            "cell_height_nm": 143,
+            "gate_pitch_nm": 48,
+            "logic_density_mtr_per_mm2": 214.7,
+            "area_mm2": 78.375,
+            "transistors_m": 16827.0,
+            "usage": "Non-CPU/NPU/GPU/IO side"
+          },
+          {
+            "library": "TSMC N3 2-2 HD lib",
+            "cell_height_nm": 169,
+            "gate_pitch_nm": "48/54",
+            "logic_density_mtr_per_mm2": "181.67/161.48",
+            "area_mm2": 47.385,
+            "transistors_m": 10486.9,
+            "usage": "CPU, NPU, GPU, IO"
+          },
+          {
+            "library": "TSMC N3 3-2 HP lib",
+            "cell_height_nm": 195,
+            "gate_pitch_nm": 54,
+            "logic_density_mtr_per_mm2": 157.44,
+            "area_mm2": 0.0,
+            "transistors_m": 0.0,
+            "usage": "None"
+          }
+        ]
+      },
+      "ip_breakdown": {
+        "cpu_cluster": {
+          "source_pages": [
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            32,
+            34,
+            35,
+            37,
+            38,
+            39
+          ],
+          "total_area_with_suspected_sme_mm2": 28.75,
+          "area_without_suspected_sme_mm2": 25.84,
+          "share_of_gross_die_pct": 18.38,
+          "comparison_d9400_area_mm2": 21.42,
+          "change_vs_d9400_with_sme_pct": 34.22,
+          "l3_cache_mib": 16,
+          "slc_mib": 10,
+          "suspected_sme": {
+            "core_count": 4,
+            "area_mm2": 2.91,
+            "cache_kib": 640
+          },
+          "cores": {
+            "c1_ultra": {
+              "count": 1,
+              "clock_ghz": 4.21,
+              "area_mm2": 3.259,
+              "estimated_transistors_m": 555,
+              "library": "TSMC N3 2-2 Fin HD (169nm x 48nm)",
+              "l2_cache_mib": 2,
+              "power_gate_area_mm2": 0.2,
+              "comparison_d9400_x925": {
+                "area_mm2": 3.335,
+                "estimated_transistors_m": 464,
+                "library": "TSMC N3 3-2 Fin HP (195nm x 54nm)",
+                "l2_cache_mib": 2,
+                "power_gate_area_mm2": 0.389,
+                "area_change_pct": -2.27,
+                "transistor_change_pct": 19.61,
+                "power_gate_change_pct": -48.58
+              }
+            },
+            "c1_prem": {
+              "count": 3,
+              "clock_ghz": 3.5,
+              "area_mm2": 1.91,
+              "l2_cache_mib": 1,
+              "comparison_d9400_x4m": {
+                "area_mm2": 1.687,
+                "l2_cache_mib": 1
+              }
+            },
+            "c1_pro": {
+              "count": 4,
+              "clock_ghz": 2.7,
+              "area_mm2": 1.131,
+              "l2_cache_kib": 512,
+              "power_routing": "Perimeter power routing (vs A720 power stripe distribution)",
+              "comparison_d9400_a720": {
+                "area_mm2": 0.976,
+                "l2_cache_kib": 512,
+                "area_change_pct": 15.88
+              }
+            }
+          }
+        },
+        "gpu": {
+          "source_pages": [
+            41,
+            42,
+            43,
+            45,
+            46
+          ],
+          "name": "Mali G1-Ultra MP12",
+          "core_count": 12,
+          "clock_ghz": 1.7,
+          "total_area_mm2": 24.232,
+          "share_of_gross_die_pct": 17.24,
+          "l2_cache_mib": 2,
+          "single_core_area_mm2": 1.55,
+          "single_core_transistors_m": 282,
+          "library": "TSMC N3 2-1 Fin",
+          "comparison_d9400_g925": {
+            "total_area_mm2": 21.959,
+            "share_of_gross_die_pct": 17.39,
+            "total_area_change_pct": 10.35,
+            "single_core_area_mm2": 1.385,
+            "single_core_transistors_m": 252,
+            "single_core_change_pct": 11.91
+          }
+        },
+        "npu_990": {
+          "source_pages": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "total_area_mm2": 12.595,
+          "comparison_d9400_apu890_area_mm2": 10.414,
+          "change_vs_d9400_pct": 20.9,
+          "npu_l2_cache_mib": 4,
+          "mdla": {
+            "count": 4,
+            "vector_cu": 6,
+            "single_core_area_mm2": 1.811,
+            "cache_kib": 1024,
+            "comparison_d9400_mdla": {
+              "vector_cu": 2,
+              "single_core_area_mm2": 1.08,
+              "cache_kib_estimated": 512,
+              "area_change_pct": 67.68
+            }
+          },
+          "mvpu": {
+            "count": 2,
+            "single_core_area_mm2": 0.62,
+            "cache_kib": 512,
+            "comparison_d9400_mvpu": {
+              "single_core_area_mm2": 0.908,
+              "cache_kib": 512,
+              "area_change_pct": -31.7
+            }
+          }
+        }
+      }
+    },
+    "nvidia_gpu_sm_data": {
+      "meta": {
+        "title": "<Not completed> Nvidia GPU SM DATA",
+        "version": "V0 (TEST)",
+        "report_date": "2026-03-21",
+        "published_date": "2026-03-25",
+        "report_url": "https://kurnal-insights.com/reports/not-completed-nvidia-gpu-sm-data/",
+        "pdf_url": "https://kurnal-insights.com/uploads/Report/NVIDIAGPUSM.pdf",
+        "local_pdf_path": "reports/NVIDIAGPUSM.pdf",
+        "file_size_bytes": 8409684,
+        "file_size_mb": 8.02,
+        "page_count": 33,
+        "sha256": "73fdfb26d4916e6aa2388eb8509be2ac5c6b01a4bdbed0d3282dbc857ad5debd",
+        "matched_chip_ids": [
+          "nvidia-ad1024090",
+          "nvidia-gb2025090",
+          "nvidia-thor",
+          "nvidia-gb10"
+        ],
+        "comparison_chip_ids": [],
+        "logic_sram_breakdown_depth": "gpu_gpc_tpc_sm_subblocks (SMSP vs RT Core vs L1D+Tex cache)"
+      },
+      "notes": "Marked as '<Not completed>' / V0 TEST on Kurnal Insights. All SM sub-block label-to-area mappings were visually verified against slide diagrams.",
+      "gpus": [
+        {
+          "name": "AD102 (RTX 4090)",
+          "chip_id": "nvidia-ad1024090",
+          "foundry": "TSMC",
+          "process_node": "TSMC N4",
+          "source_pages": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "die_width_mm": 23.37,
+          "die_height_mm": 26.36,
+          "die_area_mm2": 616.03,
+          "gpc_area_mm2": 25.733,
+          "tpc_area_mm2": 3.8,
+          "sm_area_mm2": 1.186,
+          "sm_subblocks": {
+            "smsp_2x_a_mm2": 0.275,
+            "smsp_2x_b_mm2": 0.274,
+            "smsp_total_mm2": 0.549,
+            "rt_core_mm2": 0.228,
+            "l1d_tex_cache_mm2": 0.418,
+            "subblocks_sum_mm2": 1.195,
+            "l1d_tex_share_of_sm_pct": 35.24
+          }
+        },
+        {
+          "name": "GB202 (RTX 5090)",
+          "chip_id": "nvidia-gb2025090",
+          "foundry": "TSMC",
+          "process_node": "TSMC N4",
+          "source_pages": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "die_width_mm": 24.1,
+          "die_height_mm": 31.6,
+          "die_area_mm2": 761.56,
+          "gpc_area_mm2": 32.272,
+          "tpc_area_mm2": 3.54,
+          "sm_area_mm2": 1.161,
+          "sm_subblocks": {
+            "smsp_2x_a_mm2": 0.24,
+            "smsp_2x_b_mm2": 0.244,
+            "smsp_total_mm2": 0.484,
+            "rt_core_mm2": 0.21,
+            "l1d_tex_cache_mm2": 0.463,
+            "subblocks_sum_mm2": 1.157,
+            "l1d_tex_share_of_sm_pct": 39.88
+          }
+        },
+        {
+          "name": "NVIDIA Thor",
+          "chip_id": "nvidia-thor",
+          "foundry": "TSMC",
+          "process_node": "TSMC N4",
+          "source_pages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "die_width_mm": 15.71,
+          "die_height_mm": 25.6,
+          "die_area_mm2": 402.18,
+          "cpu_note": "14-core Arm Neoverse V3AE",
+          "gpu_config": "3 GPC (4 TPC + 4 TPC + 3 TPC = 11 TPC)",
+          "gpu_total_area_mm2": 97.1,
+          "tpc_area_mm2": 6.754,
+          "sm_area_mm2": 2.959,
+          "sm_subblocks": {
+            "smsp_units_mm2": [
+              0.508,
+              0.497,
+              0.508,
+              0.497
+            ],
+            "smsp_total_mm2": 2.01,
+            "rt_core_mm2": 0.253,
+            "l1_cache_mm2": 0.72,
+            "subblocks_sum_mm2": 2.983,
+            "l1_cache_share_of_sm_pct": 24.33,
+            "note": "Slide notes 'Double SMSP?' and 'Thor SMSP have more Cache'."
+          }
+        },
+        {
+          "name": "NVIDIA GB10",
+          "chip_id": "nvidia-gb10",
+          "foundry": "TSMC",
+          "process_node": "TSMC N3",
+          "source_pages": [
+            31,
+            32,
+            33
+          ],
+          "die_width_mm": 12.91,
+          "die_height_mm": 13.45,
+          "die_area_mm2": 173.64,
+          "gpc_area_mm2": 28.356,
+          "tpc_area_mm2": 4.055,
+          "sm_area_mm2_derived_from_subblocks": 1.3233,
+          "sm_subblocks": {
+            "smsp_2x_a_mm2": 0.257,
+            "smsp_2x_b_mm2": 0.247,
+            "smsp_total_mm2": 0.504,
+            "rt_core_mm2": 0.223,
+            "l1d_tex_cache_mm2": 0.5963,
+            "subblocks_sum_mm2": 1.3233,
+            "l1d_tex_share_of_subblocks_pct": 45.06,
+            "note": "Slide p.33 accidentally prints 'Each SM size : 4.055mm2' next to 'Each TPC size : 4.055mm2'; visually a TPC contains 2 SMs + PolyMorph Engine, and the 4 sub-blocks of 1 SM sum to 1.3233 mm2."
+          }
+        },
+        {
+          "name": "GP102 (GTX 1080 Ti)",
+          "chip_id": null,
+          "foundry": "TSMC",
+          "process_node": "TSMC 16FF",
+          "source_pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "die_width_mm": 19.66,
+          "die_height_mm": 24.48,
+          "die_area_mm2": 481.28,
+          "gpc_area_mm2": 40.353,
+          "tpc_area_mm2": 4.159,
+          "sm_area_mm2": null,
+          "sm_subblocks": null
+        },
+        {
+          "name": "TU102 (RTX 2080 Ti)",
+          "chip_id": null,
+          "foundry": "TSMC",
+          "process_node": "TSMC 12FFN",
+          "source_pages": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "die_width_mm": 24.72,
+          "die_height_mm": 30.92,
+          "die_area_mm2": 764.34,
+          "gpc_area_mm2": 73.055,
+          "tpc_area_mm2": 7.869,
+          "tpc_subblocks": {
+            "sm1_mm2": 1.88,
+            "sm2_mm2": 1.9,
+            "rt_core_2x_mm2": 1.7,
+            "l1d_tex_mm2": 2.394,
+            "subblocks_sum_mm2": 7.874
+          }
+        },
+        {
+          "name": "GA102 (RTX 3090)",
+          "chip_id": null,
+          "foundry": "Samsung",
+          "process_node": "Samsung 8N",
+          "source_pages": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "die_width_mm": 23.7,
+          "die_height_mm": 27.1,
+          "die_area_mm2": 642.27,
+          "gpc_area_mm2": 52.151,
+          "tpc_area_mm2": 7.425,
+          "sm_area_mm2": 2.594,
+          "sm_subblocks": {
+            "smsp_2x_a_mm2": 0.558,
+            "smsp_2x_b_mm2": 0.626,
+            "smsp_total_mm2": 1.184,
+            "rt_core_mm2": 0.536,
+            "l1d_tex_cache_mm2": 0.874,
+            "subblocks_sum_mm2": 2.594,
+            "l1d_tex_share_of_sm_pct": 33.69
+          }
+        },
+        {
+          "name": "NVIDIA Orin X",
+          "chip_id": null,
+          "foundry": "Samsung",
+          "process_node": "Samsung 8N",
+          "source_pages": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "die_width_mm": 20.16,
+          "die_height_mm": 22.21,
+          "die_area_mm2": 447.75,
+          "cpu_note": "12-core Arm A78",
+          "gpu_total_area_mm2": 121.0,
+          "gpc_area_mm2": 46.155,
+          "tpc_area_mm2": 6.947,
+          "sm_area_mm2": 3.45,
+          "sm_subblocks": {
+            "smsp_2x_a_mm2": 0.838,
+            "smsp_2x_b_mm2": 0.849,
+            "smsp_total_mm2": 1.687,
+            "rt_core_mm2": 0.589,
+            "l1d_tex_cache_mm2": 1.2,
+            "subblocks_sum_mm2": 3.476,
+            "l1d_tex_share_of_sm_pct": 34.78
+          }
+        }
+      ]
+    },
+    "li_auto_m100_ultra": {
+      "meta": {
+        "title": "Li Auto M100-Ultra On-Chip Analyze",
+        "version": "V1.0",
+        "report_date": "2026-06-22",
+        "published_date": "2026-07-14",
+        "report_url": "https://kurnal-insights.com/reports/li-auto-m100-ultra-onchip/",
+        "pdf_url": "https://kurnal-insights.com/uploads/Report/Li-auto-M100Ultra-OnChip.pdf",
+        "local_pdf_path": "reports/Li-auto-M100Ultra-OnChip.pdf",
+        "file_size_bytes": 2709625,
+        "file_size_mb": 2.58,
+        "page_count": 22,
+        "sha256": "a9aa8388592f1a68300d5a641a66f3290294848269ada07aeb09660e9ef3167f",
+        "matched_chip_ids": [
+          "liauto-m100-ultra"
+        ],
+        "comparison_chip_ids": [],
+        "logic_sram_breakdown_depth": "subsystem_and_core_areas + cache_capacities_only"
+      },
+      "chip_id": "liauto-m100-ultra",
+      "process_node": "TSMC N5A",
+      "package": {
+        "type": "FC-BGA",
+        "width_mm": 45.0,
+        "height_mm": 45.0
+      },
+      "die": {
+        "width_mm": 25.51,
+        "height_mm": 16.11,
+        "gross_area_mm2": 410.9661,
+        "thickness_um": 780,
+        "die_per_wafer": 148,
+        "die_per_mask": "2:1",
+        "mowe_pct": 80.778
+      },
+      "ip_breakdown": {
+        "cpu_subsystem": {
+          "source_pages": [
+            15,
+            16,
+            17,
+            20
+          ],
+          "total_area_mm2": 49.796,
+          "share_of_die_pct": 12.12,
+          "core_ip": "Arm Cortex-A78AE",
+          "core_count": 24,
+          "cluster_count": 6,
+          "cores_per_cluster": 4,
+          "clock_ghz": 2.3,
+          "cluster_area_mm2": 5.088,
+          "single_core_area_mm2": 0.9,
+          "l3_cache_per_cluster_mib": 2,
+          "comparison_orin_x_samsung_8nm_single_core_mm2": 2.6
+        },
+        "npu_subsystem": {
+          "source_pages": [
+            18,
+            19,
+            20
+          ],
+          "total_area_mm2": 233.28,
+          "share_of_die_pct": 56.76,
+          "tpb_clusters": 14,
+          "tensor_cores_per_tpb": 4,
+          "total_tensor_cores": 56,
+          "hbsm_per_core_mib": 2,
+          "npu_l2_cache_mib": 32,
+          "ccb_control": {
+            "core_ip": "SiFive X280 (RISC-V)",
+            "core_count": 4,
+            "single_core_area_mm2": 0.46
+          }
+        },
+        "other_logic_io_cache": {
+          "source_pages": [
+            20,
+            21,
+            22
+          ],
+          "share_of_die_pct": 31.12,
+          "derived_area_mm2": 127.89,
+          "blocks": {
+            "isp": "4-core ISP, 4x MIPI-CSI (4-lane each, up to 16 cameras)",
+            "vpu": "3-core VPU, 1x MIPI-DSI",
+            "io": "Synopsys IP: 2x USB 2.0, 2x USB 3.0, 1x UFS, 2x PCIe 4.0 x4 (repurposed as 10 GbE)",
+            "memory_controllers": "8 x 32-bit LPDDR5 (256-bit aggregate bus)"
+          }
+        }
+      }
+    },
+    "apple_c1_n1": {
+      "meta": {
+        "title": "Apple C1+N1",
+        "version": "V1",
+        "report_date": "2025-12-26",
+        "published_date": "2026-02-23",
+        "report_url": "https://kurnal-insights.com/reports/apple-c1n1/",
+        "pdf_url": "https://kurnal-insights.com/uploads/Report/AppleC1+N1.pdf",
+        "local_pdf_path": "reports/AppleC1+N1.pdf",
+        "file_size_bytes": 2942683,
+        "file_size_mb": 2.81,
+        "page_count": 34,
+        "sha256": "e98d70be76e9873b6833fd5699ec43d351609ace4618dca9adeeade8411aee26",
+        "matched_chip_ids": [],
+        "comparison_chip_ids": [],
+        "logic_sram_breakdown_depth": "sram_macro_bitcell_vs_periphery_only (TSMC N5 / N7 / N7 HP)"
+      },
+      "chip_id": null,
+      "notes": "Not listed in the 98 TSMC dieshot gallery entries, but provides direct physical measurements of 4 TSMC N5 / N7 / N7 HP SRAM Macro IPs (bitcell vs periphery logic breakdown).",
+      "dies": [
+        {
+          "name": "Apple C1 RF (APL1088)",
+          "identified_process": "TSMC N7 Family",
+          "package_date_code": "2024W49",
+          "die_mark": "TM QU16",
+          "tapeout_year": "2022/2023",
+          "width_mm": 6.23,
+          "height_mm": 6.54,
+          "gross_area_mm2": 40.7442,
+          "active_without_seal_ring_mm": "6.19 x 6.38",
+          "thickness_um": 130,
+          "die_per_wafer": 1580,
+          "die_per_mask": "20:1"
+        },
+        {
+          "name": "Apple C1 Modem (APL1114)",
+          "identified_process": "TSMC N5 Family",
+          "package_date_code": "2024W50",
+          "die_mark": null,
+          "width_mm": 6.2,
+          "height_mm": 6.42,
+          "gross_area_mm2": 39.8,
+          "active_without_seal_ring_mm": "6.14 x 6.32",
+          "thickness_um": 100,
+          "die_per_wafer": 1688,
+          "die_per_mask": "20:1"
+        },
+        {
+          "name": "Apple N1 (338S01212)",
+          "identified_process": "TSMC N7 HP",
+          "package_date_code": "2025W29",
+          "die_mark": "TM SX10",
+          "tapeout_year": 2024,
+          "width_mm": 6.29,
+          "height_mm": 4.42,
+          "gross_area_mm2": 27.8,
+          "active_without_seal_ring_mm": "6.20 x 4.33"
+        },
+        {
+          "name": "Apple N1 PMIC (Renesas D3217B)",
+          "identified_process": "Renesas",
+          "width_mm": 2.02,
+          "height_mm": 3.33,
+          "gross_area_mm2": 6.73
+        }
+      ],
+      "sram_ip_breakdown": [
+        {
+          "name": "APL1088 SRAM IP #1",
+          "chip": "Apple C1 RF (APL1088)",
+          "process_node": "TSMC N7 Family",
+          "source_pages": [
+            17,
+            18,
+            21
+          ],
+          "block_capacity_kib": 64,
+          "block_width_um": 170,
+          "block_height_um": 150,
+          "block_area_mm2": 0.0255,
+          "sub_array_layout": "4 x 16 KiB (60 um x 60 um each)",
+          "bitcell_array_area_um2": 14400,
+          "bitcell_proportion_pct": 56.47,
+          "periphery_logic_proportion_pct": 43.53,
+          "macro_density_kib_per_mm2": 2509.8,
+          "macro_density_mbit_per_mm2": 19.6,
+          "bitcell_area_um2_per_bit": 0.027465
+        },
+        {
+          "name": "APL1088 SRAM IP #2",
+          "chip": "Apple C1 RF (APL1088)",
+          "process_node": "TSMC N7 Family",
+          "source_pages": [
+            19,
+            20,
+            21,
+            22
+          ],
+          "block_capacity_kib": 64,
+          "block_width_um": 150,
+          "block_height_um": 140,
+          "block_area_mm2": 0.021,
+          "sub_array_layout": "8 x 8 KiB (60 um x 30 um each)",
+          "bitcell_array_area_um2": 14400,
+          "bitcell_proportion_pct": 68.57,
+          "periphery_logic_proportion_pct": 31.43,
+          "macro_density_kib_per_mm2": 3047.61,
+          "macro_density_mbit_per_mm2": 23.8,
+          "bitcell_area_um2_per_bit": 0.027465
+        },
+        {
+          "name": "APL1114 SRAM IP #3",
+          "chip": "Apple C1 Modem (APL1114)",
+          "process_node": "TSMC N5 Family",
+          "source_pages": [
+            23,
+            24,
+            25
+          ],
+          "block_capacity_kib": 64,
+          "block_width_um": 140,
+          "block_height_um": 130,
+          "block_area_mm2": 0.0182,
+          "sub_array_layout": "8 x 8 KiB (60 um x 25 um each)",
+          "bitcell_array_area_um2": 12000,
+          "bitcell_proportion_pct": 65.93,
+          "periphery_logic_proportion_pct": 34.07,
+          "macro_density_kib_per_mm2": 3516.48,
+          "macro_density_mbit_per_mm2": 27.47,
+          "bitcell_area_um2_per_bit": 0.02403
+        },
+        {
+          "name": "Apple N1 SRAM IP #4",
+          "chip": "Apple N1 (338S01212)",
+          "process_node": "TSMC N7 HP",
+          "source_pages": [
+            32,
+            33,
+            34
+          ],
+          "block_capacity_kib": 64,
+          "block_width_um": 166,
+          "block_height_um": 149,
+          "block_area_mm2": 0.024734,
+          "sub_array_layout": "4 x 16 KiB (62 um x 62 um each)",
+          "bitcell_array_area_um2": 15376,
+          "bitcell_proportion_pct": 62.165,
+          "periphery_logic_proportion_pct": 37.835,
+          "macro_density_kib_per_mm2": 2587.53,
+          "macro_density_mbit_per_mm2": 20.215,
+          "bitcell_area_um2_per_bit": 0.029327
+        }
+      ]
+    }
+  },
+  "process_reference_densities": {
+    "sram_calculator_url": "https://kurnal-insights.com/calculators/sram/sram_data.json",
+    "logic_calculator_url": "https://kurnal-insights.com/calculators/logic/content/process_nodes.json",
+    "tsmc_sram_nodes": [
+      {
+        "id": 1,
+        "foundry": "tsmc",
+        "process": "TSMC-N2-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 38.1,
+        "bitcell": 0.021,
+        "source": "ISSCC2025-29.1",
+        "sourceUrl": "https://ieeexplore.ieee.org/document/10904759",
+        "notes": ""
+      },
+      {
+        "id": 2,
+        "foundry": "tsmc",
+        "process": "TSMC-N3E/P-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 34.1,
+        "bitcell": 0.021,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 3,
+        "foundry": "tsmc",
+        "process": "TSMC-N3E/P-HDC",
+        "ipProvider": "Synopsys",
+        "libType": "HDC",
+        "density": 38.0,
+        "bitcell": 0.021,
+        "source": "ISSCC2025-29.4",
+        "sourceUrl": "https://ieeexplore.ieee.org/document/10904627",
+        "notes": ""
+      },
+      {
+        "id": 4,
+        "foundry": "tsmc",
+        "process": "TSMC-N3B-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 34.68,
+        "bitcell": 0.0199,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 5,
+        "foundry": "tsmc",
+        "process": "TSMC-N5-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 32.2,
+        "bitcell": 0.021,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 6,
+        "foundry": "tsmc",
+        "process": "TSMC-N7-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 25.0,
+        "bitcell": 0.0274,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 7,
+        "foundry": "tsmc",
+        "process": "TSMC-N7-HCC",
+        "ipProvider": "TSMC",
+        "libType": "HCC",
+        "density": 0,
+        "bitcell": 0.0342,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 8,
+        "foundry": "tsmc",
+        "process": "TSMC-N12-SHD",
+        "ipProvider": "TSMC",
+        "libType": "SHD",
+        "density": 0,
+        "bitcell": 0.069,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 9,
+        "foundry": "tsmc",
+        "process": "TSMC-N12-SHC",
+        "ipProvider": "TSMC",
+        "libType": "SHC",
+        "density": 0,
+        "bitcell": 0.0864,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 10,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 0,
+        "bitcell": 0.0734,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 11,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HCC",
+        "ipProvider": "TSMC",
+        "libType": "HCC",
+        "density": 0,
+        "bitcell": 0.0907,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 12,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HPC",
+        "ipProvider": "TSMC",
+        "libType": "HPC",
+        "density": 0,
+        "bitcell": 0.108,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      }
+    ],
+    "tsmc_logic_nodes": [
+      {
+        "name": "TSMC 16FF/+/c",
+        "year": 2015,
+        "sub": "FinFET",
+        "cellH": 480,
+        "gp": 90,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC 12FFC",
+        "year": 2017,
+        "sub": "FinFET",
+        "cellH": 384,
+        "gp": 96,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC 10FF",
+        "year": 2016,
+        "sub": "FinFET",
+        "cellH": 336,
+        "gp": 66,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7 DUV HD",
+        "year": 2018,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7P DUV HD",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7+ EUV HD",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7/P DUV HP",
+        "year": 2018,
+        "sub": "FinFET",
+        "cellH": 300,
+        "gp": 64,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7+ EUV HP",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 300,
+        "gp": 64,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N6 HD",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N5 HD",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 210,
+        "gp": 51,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N5 HP",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 280,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N4 HD",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 206,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N4 HP",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 274,
+        "gp": 56,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3B uHD",
+        "year": 2022,
+        "sub": "2-1 Fin",
+        "cellH": 143,
+        "gp": 45,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uHD",
+        "year": 2023,
+        "sub": "2-1 Fin",
+        "cellH": 143,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E HD",
+        "year": 2023,
+        "sub": "2-2 Fin",
+        "cellH": 169,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E HP",
+        "year": 2023,
+        "sub": "2-2 Fin",
+        "cellH": 169,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uHP",
+        "year": 2023,
+        "sub": "3-2 Fin",
+        "cellH": 195,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uuHP",
+        "year": 2023,
+        "sub": "3-3 Fin",
+        "cellH": 221,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uHD",
+        "year": 2024,
+        "sub": "2-1 Fin",
+        "cellH": 140,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P HD",
+        "year": 2024,
+        "sub": "2-2 Fin",
+        "cellH": 165.6,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P HP",
+        "year": 2024,
+        "sub": "2-2 Fin",
+        "cellH": 165.6,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uHP",
+        "year": 2024,
+        "sub": "3-2 Fin",
+        "cellH": 191,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uuHP",
+        "year": 2024,
+        "sub": "3-3 Fin",
+        "cellH": 216.5,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2(PDK) HP",
+        "year": 2025,
+        "sub": "GAA(Unpublished)",
+        "cellH": 156,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2(PDK) HD",
+        "year": 2025,
+        "sub": "GAA(Unpublished)",
+        "cellH": 130,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P HP",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 152.5,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P HD",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 152.5,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P UHD",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 127,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      }
+    ],
+    "all_foundry_sram_nodes": [
+      {
+        "id": 1,
+        "foundry": "tsmc",
+        "process": "TSMC-N2-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 38.1,
+        "bitcell": 0.021,
+        "source": "ISSCC2025-29.1",
+        "sourceUrl": "https://ieeexplore.ieee.org/document/10904759",
+        "notes": ""
+      },
+      {
+        "id": 2,
+        "foundry": "tsmc",
+        "process": "TSMC-N3E/P-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 34.1,
+        "bitcell": 0.021,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 3,
+        "foundry": "tsmc",
+        "process": "TSMC-N3E/P-HDC",
+        "ipProvider": "Synopsys",
+        "libType": "HDC",
+        "density": 38.0,
+        "bitcell": 0.021,
+        "source": "ISSCC2025-29.4",
+        "sourceUrl": "https://ieeexplore.ieee.org/document/10904627",
+        "notes": ""
+      },
+      {
+        "id": 4,
+        "foundry": "tsmc",
+        "process": "TSMC-N3B-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 34.68,
+        "bitcell": 0.0199,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 5,
+        "foundry": "tsmc",
+        "process": "TSMC-N5-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 32.2,
+        "bitcell": 0.021,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 6,
+        "foundry": "tsmc",
+        "process": "TSMC-N7-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 25.0,
+        "bitcell": 0.0274,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 7,
+        "foundry": "tsmc",
+        "process": "TSMC-N7-HCC",
+        "ipProvider": "TSMC",
+        "libType": "HCC",
+        "density": 0,
+        "bitcell": 0.0342,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 8,
+        "foundry": "tsmc",
+        "process": "TSMC-N12-SHD",
+        "ipProvider": "TSMC",
+        "libType": "SHD",
+        "density": 0,
+        "bitcell": 0.069,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 9,
+        "foundry": "tsmc",
+        "process": "TSMC-N12-SHC",
+        "ipProvider": "TSMC",
+        "libType": "SHC",
+        "density": 0,
+        "bitcell": 0.0864,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 10,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HDC",
+        "ipProvider": "TSMC",
+        "libType": "HDC",
+        "density": 0,
+        "bitcell": 0.0734,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 11,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HCC",
+        "ipProvider": "TSMC",
+        "libType": "HCC",
+        "density": 0,
+        "bitcell": 0.0907,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 12,
+        "foundry": "tsmc",
+        "process": "TSMC-N12/N16-HPC",
+        "ipProvider": "TSMC",
+        "libType": "HPC",
+        "density": 0,
+        "bitcell": 0.108,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 13,
+        "foundry": "intel",
+        "process": "Intel-18A-HDC",
+        "ipProvider": "Intel",
+        "libType": "HDC",
+        "density": 38.1,
+        "bitcell": 0.021,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 14,
+        "foundry": "intel",
+        "process": "Intel-3/4-HDC",
+        "ipProvider": "Intel",
+        "libType": "HDC",
+        "density": 29.8,
+        "bitcell": 0.024,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 15,
+        "foundry": "intel",
+        "process": "Intel-7(10nm)-HDC",
+        "ipProvider": "Intel",
+        "libType": "HDC",
+        "density": 23.56,
+        "bitcell": 0.0312,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 16,
+        "foundry": "intel",
+        "process": "Intel-14nm-HDC",
+        "ipProvider": "Intel",
+        "libType": "HDC",
+        "density": 14.53,
+        "bitcell": 0.05,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 17,
+        "foundry": "samsung",
+        "process": "Samsung-SF3-HDC",
+        "ipProvider": "Samsung",
+        "libType": "HDC",
+        "density": 29.02,
+        "bitcell": 0.02,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 18,
+        "foundry": "samsung",
+        "process": "Samsung-SF4-HDC",
+        "ipProvider": "Samsung",
+        "libType": "HDC",
+        "density": 29.02,
+        "bitcell": 0.023,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 19,
+        "foundry": "samsung",
+        "process": "Samsung-SF5/7-HDC",
+        "ipProvider": "Samsung",
+        "libType": "HDC",
+        "density": 25.48,
+        "bitcell": 0.0262,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 20,
+        "foundry": "samsung",
+        "process": "Samsung-SF8/10-HDC",
+        "ipProvider": "Samsung",
+        "libType": "HDC",
+        "density": 16.69,
+        "bitcell": 0.04,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 21,
+        "foundry": "smic",
+        "process": "SMIC-N+2-HDC",
+        "ipProvider": "SMIC",
+        "libType": "HDC",
+        "density": 22.247,
+        "bitcell": 0.0332,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      },
+      {
+        "id": 22,
+        "foundry": "smic",
+        "process": "SMIC-N+3-HDC",
+        "ipProvider": "SMIC",
+        "libType": "HDC",
+        "density": 25.64,
+        "bitcell": 0.0272,
+        "source": "User Data",
+        "sourceUrl": "",
+        "notes": ""
+      }
+    ],
+    "all_foundry_logic_nodes": [
+      {
+        "name": "SEC 14LPE/LPP",
+        "year": 2015,
+        "sub": "FinFET",
+        "cellH": 576,
+        "gp": 78,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 11LPP",
+        "year": 2017,
+        "sub": "FinFET",
+        "cellH": 432,
+        "gp": 64,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 10LPE/LPP",
+        "year": 2016,
+        "sub": "3 Fin",
+        "cellH": 420,
+        "gp": 68,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 8LPP/LPU",
+        "year": 2018,
+        "sub": "3+2 Fin",
+        "cellH": 378,
+        "gp": 64,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 7LPP EUV HD",
+        "year": 2018,
+        "sub": "2Fin",
+        "cellH": 243,
+        "gp": 54,
+        "scheme": "MDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 7LPP EUV HP",
+        "year": 2018,
+        "sub": "3Fin",
+        "cellH": 270,
+        "gp": 54,
+        "scheme": "MDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 6LPP",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 243,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 5LPP/4LPX HD",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 216,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 5LPP/4LPX HP",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 270,
+        "gp": 60,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 4LPP/LPE HD",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 198,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 4LPP/LPE HP",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 252,
+        "gp": 60,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 3GAE HD",
+        "year": 2022,
+        "sub": "GAA",
+        "cellH": 198,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC 3GAP HD",
+        "year": 2023,
+        "sub": "GAA",
+        "cellH": 168,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC SF2 HD",
+        "year": 2024,
+        "sub": "GAA",
+        "cellH": 168,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "SEC SF2 UHD",
+        "year": 2024,
+        "sub": "GAA",
+        "cellH": 143,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "samsung",
+        "active": true
+      },
+      {
+        "name": "Intel 22 SoC",
+        "year": 2012,
+        "sub": "FinFET",
+        "cellH": 840,
+        "gp": 90,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 22FFL/16",
+        "year": 2017,
+        "sub": "FinFET",
+        "cellH": 540,
+        "gp": 108,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 14",
+        "year": 2014,
+        "sub": "3 Fin",
+        "cellH": 399,
+        "gp": 70,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 14+",
+        "year": 2016,
+        "sub": "3+2 Fin",
+        "cellH": 399,
+        "gp": 70,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 14++",
+        "year": 2017,
+        "sub": "2Fin/3Fin",
+        "cellH": 337.5,
+        "gp": 84,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 14+++",
+        "year": 2018,
+        "sub": "FinFET",
+        "cellH": 467.8,
+        "gp": 69,
+        "scheme": "DDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 10nm HD",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 272,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 10G2/7SF HD",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 272,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 4 HP",
+        "year": 2022,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 3 HD",
+        "year": 2023,
+        "sub": "FinFET",
+        "cellH": 210,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 3 HP",
+        "year": 2023,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 18A HP",
+        "year": 2025,
+        "sub": "GAA+BSPDN",
+        "cellH": 180,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "Intel 18A HD",
+        "year": 2025,
+        "sub": "GAA+BSPDN",
+        "cellH": 160,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "intel",
+        "active": true
+      },
+      {
+        "name": "TSMC 16FF/+/c",
+        "year": 2015,
+        "sub": "FinFET",
+        "cellH": 480,
+        "gp": 90,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC 12FFC",
+        "year": 2017,
+        "sub": "FinFET",
+        "cellH": 384,
+        "gp": 96,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC 10FF",
+        "year": 2016,
+        "sub": "FinFET",
+        "cellH": 336,
+        "gp": 66,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7 DUV HD",
+        "year": 2018,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7P DUV HD",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7+ EUV HD",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7/P DUV HP",
+        "year": 2018,
+        "sub": "FinFET",
+        "cellH": 300,
+        "gp": 64,
+        "scheme": "DDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N7+ EUV HP",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 300,
+        "gp": 64,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N6 HD",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 240,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N5 HD",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 210,
+        "gp": 51,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N5 HP",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 280,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N4 HD",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 206,
+        "gp": 50,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N4 HP",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 274,
+        "gp": 56,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3B uHD",
+        "year": 2022,
+        "sub": "2-1 Fin",
+        "cellH": 143,
+        "gp": 45,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uHD",
+        "year": 2023,
+        "sub": "2-1 Fin",
+        "cellH": 143,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E HD",
+        "year": 2023,
+        "sub": "2-2 Fin",
+        "cellH": 169,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E HP",
+        "year": 2023,
+        "sub": "2-2 Fin",
+        "cellH": 169,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uHP",
+        "year": 2023,
+        "sub": "3-2 Fin",
+        "cellH": 195,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3E uuHP",
+        "year": 2023,
+        "sub": "3-3 Fin",
+        "cellH": 221,
+        "gp": 54,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uHD",
+        "year": 2024,
+        "sub": "2-1 Fin",
+        "cellH": 140,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P HD",
+        "year": 2024,
+        "sub": "2-2 Fin",
+        "cellH": 165.6,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P HP",
+        "year": 2024,
+        "sub": "2-2 Fin",
+        "cellH": 165.6,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uHP",
+        "year": 2024,
+        "sub": "3-2 Fin",
+        "cellH": 191,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N3P uuHP",
+        "year": 2024,
+        "sub": "3-3 Fin",
+        "cellH": 216.5,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2(PDK) HP",
+        "year": 2025,
+        "sub": "GAA(Unpublished)",
+        "cellH": 156,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2(PDK) HD",
+        "year": 2025,
+        "sub": "GAA(Unpublished)",
+        "cellH": 130,
+        "gp": 48,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P HP",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 152.5,
+        "gp": 53,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P HD",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 152.5,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "TSMC N2P UHD",
+        "year": 2026,
+        "sub": "GAA",
+        "cellH": 127,
+        "gp": 47,
+        "scheme": "SDB",
+        "mfr": "tsmc",
+        "active": true
+      },
+      {
+        "name": "GF 14LPP",
+        "year": 2015,
+        "sub": "4 Fin",
+        "cellH": 576,
+        "gp": 78,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 14LPP Gen2",
+        "year": 2015,
+        "sub": "4 Fin",
+        "cellH": 480,
+        "gp": 78,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 12LP",
+        "year": 2016,
+        "sub": "3 Fin",
+        "cellH": 480,
+        "gp": 84,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 12LP UHD",
+        "year": 2018,
+        "sub": "3 Fin",
+        "cellH": 470.4,
+        "gp": 82.32,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 12LP HPC",
+        "year": 2016,
+        "sub": "Fin 3+2",
+        "cellH": 432,
+        "gp": 84,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 12FDX",
+        "year": 2020,
+        "sub": "Fin 3+2",
+        "cellH": 432,
+        "gp": 84,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "GF 7LP(Closed)",
+        "year": 2018,
+        "sub": "2+2 Fin",
+        "cellH": 270,
+        "gp": 56,
+        "scheme": "SDB",
+        "mfr": "gf",
+        "active": true
+      },
+      {
+        "name": "Rapidus 2HP HD",
+        "year": 2025,
+        "sub": "GAA (Unpublished)",
+        "cellH": 138,
+        "gp": 45,
+        "scheme": "SDB",
+        "mfr": "rapidus",
+        "active": true
+      },
+      {
+        "name": "Rapidus 2HP HP",
+        "year": 2025,
+        "sub": "GAA (Unpublished)",
+        "cellH": 184,
+        "gp": 45,
+        "scheme": "SDB",
+        "mfr": "rapidus",
+        "active": true
+      },
+      {
+        "name": "SMIC 14",
+        "year": 2019,
+        "sub": "FinFET",
+        "cellH": 480,
+        "gp": 90,
+        "scheme": "MDB",
+        "mfr": "smic",
+        "active": true
+      },
+      {
+        "name": "SMIC 12",
+        "year": 2020,
+        "sub": "FinFET",
+        "cellH": 382.5,
+        "gp": 96,
+        "scheme": "MDB",
+        "mfr": "smic",
+        "active": true
+      },
+      {
+        "name": "SMIC N+1 HD",
+        "year": 2021,
+        "sub": "FinFET",
+        "cellH": 264,
+        "gp": 66,
+        "scheme": "SDB",
+        "mfr": "smic",
+        "active": true
+      },
+      {
+        "name": "SMIC N+2 HD",
+        "year": 2022,
+        "sub": "FinFET",
+        "cellH": 252,
+        "gp": 63,
+        "scheme": "SDB",
+        "mfr": "smic",
+        "active": true
+      },
+      {
+        "name": "SMIC N+3 HD",
+        "year": 2025,
+        "sub": "FinFET",
+        "cellH": 231,
+        "gp": 57,
+        "scheme": "SDB",
+        "mfr": "smic",
+        "active": true
+      }
+    ]
+  }
+}
